@@ -1,7 +1,17 @@
+# Артефакты сборки Hugo
 /public/
 /resources/_gen/
 /.hugo_build.lock
+
+# Локальная копия Hugo (ставится отдельно)
 /tools/
+
+# Сырые страницы из Wayback Machine: качаются заново через scripts/, в git не нужны
 /_original/
+
+# Архивы звуков с яндекс.диска (гигабайты, качаются scripts/fetch_sounds.py;
+# на Pages они опубликованы как ассеты релиза `sounds`)
 /sounds/
-scripts/
+
+# Python: кэш импортов скриптов
+__pycache__/

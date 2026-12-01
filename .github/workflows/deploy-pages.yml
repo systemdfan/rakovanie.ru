@@ -1,0 +1,63 @@
+name: deploy pages
+
+# Собирает Hugo и публикует на GitHub Pages. Адрес сайта (в том числе домен, если
+# припишете позже) подставляет configure-pages — править hugo.toml для этого не надо.
+#
+# Чтобы это заработало, один раз включите: Settings -> Pages -> Build and deployment ->
+# Source: GitHub Actions. Пока источник не выбран, step deploy-pages падает с «not enabled».
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Правка в main почти всегда одна и та же страница — прошлую сборку можно убивать.
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: адрес сайта
+        id: pages
+        uses: actions/configure-pages@v5
+
+      - name: hugo
+        uses: peaceiris/actions-hugo@v3
+        with:
+          # та же версия, что лежит в tools/hugo локально
+          hugo-version: '0.171.0'
+          extended: true
+
+      - name: собрать
+        run: hugo --gc --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
+        env:
+          # звуков в public/ нет (они не в git), поэтому кнопки ведут на релиз
+          HUGO_PARAMS_SOUNDSOURCE: github
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: опубликовать
+        id: deployment
+        uses: actions/deploy-pages@v4

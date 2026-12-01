@@ -90,10 +90,14 @@ scripts/
   import_pages.py         превращает html в страницы Hugo + перегенерирует data/menu.yml
   collect_downloads.py    собирает ссылки на архивы звуков из скачанных страниц
   fetch_sounds.py         качает эти архивы с яндекс.диска с докачкой
+  release_sounds.py       доливает их в GitHub Releases и пишет data/soundsgh.json
   refresh.ps1             каждые N минут: импорт + data/sounds.yml + сборка
   check_photos.py         сверяет картинки в бандлах с тем, что вышло в public/
   missing_images.py       каких картинок не хватает и есть ли они в архиве вовсе
   status.ps1              одной строкой: что докачано, чего не хватает, кто жив
+.github/workflows/
+  deploy-pages.yml        сборка Hugo и публикация на GitHub Pages
+  sounds-release.yml      ручной прогон: звуки с яндекс.диска -> релиз `sounds`
 ```
 
 ## Перенос оставшихся страниц
@@ -130,6 +134,7 @@ powershell -File scripts/refresh.ps1 -Rounds 40 -Every 300
 
 ```sh
 python scripts/collect_downloads.py          # ссылки -> _original/downloads.json
+python scripts/collect_downloads.py --content  # то же, но из front-matter content/ (где нет _original/)
 python scripts/fetch_sounds.py meta          # что там лежит и сколько весит
 python scripts/fetch_sounds.py get           # качать в sounds/<страница>/<имя>
 python scripts/fetch_sounds.py get --budget 600 --bwlimit 500000
@@ -183,6 +188,61 @@ server {
     root * public
     handle /sounds/* { root * /путь/до/rakovanie; file_server }
 }
+```
+
+## Публикация на GitHub Pages
+
+В `.github/workflows/` два workflow:
+
+| workflow | когда запускается | что делает |
+|---|---|---|
+| `deploy-pages` | push в `main` | собирает Hugo и выкладывает `public/` на Pages |
+| `sounds-release` | вручную (Actions → Run workflow) | качает архивы звуков и доливает их в релиз `sounds` |
+
+Публикация включается один руками: **Settings → Pages → Build and deployment → Source:
+GitHub Actions**. Пока источник не выбран, `deploy-pages` доходит до конца и падает на
+`deploy-pages` со «Pages is not enabled». Если в аккаунте права workflow по умолчанию
+«read-only», в Settings → Actions → General нужен **Workflow permissions: Read and write** —
+иначе `sounds-release` не сможет писать в релиз.
+
+`baseURL` править не надо: `actions/configure-pages` подставляет адрес сайта при сборке, так
+что один и тот же коммит годится и для `systemdfan.github.io/rakovanie.ru/`, и для своего
+домена. Домен подключается там же, Settings → Pages → Custom domain, плюс `CNAME` или
+A-записи у регистратора; в адресе подкаталога не будет, репозиторий для домена менять не
+нужно — custom domain вешается на любой проектный репозиторий.
+
+### Звуки на Pages
+
+Архивы в git не лежат (гигабайты), раздать `/sounds/` на Pages нечем. Поэтому копии уезжают
+в один релиз [`sounds`](https://github.com/systemdfan/rakovanie.ru/releases/tag/sounds), и
+кнопки на Pages ведут в него. Источник выбирает параметр `soundsource`:
+
+| сборка | `soundsource` | кнопка ведёт |
+|---|---|---|
+| локальная | `local` (значение в `hugo.toml`) | `/sounds/<страница>/<файл>` |
+| на Pages | `github` — ставит workflow через `HUGO_PARAMS_SOUNDSOURCE` | `…/releases/download/sounds/<ассет>` |
+
+Соответствия пишет `python scripts/release_sounds.py` в `data/soundsgh.json`. Имя ассета —
+путь к файлу, свёрнутый в одну строку: `sounds/main/groot/grut.rar` →
+`main--groot--grut.rar` (разделитель — двойной дефис, кириллица транслитерируется, пробелы
+становятся подчёркиванием). В список попадает только то, что на релизе действительно лежит,
+поэтому битых кнопок не бывает: незакаченное страница по-прежнему отдаёт ссылкой на
+Яндекс.Диск.
+
+Запуск: Actions → «sounds to releases» → Run workflow. Два поля — сколько кругов закачки
+сделать и сколько ассетов залить за прогон (0 — сколько успеет). Первый прогон забирает
+основную массу (~7 ГБ), следующие доливают недостающее: скрипт спрашивает у api, какие
+ассеты уже есть, и повторять загрузку не станет. `data/soundsgh.json` workflow коммитит
+обратно в `main`, а push в `main` дёргает `deploy-pages` — кнопки обновляются сами.
+
+Лимиты GitHub тут нам не мешают: на ассет разрешено 2 ГиБ, у самого большого архива 87 МБ;
+объём релизов не лимитирован. Если с раннера яндекс начнёт отказывать (анонимный api может
+не любить датацентровые IP), то же самое делается дома:
+
+```powershell
+python scripts/fetch_sounds.py get --rounds 4
+$env:GITHUB_TOKEN = "токен с правом contents: write"
+python scripts/release_sounds.py --limit 200      # порциями, чтобы прерванный запуск был не страшен
 ```
 
 ## Как добавить пак со звуками

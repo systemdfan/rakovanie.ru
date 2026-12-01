@@ -1,0 +1,76 @@
+name: sounds to releases
+
+# Ручной прогон: скачать архивы звуков с яндекс.диска и долить их в релиз `sounds`.
+#
+# Почему на раннере, а не дома: архивов ~7 ГБ, и отдача яндекса капризная. Канал у
+# GitHub-раннера намного шире домашнего, а докачка умеет останавливаться и продолжаться:
+# сколько бы прогонов ни потребовалось, каждый добавляет только недостающее. Залитое
+# остаётся в релизе, и в следующий раз скрипт проверит по api, что уже есть.
+#
+# По умолчанию GITHUB_TOKEN умеет читать репозиторий; чтобы писать в релизы, дайте workflow
+# права Contents: write (они и указаны ниже, но проверьте Settings -> Actions -> General ->
+# Workflow permissions: Read and write permissions).
+
+on:
+  workflow_dispatch:
+    inputs:
+      rounds:
+        description: "сколько кругов закачки сделать"
+        default: "3"
+        required: false
+      limit:
+        description: "сколько ассетов залить (0 — сколько успеет)"
+        default: "0"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sounds-release
+  cancel-in-progress: false
+
+jobs:
+  sounds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: сколько есть места
+        run: df -h . && du -sh sounds 2>/dev/null || true
+
+      - name: список ссылок из страниц
+        # _original/ в git не лежит, поэтому список собирается из front-matter content/
+        run: python scripts/collect_downloads.py --content
+
+      - name: качать с яндекс.диска
+        # 503 и обрывы — норма: недостающее довозится следующим прогоном, ругаться незачем
+        continue-on-error: true
+        run: python scripts/fetch_sounds.py get --rounds "${{ inputs.rounds }}" --round-pause 30
+
+      - name: что скачалось
+        continue-on-error: true
+        run: python scripts/fetch_sounds.py report
+
+      - name: долить в релиз и обновить data/soundsgh.json
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/release_sounds.py --limit "${{ inputs.limit }}"
+
+      - name: вернуть список в main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/soundsgh.json
+          if git diff --cached --quiet; then
+            echo "список не изменился"
+          else
+            git commit -m "sounds: список ассетов релиза"
+            git push "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" \
+              "HEAD:${{ github.ref_name }}"
+          fi

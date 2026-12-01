@@ -5,8 +5,16 @@
 	Архивы: data/sounds.yml (обновляется `python scripts/fetch_sounds.py links`) говорит,
 	какие ссылки уже скачаны в sounds/. Если архив скачан — кнопка ведёт на локальную копию,
 	и под ней остаётся мелкая ссылка на оригинал на Яндекс.Диске.
+
+	GitHub Pages не знает про sounds/ (архивы в git не лежат), поэтому там кнопка ведёт на
+	копию в релизе `sounds` — её список лежит в data/soundsgh.json (см. release_sounds.py).
+	Выбирается параметром soundsource: локально "local", workflow deploy-pages собирает с
+	HUGO_PARAMS_SOUNDSOURCE=github.
 */}}
 {{ $mirror := hugo.Data.sounds | default dict }}
+{{ if eq (site.Params.soundsource | default "local") "github" }}
+{{ $mirror = hugo.Data.soundsgh | default dict }}
+{{ end }}
 {{ $photo := .Resources.GetMatch "photo*" }}
 <div class="content">
 	<h1>{{ .Title }}</h1>
