@@ -202,9 +202,13 @@ server {
 Ничего включать не нужно: `configure-pages` запускается с `enablement: true` и сам создаёт
 сайт Pages с источником «GitHub Actions» (для этого у workflow есть `id-token: write`).
 Если решите включить вручную — Settings → Pages → Build and deployment → Source: GitHub
-Actions. Одно руками всё же понадобится: если права workflow по умолчанию «read-only», в
-Settings → Actions → General поставьте **Workflow permissions: Read and write**, иначе
-`sounds-release` не получит прав писать в релиз.
+Actions.
+
+Одно руками всё же понадобится, и это права workflow: в **Settings → Actions → General →
+Workflow permissions** выбрать **Read and write permissions**. Пока там «Read repository
+contents», сборка падает на первых секундах с
+`Resource not accessible by integration … create-a-apiname-pages-site`, а `sounds-release`
+не сможет писать в релиз.
 
 `baseURL` править не надо: `actions/configure-pages` подставляет адрес сайта при сборке, так
 что один и тот же коммит годится и для `systemdfan.github.io/rakovanie.ru/`, и для своего
