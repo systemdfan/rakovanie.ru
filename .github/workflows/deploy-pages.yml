@@ -30,6 +30,10 @@ jobs:
       - name: адрес сайта
         id: pages
         uses: actions/configure-pages@v5
+        with:
+          # включает Pages у репозитория сам (Source: GitHub Actions) — иначе первый прогон
+          # падает с «Get Pages site failed», пока кто-нибудь не кликнёт Settings -> Pages
+          enablement: true
 
       - name: hugo
         uses: peaceiris/actions-hugo@v3

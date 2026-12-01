@@ -199,11 +199,12 @@ server {
 | `deploy-pages` | push в `main` | собирает Hugo и выкладывает `public/` на Pages |
 | `sounds-release` | вручную (Actions → Run workflow) | качает архивы звуков и доливает их в релиз `sounds` |
 
-Публикация включается один руками: **Settings → Pages → Build and deployment → Source:
-GitHub Actions**. Пока источник не выбран, `deploy-pages` доходит до конца и падает на
-`deploy-pages` со «Pages is not enabled». Если в аккаунте права workflow по умолчанию
-«read-only», в Settings → Actions → General нужен **Workflow permissions: Read and write** —
-иначе `sounds-release` не сможет писать в релиз.
+Ничего включать не нужно: `configure-pages` запускается с `enablement: true` и сам создаёт
+сайт Pages с источником «GitHub Actions» (для этого у workflow есть `id-token: write`).
+Если решите включить вручную — Settings → Pages → Build and deployment → Source: GitHub
+Actions. Одно руками всё же понадобится: если права workflow по умолчанию «read-only», в
+Settings → Actions → General поставьте **Workflow permissions: Read and write**, иначе
+`sounds-release` не получит прав писать в релиз.
 
 `baseURL` править не надо: `actions/configure-pages` подставляет адрес сайта при сборке, так
 что один и тот же коммит годится и для `systemdfan.github.io/rakovanie.ru/`, и для своего
