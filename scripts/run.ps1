@@ -52,6 +52,9 @@ function Invoke-Site {
     Py "fetch_site.py" @("pages", "--rounds", $Rounds, "--pause", $Pause)
     if (Test-CdxStale) { Py "fetch_site.py" @("cdx") }
     Py "fetch_site.py" @("assets", "--rounds", $Rounds, "--pause", $Pause)
+    # то, чего в архиве нет, вычитается из задания — иначе каждый следующий проход
+    # заново долбит ~120 скриншотов инструкций, которых не сохраняли
+    Py "missing_images.py" @("--mark")
 }
 
 function Invoke-Sounds {

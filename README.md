@@ -50,11 +50,12 @@ Hugo не входит в репозиторий. Локально он лежи
 Если нужен ручной прогон по шагам (тот же порядок, что в `run.ps1`):
 
 ```sh
-python scripts/collect_list.py       # 1. список страниц (_original/docs.json)
-python scripts/fetch_site.py pages   # 2. html всех страниц
-python scripts/fetch_site.py cdx     # 3. индекс архива: какие картинки лежат и по каким снимкам
-python scripts/fetch_site.py assets  # 4. сами картинки
-python scripts/import_pages.py       # 5. -> content/ + data/menu.yml
+python scripts/collect_list.py            # 1. список страниц (_original/docs.json)
+python scripts/fetch_site.py pages        # 2. html всех страниц
+python scripts/fetch_site.py cdx          # 3. индекс архива: какие картинки лежат и по каким снимкам
+python scripts/fetch_site.py assets       # 4. сами картинки
+python scripts/missing_images.py --mark   # 5. чего в архиве нет — вычесть из задания
+python scripts/import_pages.py            # 6. -> content/ + data/menu.yml
 hugo --gc
 ```
 

@@ -26,7 +26,7 @@ Write-Output ("архивы  : {0} файлов, {1} ГБ" -f $sounds.count, [ma
 # What the index knows we should have (0 if 'fetch_site.py cdx' was never run).
 if (Test-Path _original\cdx-imgs.json) {
     $cdx = @((Get-Content _original\cdx-imgs.json -Raw | ConvertFrom-Json).PSObject.Properties).Count
-    Write-Output ("          индекс архива знает {0} картинок, не хватает {1}" -f $cdx, ($cdx - $imgs.count))
+    Write-Output ("          индекс архива знает {0} картинок, на диске {1}" -f $cdx, $imgs.count)
 }
 
 # What the archive link list contains vs what is marked done.
