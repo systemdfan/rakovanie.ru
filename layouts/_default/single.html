@@ -1,0 +1,6 @@
+{{ define "main" }}
+<div class="content">
+	{{ if not .Params.hideTitle }}<h1>{{ .Title }}</h1>{{ end }}
+	{{ .Content }}
+</div> <!-- .content -->
+{{ end }}

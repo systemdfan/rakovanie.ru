@@ -1,0 +1,49 @@
+{{ define "main" }}
+{{/*
+	Страница пака со звуками.
+
+	Архивы: data/sounds.yml (обновляется `python scripts/fetch_sounds.py links`) говорит,
+	какие ссылки уже скачаны в sounds/. Если архив скачан — кнопка ведёт на локальную копию,
+	и под ней остаётся мелкая ссылка на оригинал на Яндекс.Диске.
+*/}}
+{{ $mirror := hugo.Data.sounds | default dict }}
+{{ $photo := .Resources.GetMatch "photo*" }}
+<div class="content">
+	<h1>{{ .Title }}</h1>
+	{{ with $photo }}
+	{{/* В оригинале фото просто сжималось до 250 px по ширине, height оставался
+	    свой, поэтому Resize, а не Fill: квадрат из фото не режем. */}}
+	{{ with .Resize "250x q85" }}
+	<img src="{{ .RelPermalink }}" width="250" height="{{ .Height }}" alt="{{ $.Title }}" class="photo">
+	{{ end }}
+	{{ end }}
+	{{ .Content }}
+
+	<div class="cb"></div>
+
+	{{ with .Params.downloads }}
+	<h2>Скачать звуки</h2>
+	<div class="sound">
+		{{ range . }}
+		{{ $d := . }}
+		{{ $files := index $mirror .url }}
+		{{ if $files }}
+			{{ range $files }}
+		<a href="{{ .path }}" class="{{ $d.kind }}" download>{{ $d.name }} <small>{{ div (float .size) 1048576.0 | printf "%.1f" }} МБ{{ if gt (len $files) 1 }} · {{ .name }}{{ end }}</small></a>
+			{{ end }}
+		<i class="orig"><a href="{{ $d.url }}" target="_blank" rel="noopener">оригинал на Яндекс.Диске</a></i>
+		{{ else }}
+		<a href="{{ .url }}" class="{{ .kind }}" target="_blank" rel="noopener">{{ .name }}</a>
+		{{ end }}
+		{{ end }}
+	</div> <!-- .sound -->
+	{{ end }}
+
+	{{ range .Params.clips }}
+	<h2>{{ .title | default "Видео" }}</h2>
+	<div class="video">
+		{{ partial "video.html" . }}
+	</div> <!-- .video -->
+	{{ end }}
+</div> <!-- .content -->
+{{ end }}

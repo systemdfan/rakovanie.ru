@@ -1,0 +1,5 @@
+{{/* {{< video "QZuuxucIJxM" >}} или {{< video id="QZuuxucIJxM" title="Видео-оригинал" start="520" >}}
+     Заменяет youtube-iframe: отдаётся только ссылка и превью, ни скриптов, ни встраивания. */}}
+<div class="video">
+	{{ partial "video.html" (dict "id" (.Get 0 | default (.Get "id")) "title" (.Get "title") "start" (.Get "start")) }}
+</div> <!-- .video -->

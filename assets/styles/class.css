@@ -1,0 +1,35 @@
+/* Сброс и утилитарные классы — как в оригинале, без правок. */
+* { margin: 0px; padding: 0px; outline: none; }
+html,body { min-width: 980px; }
+h1,h2,h3,h4,h5,h6 { font-weight: normal; font-size: 1em; }
+a { text-decoration: none; }
+li { list-style-type: none; }
+textarea { resize: none; }
+ul li { list-style-type: disc; }
+ol li { list-style-type: decimal; }
+.cb { clear: both; }
+.fl { float: left; }
+.fr { float: right; }
+.widef { width: 980px; }
+.m0a { margin: 0px auto; }
+.w50 { width: 50%; }
+.w100 { width: 100%; }
+.mh1 { min-height: 1px; }
+.db { display: block; }
+.dib { display: inline-block; }
+.dn { display: none; }
+.posrel { position: relative; }
+.posabs { position: absolute; }
+.posfix { position: fixed; }
+.tal { text-align: left; }
+.tac { text-align: center; }
+.tar { text-align: right; }
+.bold,b,strong { font-weight: bold; }
+.italic,i,em { font-style: italic; }
+.tdu,u { text-decoration: underline; }
+.upper { text-transform: uppercase; }
+.pointer { cursor: pointer; }
+.tdn { text-decoration: none; }
+.bgn { background: none; }
+.bdn { border: none; }
+.wh0 { width: 0px; height: 0px; }

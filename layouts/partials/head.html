@@ -1,0 +1,27 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} / {{ site.Title }}{{ end }}</title>
+<meta name="description" content="{{ .Description | default site.Params.description }}">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="{{ .Permalink }}">
+<link href="{{ "favicon.ico" | relURL }}" type="image/x-icon" rel="icon">
+<link href="{{ "favicon.ico" | relURL }}" type="image/x-icon" rel="shortcut icon">
+{{ with .OutputFormats.Get "rss" }}
+<link href="{{ .RelPermalink }}" rel="alternate" type="application/rss+xml" title="{{ site.Title }}">
+{{ end }}
+{{ if site.Params.googleFonts }}
+{{/* Lobster нужен для заголовков .content h1/h2, как в оригинале */}}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+{{ end }}
+{{/* Стили с хэшем в имени: правка css не должна упираться в кэш браузера. Хэш меняется
+     только вместе с содержимым, поэтому пересборка сама «проталкивает» новый файл. */}}
+{{ range (slice "styles/class.css" "styles/style.css" "styles/choose.css") }}
+{{- with resources.Get . | resources.Fingerprint -}}
+<link href="{{ .RelPermalink }}" type="text/css" rel="stylesheet">
+{{- else -}}
+<link href="{{ . | relURL }}" type="text/css" rel="stylesheet">
+{{- end -}}
+{{ end }}
+{{ template "_internal/opengraph.html" . }}

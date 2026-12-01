@@ -1,0 +1,103 @@
+/* Lobster подключается тегом <link> в layouts/partials/head.html (site.Params.googleFonts). */
+
+html,body { background: url(../images/bg.jpg); overflow-x: hidden; font-family: Verdana, Arial; color: #1e1e1e; }
+
+.header-wrap { background: url(../images/menu.png) no-repeat 50% 0px; margin-bottom: 20px; }
+.header { height: 172px; }
+.header .top { height: 92px; position: relative; }
+/* Иконки соцсетей позиционируются абсолютно и независимо от порядка в разметке.
+   Координаты сняты с исходного сайта: там ссылка .vk центрировалась стилем виджета
+   `.vk { margin: 0 auto }` (margin-left 474px) и только потом сдвигалась на left: 400px.
+   Виджет вырезан, поэтому отступы заданы напрямую — итог тот же. */
+.header .top .logo,
+.header .top .youtube,
+.header .top .vk { position: absolute; }
+.header .top .logo { width: 305px; height: 39px; background: url(../images/logo.png); top: 20px; left: 20px; }
+.header .top .youtube { background: url(../images/youtube.png); top: 29px; left: 830px; }
+.header .top .vk { background: url(../images/vk.png); top: 29px; left: 874px; }
+.header .top .youtube,
+.header .top .vk { width: 32px; height: 32px; opacity: 0.5; }
+.header .top .youtube:hover,
+.header .top .vk:hover { opacity: 1; }
+.header .menu { height: 53px; }
+.header .menu ul li { list-style-type: none; }
+.header .menu>ul>li { display: inline-block; }
+.header .menu>ul>li>span,
+.header .menu>ul>li>a { cursor: pointer; display: block; height: 53px; line-height: 53px; color: #787878; text-shadow: 1px 1px 0px #000; width: 150px; }
+.header .menu>ul>li:hover,
+.header .menu>ul>li.current { background: url(../images/active.png) no-repeat 50% 0px; color: #b0e3ff; text-shadow: 0px 0px 5px rgba(0,161,250,0.6); }
+.header .menu>ul>li:hover>span,
+.header .menu>ul>li:hover>a,
+.header .menu>ul>li.current>span { color: #b0e3ff; text-shadow: 0px 0px 5px rgba(0,161,250,0.6); }
+.header .menu>ul>li.parent:hover>ul { display: block; }
+.header .menu>ul>li.parent>ul { position: absolute; display: none; background: #000; width: 150px; border: 3px solid #2d2d2d; padding: 5px 5px 0px 5px; z-index: 999; }
+.header .menu>ul>li.parent>ul>li { font-size: 14px; text-align: left; border: 1px solid #2d2d2d; margin-bottom: 5px; color: #787878; text-shadow: 1px 1px 0px #000; }
+.header .menu>ul>li.parent>ul>li>a { display: block; color: #787878; padding: 5px 10px; text-shadow: 1px 1px 0px #000; }
+.header .menu>ul>li.parent>ul>li:hover,
+.header .menu>ul>li.parent>ul>li.active { border: 1px solid #19374a; box-shadow: inset 0px 0px 10px 0px #00A5FF; }
+.header .menu>ul>li.parent>ul>li:hover>a,
+.header .menu>ul>li.parent>ul>li.active>a { color: #b0e3ff; text-shadow: 0px 0px 5px rgba(0,161,250,0.6); }
+/* Пункт меню для страницы, которую ещё не перенесли в копию: без ссылки. */
+.header .menu>ul>li.parent>ul>li.stub { color: #4a4a4a; padding: 5px 10px; cursor: default; }
+
+.content { font-family: Georgia; padding: 30px; margin: 0px auto 50px auto; width: 878px; background: #fff; border: 1px solid #000; border-radius: 10px; }
+.content h1,
+.content h2 { font-family: Lobster; text-align: center; }
+.content h1 { font-size: 80px; margin-bottom: 40px; }
+.content h2 { font-size: 40px; margin-bottom: 20px; }
+.content a { color: red; text-decoration: underline; }
+.content ul,
+.content ol,
+.content p { margin-bottom: 20px; }
+.content ul li,
+.content ol li { margin-left: 20px; margin-bottom: 5px; }
+.content .photo { width: 250px; float: left; margin-right: 20px; margin-bottom: 20px; }
+/* Картинки инструкций (скриншоты) не должны вылезать за колонку 878 px. */
+.content img { max-width: 100%; height: auto; }
+/* Скриншот, которого в вебархиве не сохранилось: вместо битой картинки — пунктирная заглушка
+   с именем файла (см. layouts/_default/_markup/render-image.html). */
+.content .lost { display: block; width: 300px; margin: 0 auto 20px auto; padding: 20px 10px; border: 1px dashed #999; border-radius: 6px; text-align: center; color: #999; font-size: 12px; }
+.content .lost i { font-style: normal; font-family: Consolas, monospace; }
+/* Оформление кода и таблиц: в оригинале страниц с кодом не было, добавлено под markdown-версии. */
+.content pre { margin-bottom: 20px; padding: 10px; background: #f4f4f4; border: 1px solid #ddd; border-radius: 5px; overflow-x: auto; }
+.content code,
+.content pre { font-family: Consolas, monospace; font-size: 13px; }
+.content table { margin-bottom: 20px; border-collapse: collapse; }
+.content table th,
+.content table td { border: 1px solid #ddd; padding: 4px 10px; text-align: left; }
+.content table th { background: #f4f4f4; }
+.content blockquote { margin-bottom: 20px; padding-left: 20px; border-left: 4px solid #ddd; color: #555; }
+.content .sound a { display: block; height: 32px; line-height: 32px; margin: 0px auto 20px auto; padding-left: 45px; width: 300px; }
+.content .sound .skype { background: url(../images/skype.png) no-repeat 0px 0px; }
+.content .sound .cs { background: url(../images/cs.png) no-repeat 0px 0px; }
+.content .sound .css { background: url(../images/css.png) no-repeat 0px 0px; }
+.content .sound .dota2 { background: url(../images/dota2.png) no-repeat 0px 0px; }
+/* Архив скачан в sounds/ — кнопка ведёт на локальную копию, это подпись под ней. */
+.content .sound a small { font-size: 11px; color: #999; }
+.content .sound i.orig { display: block; width: 300px; height: auto; margin: -14px auto 20px auto; padding-left: 45px; font-size: 11px; line-height: 14px; font-style: normal; }
+.content .sound i.orig a { display: inline; height: auto; width: auto; margin: 0; padding: 0; background: none; font-size: 11px; line-height: 14px; color: #999; }
+.content .video { text-align: center; }
+.content .video iframe,
+.content .video a { width: 320px; height: 180px; display: inline-block; margin: 5px; position: relative; background: #000; }
+.content .video a,
+.content .video a:hover { opacity: 1; color: #fff; text-decoration: none; }
+.content .video a img { display: block; width: 320px; height: 180px; }
+/* Превью-карточка ролика: вся графика на CSS, проигрывание начинается на переходе на YouTube. */
+.content .video a .play { position: absolute; left: 50%; top: 50%; width: 54px; height: 54px; margin: -27px 0 0 -27px; border-radius: 50%; background: rgba(255,255,255,0.15); color: #fff; font-size: 20px; line-height: 54px; text-align: center; }
+.content .video a .t { position: absolute; left: 0px; right: 0px; bottom: 40px; padding: 0px 12px; font-family: Verdana, Arial; font-size: 12px; line-height: 16px; text-align: center; }
+.content .video a:hover .play { background: #c00; }
+.content .video a.thumb .t { bottom: 0px; padding: 6px 12px; background: rgba(0,0,0,0.65); }
+
+/* Блок ссылок на паблики. В оригинале здесь были два iframe-виджета ВКонтакте — вырезаны. */
+.social { width: 980px; margin: 0px auto 50px auto; color: #fff; }
+.social h2 { font-family: Lobster; height: 40px; line-height: 40px; font-size: 30px; margin-bottom: 10px; }
+.social li { display: inline-block; margin: 0px 5px 10px 5px; }
+.social li a { display: block; height: 42px; line-height: 42px; padding: 0px 18px 0px 50px; border: 1px solid #2d2d2d; border-radius: 10px; background-color: #000; background-repeat: no-repeat; background-position: 10px 5px; color: #787878; text-shadow: 1px 1px 0px #000; }
+.social li a:hover { border: 1px solid #19374a; box-shadow: inset 0px 0px 10px 0px #00A5FF; color: #b0e3ff; }
+.social li.vk a { background-image: url(../images/vk.png); }
+.social li.youtube a { background-image: url(../images/youtube.png); }
+.social .note { font-family: Georgia; font-size: 12px; color: #9a9a9a; }
+
+.footer-wrap { background: url(../images/footer.png) repeat 50% 0px; }
+.footer { height: 102px; color: #fff; line-height: 25px; }
+.footer span { display: table-cell; vertical-align: middle; width: 980px; height: 102px; }

@@ -1,0 +1,13 @@
+{{ with site.Params.social }}
+<div class="social tac">
+	<div class="widef m0a">
+		<h2>Мы в соцсетях</h2>
+		<ul>
+			{{ range . }}
+			<li class="{{ .kind }}"><a href="{{ .url }}" target="_blank" rel="noopener">{{ .name }}</a></li>
+			{{ end }}
+		</ul>
+		<p class="note">Архив сайта арсеналагринча.</p>
+	</div>
+</div> <!-- .social -->
+{{ end }}

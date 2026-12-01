@@ -1,0 +1,3860 @@
+# Локальные копии архивов со звуками: ссылка страницы -> файлы в sounds/.
+# Сгенерировано python scripts/fetch_sounds.py links по _original/sounds-state.json.
+# Пока ссылки нет в этом списке, страница отдаёт ссылку на Яндекс.Диск.
+
+"https://yadi.sk/d/--o9kTQw3kNyE":
+  - path: "/sounds/main/163-sashko-fokin/Sashko.rar"
+    name: "Sashko.rar"
+    size: 1714662
+"https://yadi.sk/d/-3wZdt2iEvtNS":
+  - path: "/sounds/main/354-tolyan-butchershead/tolik_1.6.rar"
+    name: "tolik_1.6.rar"
+    size: 1204060
+"https://yadi.sk/d/-6y2vux9gHoMN":
+  - path: "/sounds/main/maslobaba/маслобаба.rar"
+    name: "маслобаба.rar"
+    size: 2253232
+"https://yadi.sk/d/-GRJx8rH3jurG":
+  - path: "/sounds/main/161-glad-valakas/valakas.rar"
+    name: "valakas.rar"
+    size: 5727778
+"https://yadi.sk/d/-J0mOZlU3k3JY":
+  - path: "/sounds/main/203-dzhonik-makedonskij/makedonskiy_1.6.rar"
+    name: "makedonskiy_1.6.rar"
+    size: 8900459
+"https://yadi.sk/d/-TuQmwKw3k8zg":
+  - path: "/sounds/main/212-lekha-prilip/leha_skype.rar"
+    name: "leha_skype.rar"
+    size: 712427
+"https://yadi.sk/d/-XT_8HUN6ZZZy":
+  - path: "/sounds/main/289-world-of-tanks/tanki_dota.rar"
+    name: "tanki_dota.rar"
+    size: 2317817
+"https://yadi.sk/d/-Zb_ukLU6UXoY":
+  - path: "/sounds/main/286-versuta/versuta.rar"
+    name: "versuta.rar"
+    size: 13323226
+"https://yadi.sk/d/-_YdD3gk3kQ1Z":
+  - path: "/sounds/main/154-folomkin/folomkin_dota.rar"
+    name: "folomkin_dota.rar"
+    size: 35973353
+"https://yadi.sk/d/-aPqRNd_5SNwd":
+  - path: "/sounds/main/278-avtopodstava/podstava.rar"
+    name: "podstava.rar"
+    size: 432801
+"https://yadi.sk/d/-cd_LAC9i8Fq9":
+  - path: "/sounds/main/kate_clapp/klep_1.6.rar"
+    name: "klep_1.6.rar"
+    size: 5408710
+"https://yadi.sk/d/-o4HXES0L2zdZ":
+  - path: "/sounds/main/366-fonarik/fonarik.rar"
+    name: "fonarik.rar"
+    size: 465396
+"https://yadi.sk/d/-p7by28s3k9Dk":
+  - path: "/sounds/main/119-lyubych/lubi41_1.6.rar"
+    name: "lubi41_1.6.rar"
+    size: 37730992
+"https://yadi.sk/d/-wmKAIx03k85T":
+  - path: "/sounds/main/260-ivan-gamas1/гамас_скайп.rar"
+    name: "гамас_скайп.rar"
+    size: 12025721
+"https://yadi.sk/d/-ydGgwZ53jv2o":
+  - path: "/sounds/main/266-pjotr-glants/sukanah_dota.rar"
+    name: "sukanah_dota.rar"
+    size: 1384741
+"https://yadi.sk/d/-zGzEn047NfWn":
+  - path: "/sounds/main/117-abdul/артем савельев.rar"
+    name: "артем савельев.rar"
+    size: 7517395
+"https://yadi.sk/d/00O4z13WgoWbZ":
+  - path: "/sounds/main/devo4ki_motora/motora.rar"
+    name: "motora.rar"
+    size: 7363103
+"https://yadi.sk/d/00m8qMNK3jr2s":
+  - path: "/sounds/main/101-bujnyj-slavik/slavik_buiniy.rar"
+    name: "slavik_buiniy.rar"
+    size: 1455555
+"https://yadi.sk/d/06IJJKA03jwp3":
+  - path: "/sounds/main/134-ded-bom-bom/bom_bom_1.6.rar"
+    name: "bom_bom_1.6.rar"
+    size: 2003625
+"https://yadi.sk/d/0BJqT97x4nUIP":
+  - path: "/sounds/main/276-bich/бич.rar"
+    name: "бич.rar"
+    size: 860420
+"https://yadi.sk/d/0IodjMeySUhxs":
+  - path: "/sounds/main/375-elena-malysheva/малышева.rar"
+    name: "малышева.rar"
+    size: 7633057
+"https://yadi.sk/d/0K3b_MUG3kEy9":
+  - path: "/sounds/main/130-opasnyj-potsik/Pocik_1.6.rar"
+    name: "Pocik_1.6.rar"
+    size: 229453
+"https://yadi.sk/d/0NY2mjOS3kRDM":
+  - path: "/sounds/main/162-yurij/uriy_1.6.rar"
+    name: "uriy_1.6.rar"
+    size: 337649
+"https://yadi.sk/d/0OyZ9lIY3j-9M":
+  - path: "/sounds/main/166-danieldefo/Daniel_defo_dota.rar"
+    name: "Daniel_defo_dota.rar"
+    size: 5709831
+"https://yadi.sk/d/0WSvVuCk3k9OU":
+  - path: "/sounds/main/173-lyutsij/lucifer_1.6.rar"
+    name: "lucifer_1.6.rar"
+    size: 1785688
+"https://yadi.sk/d/0_1lu5hT3k4oT":
+  - path: "/sounds/main/205-evgenij-volnov/вальнов2.rar"
+    name: "вальнов2.rar"
+    size: 3652734
+"https://yadi.sk/d/0bIXbunN3k8NN":
+  - path: "/sounds/main/133-ilya-sapozhnik/sapog_1.6.rar"
+    name: "sapog_1.6.rar"
+    size: 3274620
+"https://yadi.sk/d/0cpqFy1k3jsxD":
+  - path: "/sounds/main/213-vova-zlo/vova.rar"
+    name: "vova.rar"
+    size: 1145832
+"https://yadi.sk/d/0eNREa_t3kFhf":
+  - path: "/sounds/main/191-patsan-v-shapke/shapka_dota.rar"
+    name: "shapka_dota.rar"
+    size: 617755
+"https://yadi.sk/d/0eu8b1qK3k8xW":
+  - path: "/sounds/main/212-lekha-prilip/leha_dota.rar"
+    name: "leha_dota.rar"
+    size: 1293593
+"https://yadi.sk/d/0jk3KIsvYQbaD":
+  - path: "/sounds/main/380-mops/мопс.rar"
+    name: "мопс.rar"
+    size: 1258495
+"https://yadi.sk/d/0m7NTx1f3j4Ga":
+  - path: "/sounds/main/117-abdul/abdulo_rep_1.6.rar"
+    name: "abdulo_rep_1.6.rar"
+    size: 7198576
+"https://yadi.sk/d/0pNXmfkA3kNtM":
+  - path: "/sounds/main/155-roman-shchurij/капетан.rar"
+    name: "капетан.rar"
+    size: 1717406
+"https://yadi.sk/d/0tMbER423kAUD":
+  - path: "/sounds/main/182-mikhal-palych-terentev/prank.rar"
+    name: "prank.rar"
+    size: 1035562
+"https://yadi.sk/d/0uIwiOES3kA6v":
+  - path: "/sounds/main/374-medisson/medison_dota.rar"
+    name: "medison_dota.rar"
+    size: 5852243
+"https://yadi.sk/d/0ut0TqFU3LCMpN":
+  - path: "/sounds/main/groot/groot_dota.rar"
+    name: "groot_dota.rar"
+    size: 2501907
+"https://yadi.sk/d/0wAUPfx13jwqX":
+  - path: "/sounds/main/134-ded-bom-bom/bom bom.rar"
+    name: "bom bom.rar"
+    size: 2636505
+"https://yadi.sk/d/0wjk-1393B5733":
+  - path: "/sounds/main/pikup/pikap_dota.rar"
+    name: "pikap_dota.rar"
+    size: 6989013
+"https://yadi.sk/d/0yri4NIv3jy6e":
+  - path: "/sounds/main/126-dzhigurda/G-gurda_1.6.rar"
+    name: "G-gurda_1.6.rar"
+    size: 5452094
+"https://yadi.sk/d/165ue5y63kQZw":
+  - path: "/sounds/main/193-tsoj/Tsoy_dota.rar"
+    name: "Tsoy_dota.rar"
+    size: 2460678
+"https://yadi.sk/d/1APOhPl_3j6VA":
+  - path: "/sounds/main/198-andrej-nifjodov/Nifedov_dota.rar"
+    name: "Nifedov_dota.rar"
+    size: 6922233
+"https://yadi.sk/d/1Ed814uTEvq7a":
+  - path: "/sounds/main/355-amerika-tv/america.rar"
+    name: "america.rar"
+    size: 4602434
+"https://yadi.sk/d/1FgfP85dRav8H":
+  - path: "/sounds/main/182-mikhal-palych-terentev/dengi2_1.6.rar"
+    name: "dengi2_1.6.rar"
+    size: 888996
+"https://yadi.sk/d/1Mg5otuGfv96q":
+  - path: "/sounds/main/margo/марго.rar"
+    name: "марго.rar"
+    size: 5543740
+"https://yadi.sk/d/1PNiqPGA3xKUA":
+  - path: "/sounds/main/270-utrennyaya-shmara/shmara_dota.rar"
+    name: "shmara_dota.rar"
+    size: 15229656
+"https://yadi.sk/d/1Xaai08Z3kPBb":
+  - path: "/sounds/main/147-sumashedshij-patsan-iz-gta/gta san andreas_1.6.rar"
+    name: "gta san andreas_1.6.rar"
+    size: 1906885
+"https://yadi.sk/d/1jvAXBn33ju7u":
+  - path: "/sounds/main/225-gavno007/gavno_skype.rar"
+    name: "gavno_skype.rar"
+    size: 12737045
+"https://yadi.sk/d/1ksXM6GO3GGieb":
+  - path: "/sounds/main/186-dyadya-valera-miller/miller2.rar"
+    name: "miller2.rar"
+    size: 13310334
+"https://yadi.sk/d/1rvJ2EJYycJxn":
+  - path: "/sounds/main/gitler/hitler.rar"
+    name: "hitler.rar"
+    size: 3249336
+"https://yadi.sk/d/1tC4sDwpgHp3o":
+  - path: "/sounds/main/perviy_raz/первый раз.rar"
+    name: "первый раз.rar"
+    size: 1582172
+"https://yadi.sk/d/1tcUNx3gx6MsQ":
+  - path: "/sounds/main/papi4/папич.rar"
+    name: "папич.rar"
+    size: 14171608
+"https://yadi.sk/d/1xmvUsTQ3kPdJ":
+  - path: "/sounds/main/223-tesak/tesak.rar"
+    name: "tesak.rar"
+    size: 5689560
+"https://yadi.sk/d/2-S2RCia3j1oU":
+  - path: "/sounds/main/135-ozon671games/озон1.rar"
+    name: "озон1.rar"
+    size: 20036231
+"https://yadi.sk/d/23kb7esh3j2mf":
+  - path: "/sounds/main/137-playplanet/Playplanet_1.6.rar"
+    name: "Playplanet_1.6.rar"
+    size: 2002299
+"https://yadi.sk/d/25JB2l1d3kQis":
+  - path: "/sounds/main/116-churka-iz-cheburechnoj/4eburek_dota.rar"
+    name: "4eburek_dota.rar"
+    size: 3807727
+"https://yadi.sk/d/25UmbAHS3jwxD":
+  - path: "/sounds/main/164-denchik/den4ik.rar"
+    name: "den4ik.rar"
+    size: 1031241
+"https://yadi.sk/d/26XZxs8d3kPwx":
+  - path: "/sounds/main/207-ubityj-paren/ubity_1.6.rar"
+    name: "ubity_1.6.rar"
+    size: 561204
+"https://yadi.sk/d/2A6sqwXPevKhw":
+  - path: "/sounds/main/286-versuta/versuta2_dota.rar"
+    name: "versuta2_dota.rar"
+    size: 11857196
+"https://yadi.sk/d/2BoUD04MLzPvT":
+  - path: "/sounds/main/370-yakubovich/pole 4udes_1.6.rar"
+    name: "pole 4udes_1.6.rar"
+    size: 7301482
+"https://yadi.sk/d/2Cl4MXZQ3k5iG":
+  - path: "/sounds/main/215-egorka-zashibu/egorka_dota.rar"
+    name: "egorka_dota.rar"
+    size: 18059121
+"https://yadi.sk/d/2Cwga4ZuewiCT":
+  - path: "/sounds/main/kapitan_slonik/kapitan_slonik.rar"
+    name: "kapitan_slonik.rar"
+    size: 3210417
+"https://yadi.sk/d/2HLnzEhG3k9XS":
+  - path: "/sounds/main/120-maks-100500/100500_1.6.rar"
+    name: "100500_1.6.rar"
+    size: 3342514
+"https://yadi.sk/d/2Htj6srL8kEpx":
+  - path: "/sounds/main/305-glavnyj-admin-mdk/админ мдк 2.rar"
+    name: "админ мдк 2.rar"
+    size: 517579
+"https://yadi.sk/d/2IYfMZOp3kFuZ":
+  - path: "/sounds/main/217-petukh-fortochnik/petuh_skype.rar"
+    name: "petuh_skype.rar"
+    size: 2426448
+"https://yadi.sk/d/2J8Q3EQ-3k4BC":
+  - path: "/sounds/main/178-dukhast-vyacheslavych/Du_hast_dota.rar"
+    name: "Du_hast_dota.rar"
+    size: 1174400
+"https://yadi.sk/d/2O8YDe163k6lC":
+  - path: "/sounds/main/169-zhirinovskij/Jirik.rar"
+    name: "Jirik.rar"
+    size: 5533188
+"https://yadi.sk/d/2QD4MuuYAmAiv":
+  - path: "/sounds/main/162-yurij/юрий.rar"
+    name: "юрий.rar"
+    size: 3254228
+"https://yadi.sk/d/2QODMKoFCAXUU":
+  - path: "/sounds/main/335-gufovskij/gufovskiy_1.6.rar"
+    name: "gufovskiy_1.6.rar"
+    size: 6190327
+"https://yadi.sk/d/2RhWra_M3kAn7":
+  - path: "/sounds/main/172-mudak-s-kastinga-na-dom2/dom2.rar"
+    name: "dom2.rar"
+    size: 2344573
+"https://yadi.sk/d/2TfVJJHX3jrWd":
+  - path: "/sounds/main/209-v-ebych-propisat/veronika skype.rar"
+    name: "veronika skype.rar"
+    size: 3579290
+"https://yadi.sk/d/2UuhjuC06UXse":
+  - path: "/sounds/main/286-versuta/версута.rar"
+    name: "версута.rar"
+    size: 13358325
+"https://yadi.sk/d/2VQezYIy3kE9h":
+  - path: "/sounds/main/224-neposredstvenno-kakha/kaha_1.6.rar"
+    name: "kaha_1.6.rar"
+    size: 2881344
+"https://yadi.sk/d/2Vk7A9rU3jrpv":
+  - path: "/sounds/main/187-valera-volnov-rak/rak.rar"
+    name: "rak.rar"
+    size: 7066354
+"https://yadi.sk/d/2Wod9i34zVbQ5":
+  - path: "/sounds/main/pasha_tehnik/pasha2_1.6.rar"
+    name: "pasha2_1.6.rar"
+    size: 28539128
+"https://yadi.sk/d/2a8EVgL_SUibZ":
+  - path: "/sounds/main/375-elena-malysheva/malisheva.rar"
+    name: "malisheva.rar"
+    size: 7931055
+"https://yadi.sk/d/2a_rln2w3kOM7":
+  - path: "/sounds/main/206-sinego-s-progiba/sinego.rar"
+    name: "sinego.rar"
+    size: 649043
+"https://yadi.sk/d/2cg5tvlbgERXR":
+  - path: "/sounds/main/obkradenniy/обокраденный.rar"
+    name: "обокраденный.rar"
+    size: 8313311
+"https://yadi.sk/d/2hhBh0BibwgrR":
+  - path: "/sounds/main/petrosyan/petrosyan_dota.rar"
+    name: "petrosyan_dota.rar"
+    size: 17103584
+"https://yadi.sk/d/2nHdjT123k8n3":
+  - path: "/sounds/main/105-kolya-dolbon/dolbon.rar"
+    name: "dolbon.rar"
+    size: 2361892
+"https://yadi.sk/d/2rkFb4Bd3kB3Q":
+  - path: "/sounds/main/156-narkoman-pavlik/Pavlik.rar"
+    name: "Pavlik.rar"
+    size: 2203749
+"https://yadi.sk/d/2u0-_CGf8CxF6":
+  - path: "/sounds/main/103-big-hassla/биг хасл.rar"
+    name: "биг хасл.rar"
+    size: 11232028
+"https://yadi.sk/d/2v7puQqpf9TZf":
+  - path: "/sounds/main/brat_2/брат.rar"
+    name: "брат.rar"
+    size: 1692039
+"https://yadi.sk/d/30R4SgBqhT8bz":
+  - path: "/sounds/main/gopnik/gopnik.rar"
+    name: "gopnik.rar"
+    size: 2553176
+"https://yadi.sk/d/32m3xzMO6ZZaA":
+  - path: "/sounds/main/289-world-of-tanks/Танки.rar"
+    name: "Танки.rar"
+    size: 1329686
+"https://yadi.sk/d/36gQXQMM3j5aQ":
+  - path: "/sounds/main/124-aljona-piskun/piskun.rar"
+    name: "piskun.rar"
+    size: 3547572
+"https://yadi.sk/d/3EFy2_YURatzB":
+  - path: "/sounds/main/182-mikhal-palych-terentev/как с деньгами2.rar"
+    name: "как с деньгами2.rar"
+    size: 567811
+"https://yadi.sk/d/3F7jV6xM3jqmc":
+  - path: "/sounds/main/244-bratan-info/bratan_info_dota.rar"
+    name: "bratan_info_dota.rar"
+    size: 9622221
+"https://yadi.sk/d/3PZIyoYg3j5cE":
+  - path: "/sounds/main/124-aljona-piskun/piskun_1.6.rar"
+    name: "piskun_1.6.rar"
+    size: 2679289
+"https://yadi.sk/d/3Q5xJ2Je8LFiu":
+  - path: "/sounds/main/299-epicheskoe-priznanie/признание.rar"
+    name: "признание.rar"
+    size: 3633893
+"https://yadi.sk/d/3QhQBNzX3FJisL":
+  - path: "/sounds/main/gobzavr/gobzavr_1.6.rar"
+    name: "gobzavr_1.6.rar"
+    size: 35920797
+"https://yadi.sk/d/3UhckFqE3j6AQ":
+  - path: "/sounds/main/216-andrej-mne-po/andrei_po.rar"
+    name: "andrei_po.rar"
+    size: 1399001
+"https://yadi.sk/d/3XZ-k1CX3j6Bo":
+  - path: "/sounds/main/216-andrej-mne-po/andrei_po_1.6.rar"
+    name: "andrei_po_1.6.rar"
+    size: 1037639
+"https://yadi.sk/d/3hTwcUK4gHnvc":
+  - path: "/sounds/main/sasai_lalka/sasai_lalka.rar"
+    name: "sasai_lalka.rar"
+    size: 4433215
+"https://yadi.sk/d/3m8TlNLZ3qMTW":
+  - path: "/sounds/main/267-kotejka/koteika_dota.rar"
+    name: "koteika_dota.rar"
+    size: 6686264
+"https://yadi.sk/d/3muVHlzrYQbt9":
+  - path: "/sounds/main/380-mops/mops.rar"
+    name: "mops.rar"
+    size: 1243251
+"https://yadi.sk/d/3nhxkL3I3k9G6":
+  - path: "/sounds/main/119-lyubych/lubi41.rar"
+    name: "lubi41.rar"
+    size: 49328428
+"https://yadi.sk/d/3oXKcTLGJhxtd":
+  - path: "/sounds/main/361-glados/гладос.rar"
+    name: "гладос.rar"
+    size: 18734895
+"https://yadi.sk/d/3yLsUwM58CxJq":
+  - path: "/sounds/main/103-big-hassla/big hassla 3.rar"
+    name: "big hassla 3.rar"
+    size: 4767452
+"https://yadi.sk/d/439qnHT63kNs8":
+  - path: "/sounds/main/155-roman-shchurij/kapitan_dota.rar"
+    name: "kapitan_dota.rar"
+    size: 2395043
+"https://yadi.sk/d/49qlecIE3kPcF":
+  - path: "/sounds/main/223-tesak/tesak_1.6.rar"
+    name: "tesak_1.6.rar"
+    size: 4324515
+"https://yadi.sk/d/4YxqVDNI3kG8V":
+  - path: "/sounds/main/157-plokhoj-santa/santa_dota.rar"
+    name: "santa_dota.rar"
+    size: 5251265
+"https://yadi.sk/d/4adaNbkLEvtFZ":
+  - path: "/sounds/main/354-tolyan-butchershead/толик.rar"
+    name: "толик.rar"
+    size: 1585988
+"https://yadi.sk/d/4fXSwXoo3kPAh":
+  - path: "/sounds/main/147-sumashedshij-patsan-iz-gta/gta san andreas.rar"
+    name: "gta san andreas.rar"
+    size: 2473547
+"https://yadi.sk/d/4h8u6_VX3NXxzV":
+  - path: "/sounds/main/pikup/marina_1.6.rar"
+    name: "marina_1.6.rar"
+    size: 6927143
+"https://yadi.sk/d/4iZgSnTm3kHsv":
+  - path: "/sounds/main/180-roma-shirokov/roman_1.6.rar"
+    name: "roman_1.6.rar"
+    size: 681215
+"https://yadi.sk/d/4joCZTJC3kHHO":
+  - path: "/sounds/main/165-realnyj-patsan-v-mentovke/artem_1.6.rar"
+    name: "artem_1.6.rar"
+    size: 1368005
+"https://yadi.sk/d/4kYNHWsj3kAfp":
+  - path: "/sounds/main/249-misha-mavashi/mavashi_1.6.rar"
+    name: "mavashi_1.6.rar"
+    size: 3041100
+"https://yadi.sk/d/4medhhrU3jp6D":
+  - path: "/sounds/main/214-baba-otvetila-za-bazar/baba_1.6.rar"
+    name: "baba_1.6.rar"
+    size: 178831
+"https://yadi.sk/d/4x6UwkSC3j049":
+  - path: "/sounds/main/149-guf/guf_1.6.rar"
+    name: "guf_1.6.rar"
+    size: 2919931
+"https://yadi.sk/d/4ydPtSYEAL942":
+  - path: "/sounds/main/321-khakhol/hahol.rar"
+    name: "hahol.rar"
+    size: 2101770
+"https://yadi.sk/d/51x4J8k83kOFb":
+  - path: "/sounds/main/153-seronkheliya/seronheliya_dota.rar"
+    name: "seronheliya_dota.rar"
+    size: 16059090
+"https://yadi.sk/d/5AFiz-t_3j6xS":
+  - path: "/sounds/main/179-andryusha-tyurin/andrusha.rar"
+    name: "andrusha.rar"
+    size: 1308194
+"https://yadi.sk/d/5F5IufJr3kR2y":
+  - path: "/sounds/main/158-yulya-gulyaeva/gulyaeva_dota.rar"
+    name: "gulyaeva_dota.rar"
+    size: 7447675
+"https://yadi.sk/d/5UBrvaTO3k4mZ":
+  - path: "/sounds/main/205-evgenij-volnov/volnov2.rar"
+    name: "volnov2.rar"
+    size: 4095537
+"https://yadi.sk/d/5UY43FNu3kOH9":
+  - path: "/sounds/main/153-seronkheliya/Seronheliya.rar"
+    name: "Seronheliya.rar"
+    size: 9151766
+"https://yadi.sk/d/5VenMfXIxRRpV":
+  - path: "/sounds/main/optimus/optimus gang_dota.rar"
+    name: "optimus gang_dota.rar"
+    size: 11545870
+"https://yadi.sk/d/5_gQngDh3k9cb":
+  - path: "/sounds/main/138-maksim-doshi/doshi.rar"
+    name: "doshi.rar"
+    size: 9023949
+"https://yadi.sk/d/5drTNJYai5pAg":
+  - path: "/sounds/main/beatbox/битбоксер.rar"
+    name: "битбоксер.rar"
+    size: 3720802
+"https://yadi.sk/d/5hbV-ZfO3izZ4":
+  - path: "/sounds/main/197-blacksilverufa/artur_1.6.rar"
+    name: "artur_1.6.rar"
+    size: 1396268
+"https://yadi.sk/d/5hb_MuaO3kEkn":
+  - path: "/sounds/main/188-oleg-parkhimchik/oleg_dota.rar"
+    name: "oleg_dota.rar"
+    size: 16555841
+"https://yadi.sk/d/5pR8Kktm3jv4o":
+  - path: "/sounds/main/102-glad-navaro/shkolota_dota.rar"
+    name: "shkolota_dota.rar"
+    size: 1619822
+"https://yadi.sk/d/5s__1LlY7C8E8":
+  - path: "/sounds/main/292-mario/mario_dota.rar"
+    name: "mario_dota.rar"
+    size: 24190891
+"https://yadi.sk/d/60dJy65cJLS2n":
+  - path: "/sounds/main/360-zadornov/zadornov_dota.rar"
+    name: "zadornov_dota.rar"
+    size: 15277289
+"https://yadi.sk/d/6F3bPgxS3kNiU":
+  - path: "/sounds/main/115-roman-petrovich-pp/pisda_pidor_dota.rar"
+    name: "pisda_pidor_dota.rar"
+    size: 5311417
+"https://yadi.sk/d/6Hz1TOc73kATJ":
+  - path: "/sounds/main/182-mikhal-palych-terentev/prank_1.6.rar"
+    name: "prank_1.6.rar"
+    size: 795357
+"https://yadi.sk/d/6N2vYtkv3j6WU":
+  - path: "/sounds/main/198-andrej-nifjodov/nifedov_1.6.rar"
+    name: "nifedov_1.6.rar"
+    size: 3041871
+"https://yadi.sk/d/6OiJIka34nUYf":
+  - path: "/sounds/main/276-bich/bi4_dota.rar"
+    name: "bi4_dota.rar"
+    size: 8314265
+"https://yadi.sk/d/6YLgYmwI3j1hG":
+  - path: "/sounds/main/135-ozon671games/ozon5.rar"
+    name: "ozon5.rar"
+    size: 34874306
+"https://yadi.sk/d/6_MiVkys3kE89":
+  - path: "/sounds/main/224-neposredstvenno-kakha/kaha_dota.rar"
+    name: "kaha_dota.rar"
+    size: 7398723
+"https://yadi.sk/d/6aEAnaIphuNPY":
+  - path: "/sounds/main/sahar/сахар.rar"
+    name: "сахар.rar"
+    size: 2930317
+"https://yadi.sk/d/6gZP-BR4w2GAP":
+  - path: "/sounds/main/karina/karina_dota.rar"
+    name: "karina_dota.rar"
+    size: 76851094
+"https://yadi.sk/d/6jrYyD7VgEYC5":
+  - path: "/sounds/main/mider/мид.rar"
+    name: "мид.rar"
+    size: 3661319
+"https://yadi.sk/d/6n9qNmsVYSvDd":
+  - path: "/sounds/main/381-kingpin/kingpin_dota.rar"
+    name: "kingpin_dota.rar"
+    size: 9131054
+"https://yadi.sk/d/6q4tbyRgeySxc":
+  - path: "/sounds/main/dressirovka/дресс.rar"
+    name: "дресс.rar"
+    size: 1340944
+"https://yadi.sk/d/6uBhhK7P41fLE":
+  - path: "/sounds/main/117-abdul/охота 2.rar"
+    name: "охота 2.rar"
+    size: 9847051
+"https://yadi.sk/d/75TyfjTt3j6Ra":
+  - path: "/sounds/main/198-andrej-nifjodov/нифёдов.rar"
+    name: "нифёдов.rar"
+    size: 3774281
+"https://yadi.sk/d/793pPhUP3izt8":
+  - path: "/sounds/main/258-damirik87/dinamit_dota.rar"
+    name: "dinamit_dota.rar"
+    size: 3528050
+"https://yadi.sk/d/79HGCZcNhT8eo":
+  - path: "/sounds/main/gopnik/gopnik_1.6.rar"
+    name: "gopnik_1.6.rar"
+    size: 1911814
+"https://yadi.sk/d/79u2U9vM3j55e":
+  - path: "/sounds/main/210-aljo-militsiya/ale_miliciya_dota.rar"
+    name: "ale_miliciya_dota.rar"
+    size: 5425965
+"https://yadi.sk/d/7Ax7sAmEx6Mje":
+  - path: "/sounds/main/papi4/papi4_dota.rar"
+    name: "papi4_dota.rar"
+    size: 27614554
+"https://yadi.sk/d/7C96qY24CAXRZ":
+  - path: "/sounds/main/335-gufovskij/gufovskiy.rar"
+    name: "gufovskiy.rar"
+    size: 8292569
+"https://yadi.sk/d/7GZFUVJs3kHVO":
+  - path: "/sounds/main/190-roma-zhjolud/желудь.rar"
+    name: "желудь.rar"
+    size: 3269313
+"https://yadi.sk/d/7I_p2LVh3j4jC":
+  - path: "/sounds/main/202-admin-iz-cs-1-6/Админ.rar"
+    name: "Админ.rar"
+    size: 811556
+"https://yadi.sk/d/7JcAfQss3juPi":
+  - path: "/sounds/main/142-gagatun/gaga_eng.rar"
+    name: "gaga_eng.rar"
+    size: 3347169
+"https://yadi.sk/d/7MNBFXXkBKpMY":
+  - path: "/sounds/main/331-rak-s-gareny/rak s garenu.rar"
+    name: "rak s garenu.rar"
+    size: 12353657
+"https://yadi.sk/d/7NJmnTySdeeSt":
+  - path: "/sounds/main/dagestanec/dagestan.rar"
+    name: "dagestan.rar"
+    size: 6379411
+"https://yadi.sk/d/7PpuVQhuLBwWE":
+  - path: "/sounds/main/159-tolik-s-rostova/strapon_dota.rar"
+    name: "strapon_dota.rar"
+    size: 7604310
+"https://yadi.sk/d/7SMXZJu7ewiEV":
+  - path: "/sounds/main/kapitan_slonik/kapitan_slonik_1.6.rar"
+    name: "kapitan_slonik_1.6.rar"
+    size: 2399677
+"https://yadi.sk/d/7YsvrvSUgDqUb":
+  - path: "/sounds/main/drug_stasa/drug _stasa_1.6.rar"
+    name: "drug _stasa_1.6.rar"
+    size: 2968509
+"https://yadi.sk/d/7ZNeerCHbW6fx":
+  - path: "/sounds/main/117-abdul/ohota5_1.6.rar"
+    name: "ohota5_1.6.rar"
+    size: 11030877
+"https://yadi.sk/d/7hwuK6qp3k4Ds":
+  - path: "/sounds/main/178-dukhast-vyacheslavych/du_hast_1.6.rar"
+    name: "du_hast_1.6.rar"
+    size: 510871
+"https://yadi.sk/d/7iKWEci63j-PG":
+  - path: "/sounds/main/128-dirty-monk/Dirty monk4_1.6.rar"
+    name: "Dirty monk4_1.6.rar"
+    size: 17990496
+"https://yadi.sk/d/7nf84RZ6DsJb2":
+  - path: "/sounds/main/350-xseriouspeoplex/хитман.rar"
+    name: "хитман.rar"
+    size: 4324904
+"https://yadi.sk/d/7oLZf7lp3kHvB":
+  - path: "/sounds/main/180-roma-shirokov/roman_dota.rar"
+    name: "roman_dota.rar"
+    size: 1546314
+"https://yadi.sk/d/7t5VtxaKguMBJ":
+  - path: "/sounds/main/lolersha/lolersha_dota.rar"
+    name: "lolersha_dota.rar"
+    size: 2255146
+"https://yadi.sk/d/7ySIbu2U3juQy":
+  - path: "/sounds/main/142-gagatun/gagatun_1.6.rar"
+    name: "gagatun_1.6.rar"
+    size: 2955289
+"https://yadi.sk/d/7zauwN0xeySvr":
+  - path: "/sounds/main/dressirovka/dress_dota.rar"
+    name: "dress_dota.rar"
+    size: 2650892
+"https://yadi.sk/d/808w9nisdcLWi":
+  - path: "/sounds/main/bukin/bukin_dota.rar"
+    name: "bukin_dota.rar"
+    size: 26588827
+"https://yadi.sk/d/873kYRAE38MKvB":
+  - path: "/sounds/main/drujko/drujko_1.6.rar"
+    name: "drujko_1.6.rar"
+    size: 5210049
+"https://yadi.sk/d/889v0-Z23jsyh":
+  - path: "/sounds/main/213-vova-zlo/vova_1.6.rar"
+    name: "vova_1.6.rar"
+    size: 887002
+"https://yadi.sk/d/8F9liF7f3jqbu":
+  - path: "/sounds/main/114-belyj/beliy.rar"
+    name: "beliy.rar"
+    size: 2755281
+"https://yadi.sk/d/8JqONmO43jrLJ":
+  - path: "/sounds/main/208-bydlo-turist/быдло.rar"
+    name: "быдло.rar"
+    size: 990828
+"https://yadi.sk/d/8KEWcNrschT52":
+  - path: "/sounds/main/117-abdul/самочувствие.rar"
+    name: "самочувствие.rar"
+    size: 8128631
+"https://yadi.sk/d/8MELGOXH3kQd4":
+  - path: "/sounds/main/250-chubakka/чебака скайп.rar"
+    name: "чебака скайп.rar"
+    size: 504934
+"https://yadi.sk/d/8MPJElCUUVp5W":
+  - path: "/sounds/main/377-neznajka/незнайка.rar"
+    name: "незнайка.rar"
+    size: 3296187
+"https://yadi.sk/d/8MQPPZvp3jv-4":
+  - path: "/sounds/main/102-glad-navaro/shkolota.rar"
+    name: "shkolota.rar"
+    size: 927508
+"https://yadi.sk/d/8Us4xyEY3j4Pm":
+  - path: "/sounds/main/117-abdul/Biboran_dota.rar"
+    name: "Biboran_dota.rar"
+    size: 11826001
+"https://yadi.sk/d/8XCuSVB93kGDr":
+  - path: "/sounds/main/189-povar/povor_dota.rar"
+    name: "povor_dota.rar"
+    size: 1089753
+"https://yadi.sk/d/8dv6DS-pcHswL":
+  - path: "/sounds/main/bikov/bikov.rar"
+    name: "bikov.rar"
+    size: 4356304
+"https://yadi.sk/d/8fO9mwfV3kQvw":
+  - path: "/sounds/main/183-eldar-brodvej/brodvei.rar"
+    name: "brodvei.rar"
+    size: 1887607
+"https://yadi.sk/d/8gSIAy5-9RZoy":
+  - path: "/sounds/main/314-jesus-avgn/jesus.rar"
+    name: "jesus.rar"
+    size: 5050773
+"https://yadi.sk/d/8imTOmin41fAn":
+  - path: "/sounds/main/117-abdul/ohota2_1.6.rar"
+    name: "ohota2_1.6.rar"
+    size: 7267034
+"https://yadi.sk/d/8kPSTXL8goWxa":
+  - path: "/sounds/main/devo4ki_motora/мотора.rar"
+    name: "мотора.rar"
+    size: 7635185
+"https://yadi.sk/d/8ov7o-Wt7C8A2":
+  - path: "/sounds/main/292-mario/марио.rar"
+    name: "марио.rar"
+    size: 16229555
+"https://yadi.sk/d/8pjjiQdd3jwb3":
+  - path: "/sounds/main/174-dasha-perel/perdel_dota.rar"
+    name: "perdel_dota.rar"
+    size: 8384543
+"https://yadi.sk/d/8sYeBR2HgWvzN":
+  - path: "/sounds/main/babka_haker/babka_haker.rar"
+    name: "babka_haker.rar"
+    size: 5975160
+"https://yadi.sk/d/8z5J-Chy3k8_9":
+  - path: "/sounds/main/145-klyuvozhor/страус.rar"
+    name: "страус.rar"
+    size: 1195533
+"https://yadi.sk/d/91B0UR0Rfrf3e":
+  - path: "/sounds/main/obzor4ik/obzor4ik_1.6.rar"
+    name: "obzor4ik_1.6.rar"
+    size: 4332398
+"https://yadi.sk/d/9BQRyp0tewhrR":
+  - path: "/sounds/main/maslaev/maslaev_dota.rar"
+    name: "maslaev_dota.rar"
+    size: 3299203
+"https://yadi.sk/d/9DP2AWQF5jq-1":
+  - path: "/sounds/main/280-zhestokaya-draka/draka_1.6.rar"
+    name: "draka_1.6.rar"
+    size: 1030821
+"https://yadi.sk/d/9PWNVyy43GGhmR":
+  - path: "/sounds/main/ramis/ramis_dota.rar"
+    name: "ramis_dota.rar"
+    size: 18823905
+"https://yadi.sk/d/9QnDH6h5Abanj":
+  - path: "/sounds/main/322-astakhov-sergij/astahov_dota.rar"
+    name: "astahov_dota.rar"
+    size: 19669992
+"https://yadi.sk/d/9hvvudpEewi9a":
+  - path: "/sounds/main/kapitan_slonik/генерал.rar"
+    name: "генерал.rar"
+    size: 3274150
+"https://yadi.sk/d/9itt1wo5Bwxbk":
+  - path: "/sounds/main/333-bukhaya-shkolota/buhaya shkolota_dota.rar"
+    name: "buhaya shkolota_dota.rar"
+    size: 3362417
+"https://yadi.sk/d/9mFBcf1-3kQvO":
+  - path: "/sounds/main/183-eldar-brodvej/brodvei_1.6.rar"
+    name: "brodvei_1.6.rar"
+    size: 1444724
+"https://yadi.sk/d/9pQDbtyB3izpu":
+  - path: "/sounds/main/258-damirik87/динамит.rar"
+    name: "динамит.rar"
+    size: 1763385
+"https://yadi.sk/d/9sudbUoJ3kOUA":
+  - path: "/sounds/main/181-slavik-nezamenimyj/gagarin_dota.rar"
+    name: "gagarin_dota.rar"
+    size: 9118643
+"https://yadi.sk/d/A-80I4GK3kRL8":
+  - path: "/sounds/main/140-ya-tebya-shchas-slomayu/ya tebya slomau_1.6.rar"
+    name: "ya tebya slomau_1.6.rar"
+    size: 507349
+"https://yadi.sk/d/A3rjnj-mRavPp":
+  - path: "/sounds/main/182-mikhal-palych-terentev/dengi2_dota.rar"
+    name: "dengi2_dota.rar"
+    size: 2133009
+"https://yadi.sk/d/A5jkeE0t3jw7u":
+  - path: "/sounds/main/122-gomogej/gomogei_1.6.rar"
+    name: "gomogei_1.6.rar"
+    size: 1191151
+"https://yadi.sk/d/A8DbIzzbUVpFi":
+  - path: "/sounds/main/377-neznajka/neznaika_dota.rar"
+    name: "neznaika_dota.rar"
+    size: 6598060
+"https://yadi.sk/d/ABWVnijfguM8V":
+  - path: "/sounds/main/lolersha/lolersha_1.6.rar"
+    name: "lolersha_1.6.rar"
+    size: 923387
+"https://yadi.sk/d/ADwbM03G3kG71":
+  - path: "/sounds/main/157-plokhoj-santa/Santa_1.6.rar"
+    name: "Santa_1.6.rar"
+    size: 2280008
+"https://yadi.sk/d/AH8zdxc93j-1a":
+  - path: "/sounds/main/166-danieldefo/Daniel_defo_1.6.rar"
+    name: "Daniel_defo_1.6.rar"
+    size: 2500632
+"https://yadi.sk/d/AKW7uRfI3kDyZ":
+  - path: "/sounds/main/146-nemetskij-gejmer/nemec_dota.rar"
+    name: "nemec_dota.rar"
+    size: 6148968
+"https://yadi.sk/d/AM3uZ_D9hT8ht":
+  - path: "/sounds/main/gopnik/gopnik_dota.rar"
+    name: "gopnik_dota.rar"
+    size: 4712540
+"https://yadi.sk/d/AM9cEZXX3DzXY9":
+  - path: "/sounds/main/shurigina/shurigina.rar"
+    name: "shurigina.rar"
+    size: 3543009
+"https://yadi.sk/d/AMrD70N735oxXS":
+  - path: "/sounds/main/370-yakubovich/yakubevi4 2_1.6.rar"
+    name: "yakubevi4 2_1.6.rar"
+    size: 8458235
+"https://yadi.sk/d/AOhBP5otYSudk":
+  - path: "/sounds/main/381-kingpin/Kingpin.rar"
+    name: "Kingpin.rar"
+    size: 5213570
+"https://yadi.sk/d/APxd1fZn3j1fY":
+  - path: "/sounds/main/135-ozon671games/ozon6715_dota.rar"
+    name: "ozon6715_dota.rar"
+    size: 62028699
+"https://yadi.sk/d/AT3W7Uk53qMOO":
+  - path: "/sounds/main/267-kotejka/koteika.rar"
+    name: "koteika.rar"
+    size: 3800771
+"https://yadi.sk/d/AXPIMK31g5aSA":
+  - path: "/sounds/main/rocotop/rokotop_1.6.rar"
+    name: "rokotop_1.6.rar"
+    size: 3286605
+"https://yadi.sk/d/AYtyYxgJi5p7M":
+  - path: "/sounds/main/beatbox/beatbox_1.6.rar"
+    name: "beatbox_1.6.rar"
+    size: 2878178
+"https://yadi.sk/d/A_xueL2j3jwYU":
+  - path: "/sounds/main/174-dasha-perel/perdel.rar"
+    name: "perdel.rar"
+    size: 4754407
+"https://yadi.sk/d/AaS-e7kmhT8ko":
+  - path: "/sounds/main/gopnik/гопник.rar"
+    name: "гопник.rar"
+    size: 2556521
+"https://yadi.sk/d/ApGE23G43jsG5":
+  - path: "/sounds/main/132-viktor-puzo/Puzo_1.6.rar"
+    name: "Puzo_1.6.rar"
+    size: 2635794
+"https://yadi.sk/d/AvKnG6k0AmApv":
+  - path: "/sounds/main/162-yurij/uriy2.rar"
+    name: "uriy2.rar"
+    size: 3183180
+"https://yadi.sk/d/B-Iji_ac3kFxd":
+  - path: "/sounds/main/217-petukh-fortochnik/petuh_1.6.rar"
+    name: "petuh_1.6.rar"
+    size: 1887161
+"https://yadi.sk/d/B738RAOKRvNbA":
+  - path: "/sounds/main/119-lyubych/lubi4_pravoseki_1.6.rar"
+    name: "lubi4_pravoseki_1.6.rar"
+    size: 1788786
+"https://yadi.sk/d/BCNDm9Mr75XwG":
+  - path: "/sounds/main/291-vjlink/vjlink_dota.rar"
+    name: "vjlink_dota.rar"
+    size: 40772027
+"https://yadi.sk/d/BD0iBuOr3kGpJ":
+  - path: "/sounds/main/184-pyanaya-studentka/studentka_dota.rar"
+    name: "studentka_dota.rar"
+    size: 2693991
+"https://yadi.sk/d/BDNodIvA7cnlo":
+  - path: "/sounds/main/295-admin-mdk/админ мдк.rar"
+    name: "админ мдк.rar"
+    size: 932514
+"https://yadi.sk/d/BFJta09b3jqpK":
+  - path: "/sounds/main/244-bratan-info/bratan_info.rar"
+    name: "bratan_info.rar"
+    size: 5212107
+"https://yadi.sk/d/BFjxciBy3jtMS":
+  - path: "/sounds/main/219-volodya-medved/medved_dota.rar"
+    name: "medved_dota.rar"
+    size: 14484090
+"https://yadi.sk/d/BHdDYLgK3kPxl":
+  - path: "/sounds/main/207-ubityj-paren/ubituy_dota.rar"
+    name: "ubituy_dota.rar"
+    size: 1290748
+"https://yadi.sk/d/BIwXTKND3kHdS":
+  - path: "/sounds/main/257-roma-mekhanik/mehanik_dota.rar"
+    name: "mehanik_dota.rar"
+    size: 8781862
+"https://yadi.sk/d/BLFj-7vREG4gg":
+  - path: "/sounds/main/352-ty-dumal-ob-etom/ti dumal ob etom.rar"
+    name: "ti dumal ob etom.rar"
+    size: 610697
+"https://yadi.sk/d/BQZJqlp63kQks":
+  - path: "/sounds/main/116-churka-iz-cheburechnoj/чебуречная.rar"
+    name: "чебуречная.rar"
+    size: 486019
+"https://yadi.sk/d/Bc8A7JMNbwgpk":
+  - path: "/sounds/main/petrosyan/Петросян.rar"
+    name: "Петросян.rar"
+    size: 8619273
+"https://yadi.sk/d/BgzJu19d7C8BS":
+  - path: "/sounds/main/292-mario/mario.rar"
+    name: "mario.rar"
+    size: 12731182
+"https://yadi.sk/d/BkbpH-sdbKskR":
+  - path: "/sounds/main/porn/porn_1.6.rar"
+    name: "porn_1.6.rar"
+    size: 4426541
+"https://yadi.sk/d/BnYlH_BW9RZmR":
+  - path: "/sounds/main/314-jesus-avgn/jesus_1.6.rar"
+    name: "jesus_1.6.rar"
+    size: 3810566
+"https://yadi.sk/d/BpDatAPBgWw3v":
+  - path: "/sounds/main/babka_haker/бабка_хакер.rar"
+    name: "бабка_хакер.rar"
+    size: 15243269
+"https://yadi.sk/d/BuB8fAFuewgyY":
+  - path: "/sounds/main/139-zelenyj-slonik/братишка.rar"
+    name: "братишка.rar"
+    size: 6101315
+"https://yadi.sk/d/BuhDdrA3g5aTb":
+  - path: "/sounds/main/rocotop/rokotop_dota.rar"
+    name: "rokotop_dota.rar"
+    size: 8091117
+"https://yadi.sk/d/BxItFpVO3kHIQ":
+  - path: "/sounds/main/165-realnyj-patsan-v-mentovke/Artem_dota.rar"
+    name: "Artem_dota.rar"
+    size: 3188074
+"https://yadi.sk/d/C2ROsl3MDsJVW":
+  - path: "/sounds/main/350-xseriouspeoplex/hitman_1.6.rar"
+    name: "hitman_1.6.rar"
+    size: 3285493
+"https://yadi.sk/d/C5JZaa5d3kQ7k":
+  - path: "/sounds/main/255-fura-ubijtsa/fura_dota.rar"
+    name: "fura_dota.rar"
+    size: 1760523
+"https://yadi.sk/d/C7IpqU64MMWKo":
+  - path: "/sounds/main/371-fizruk/физрук.rar"
+    name: "физрук.rar"
+    size: 2722877
+"https://yadi.sk/d/CBQaO3uIMMWEp":
+  - path: "/sounds/main/371-fizruk/fizruk_dota.rar"
+    name: "fizruk_dota.rar"
+    size: 5462838
+"https://yadi.sk/d/CCyWNeZm3kDB7":
+  - path: "/sounds/main/261-natalya-morskaya-pekhota/nataha.rar"
+    name: "nataha.rar"
+    size: 1515640
+"https://yadi.sk/d/CKQNo0p-3NXxwp":
+  - path: "/sounds/main/pikup/marina.rar"
+    name: "marina.rar"
+    size: 9256794
+"https://yadi.sk/d/CL3lSRnU3kFA7":
+  - path: "/sounds/main/176-otdaj-avtomat/avtomat_1.6.rar"
+    name: "avtomat_1.6.rar"
+    size: 444031
+"https://yadi.sk/d/CMVCg7lq4nUVV":
+  - path: "/sounds/main/276-bich/bi4.rar"
+    name: "bi4.rar"
+    size: 4933417
+"https://yadi.sk/d/CRInH0Q73kQuc":
+  - path: "/sounds/main/183-eldar-brodvej/Brodvei_dota.rar"
+    name: "Brodvei_dota.rar"
+    size: 3256675
+"https://yadi.sk/d/CTe9ez8W5SO-N":
+  - path: "/sounds/main/278-avtopodstava/podstava_1.6.rar"
+    name: "podstava_1.6.rar"
+    size: 333712
+"https://yadi.sk/d/C_0DEiuj3j4N6":
+  - path: "/sounds/main/117-abdul/abdulo_rep_dota.rar"
+    name: "abdulo_rep_dota.rar"
+    size: 16214784
+"https://yadi.sk/d/CaizA945ewhtw":
+  - path: "/sounds/main/maslaev/maslaev_1.6.rar"
+    name: "maslaev_1.6.rar"
+    size: 1304757
+"https://yadi.sk/d/Cl8nuSMwEvqGR":
+  - path: "/sounds/main/355-amerika-tv/америка.rar"
+    name: "америка.rar"
+    size: 4588300
+"https://yadi.sk/d/ClciOXBa3jowJ":
+  - path: "/sounds/main/144-anton-uralskij/uralskiy.rar"
+    name: "uralskiy.rar"
+    size: 3341779
+"https://yadi.sk/d/CnTkXgAq3kNko":
+  - path: "/sounds/main/115-roman-petrovich-pp/pisdapidor.rar"
+    name: "pisdapidor.rar"
+    size: 3035210
+"https://yadi.sk/d/CroDRH5M3kGkR":
+  - path: "/sounds/main/106-psikh-iz-nfs/NFS_dota.rar"
+    name: "NFS_dota.rar"
+    size: 2686611
+"https://yadi.sk/d/CsxtRJFggDqRY":
+  - path: "/sounds/main/drug_stasa/друг_стаса.rar"
+    name: "друг_стаса.rar"
+    size: 3808131
+"https://yadi.sk/d/Cuc5SVpqdeeZ3":
+  - path: "/sounds/main/bogatiy/random_dota.rar"
+    name: "random_dota.rar"
+    size: 10106132
+"https://yadi.sk/d/CxK4QpPM3juqA":
+  - path: "/sounds/main/161-glad-valakas/valakas_1.6.rar"
+    name: "valakas_1.6.rar"
+    size: 4170250
+"https://yadi.sk/d/D3kJXreYg5aQS":
+  - path: "/sounds/main/rocotop/rokotop.rar"
+    name: "rokotop.rar"
+    size: 4448113
+"https://yadi.sk/d/D4ag_GOu3kQ8E":
+  - path: "/sounds/main/255-fura-ubijtsa/фура.rar"
+    name: "фура.rar"
+    size: 929294
+"https://yadi.sk/d/DHKbKdswbWBfu":
+  - path: "/sounds/main/117-abdul/ohota5_dota.rar"
+    name: "ohota5_dota.rar"
+    size: 26155710
+"https://yadi.sk/d/DJ7Mq9gg3jr_3":
+  - path: "/sounds/main/209-v-ebych-propisat/veronica_1.6.rar"
+    name: "veronica_1.6.rar"
+    size: 2633724
+"https://yadi.sk/d/DLOqhe1CBwxWb":
+  - path: "/sounds/main/333-bukhaya-shkolota/buhaya shkolota.rar"
+    name: "buhaya shkolota.rar"
+    size: 1830987
+"https://yadi.sk/d/DTwwIv7axRrCd":
+  - path: "/sounds/main/mops1/mops2_1.6.rar"
+    name: "mops2_1.6.rar"
+    size: 13388043
+"https://yadi.sk/d/DZtWJKfo3kFfN":
+  - path: "/sounds/main/191-patsan-v-shapke/shapka_1.6.rar"
+    name: "shapka_1.6.rar"
+    size: 259781
+"https://yadi.sk/d/D_r8WyIe8LFOk":
+  - path: "/sounds/main/299-epicheskoe-priznanie/priznanie.rar"
+    name: "priznanie.rar"
+    size: 3716796
+"https://yadi.sk/d/DbPyZL_MdeeVM":
+  - path: "/sounds/main/bogatiy/random.rar"
+    name: "random.rar"
+    size: 5691762
+"https://yadi.sk/d/Dexa4Ex-3kQew":
+  - path: "/sounds/main/250-chubakka/chewbacca.rar"
+    name: "chewbacca.rar"
+    size: 495710
+"https://yadi.sk/d/DfE0GLbu4B7FN":
+  - path: "/sounds/main/272-kuku-epta/kuku_1.6.rar"
+    name: "kuku_1.6.rar"
+    size: 249028
+"https://yadi.sk/d/Dia4L0IUB4JVd":
+  - path: "/sounds/main/329-jove/jove_1.6.rar"
+    name: "jove_1.6.rar"
+    size: 4004240
+"https://yadi.sk/d/DqCpphjG3j3Mq":
+  - path: "/sounds/main/168-shiz0/shizo.rar"
+    name: "shizo.rar"
+    size: 6042039
+"https://yadi.sk/d/DrS6Xd6V3kQ74":
+  - path: "/sounds/main/255-fura-ubijtsa/fura_1.6.rar"
+    name: "fura_1.6.rar"
+    size: 747921
+"https://yadi.sk/d/Dse56FGnhUUYA":
+  - path: "/sounds/main/makarova/makarova_1.6.rar"
+    name: "makarova_1.6.rar"
+    size: 11504256
+"https://yadi.sk/d/DtGFImvhNw8RA":
+  - path: "/sounds/main/372-opyty/opiti_dota.rar"
+    name: "opiti_dota.rar"
+    size: 18459290
+"https://yadi.sk/d/DuqdQb4j3kQYg":
+  - path: "/sounds/main/193-tsoj/tsoy_1.6.rar"
+    name: "tsoy_1.6.rar"
+    size: 1063063
+"https://yadi.sk/d/Dy5OzVyB5SO2R":
+  - path: "/sounds/main/278-avtopodstava/podstava_dota.rar"
+    name: "podstava_dota.rar"
+    size: 776699
+"https://yadi.sk/d/E5gBIhmW3kOj8":
+  - path: "/sounds/main/151-smotryaga-rusik/Avtoritet_dota.rar"
+    name: "Avtoritet_dota.rar"
+    size: 3762683
+"https://yadi.sk/d/EId7oKpH3kEmT":
+  - path: "/sounds/main/188-oleg-parkhimchik/oleg_by_Squad.rar"
+    name: "oleg_by_Squad.rar"
+    size: 2342921
+"https://yadi.sk/d/EInx8-wv7YNAv":
+  - path: "/sounds/main/294-stiven-sigal/sigal_dota.rar"
+    name: "sigal_dota.rar"
+    size: 887403
+"https://yadi.sk/d/ETKLXZDK3kPWL":
+  - path: "/sounds/main/152-tambovskij-ded/futbolnuy_mya4ik_dota.rar"
+    name: "futbolnuy_mya4ik_dota.rar"
+    size: 2611593
+"https://yadi.sk/d/ETyge7-S3kQZG":
+  - path: "/sounds/main/193-tsoj/tsoy.rar"
+    name: "tsoy.rar"
+    size: 1419935
+"https://yadi.sk/d/Eew4Z3cLCjgE4":
+  - path: "/sounds/main/336-cheburator/4eburila_1.6.rar"
+    name: "4eburila_1.6.rar"
+    size: 2691947
+"https://yadi.sk/d/Egp4YqUw3GGhc6":
+  - path: "/sounds/main/ramis/ramis.rar"
+    name: "ramis.rar"
+    size: 10885047
+"https://yadi.sk/d/El3BjlfP3kPLz":
+  - path: "/sounds/main/204-syn-pod-narkozom/narkoz.rar"
+    name: "narkoz.rar"
+    size: 1377214
+"https://yadi.sk/d/EoQD0QCC3rLGM":
+  - path: "/sounds/main/268-masljonok-ubijtsa/коробков.rar"
+    name: "коробков.rar"
+    size: 11922940
+"https://yadi.sk/d/EqRYocoJbozsV":
+  - path: "/sounds/main/penoplast/penoplast.rar"
+    name: "penoplast.rar"
+    size: 8483937
+"https://yadi.sk/d/ErXKNlWH3pqUE":
+  - path: "/sounds/main/266-pjotr-glants/Sukanah.rar"
+    name: "Sukanah.rar"
+    size: 814310
+"https://yadi.sk/d/Eu-R-Lg-KTnw3":
+  - path: "/sounds/main/364-solo-322/solo_dota.rar"
+    name: "solo_dota.rar"
+    size: 4555201
+"https://yadi.sk/d/EuRDWtoXMMVaP":
+  - path: "/sounds/main/371-fizruk/fizruk.rar"
+    name: "fizruk.rar"
+    size: 2891697
+"https://yadi.sk/d/EwfaQfSL3kA3r":
+  - path: "/sounds/main/374-medisson/medison.rar"
+    name: "medison.rar"
+    size: 3399265
+"https://yadi.sk/d/F8nvrNJ73kQNO":
+  - path: "/sounds/main/192-khovanskij/hovan_1.6.rar"
+    name: "hovan_1.6.rar"
+    size: 1745103
+"https://yadi.sk/d/F9usLP3H3k3iI":
+  - path: "/sounds/main/196-dorenko/доренко.rar"
+    name: "доренко.rar"
+    size: 424617
+"https://yadi.sk/d/FGoOSaKVEG4jV":
+  - path: "/sounds/main/352-ty-dumal-ob-etom/ti dumal ob etom_1.6.rar"
+    name: "ti dumal ob etom_1.6.rar"
+    size: 463539
+"https://yadi.sk/d/FHP-pir03kQgA":
+  - path: "/sounds/main/250-chubakka/chewbacca_dota.rar"
+    name: "chewbacca_dota.rar"
+    size: 895608
+"https://yadi.sk/d/FQOzlAqf5u8C4":
+  - path: "/sounds/main/281-pikuza/pikuza.rar"
+    name: "pikuza.rar"
+    size: 3012682
+"https://yadi.sk/d/FS--xnlmSUimh":
+  - path: "/sounds/main/375-elena-malysheva/malisheva_1.6.rar"
+    name: "malisheva_1.6.rar"
+    size: 5890119
+"https://yadi.sk/d/FSCotDdG3k81R":
+  - path: "/sounds/main/260-ivan-gamas1/gamaz2.rar"
+    name: "gamaz2.rar"
+    size: 11234788
+"https://yadi.sk/d/FSf312PQ3kOrX":
+  - path: "/sounds/main/222-snejlkik/Sneil_skype.rar"
+    name: "Sneil_skype.rar"
+    size: 2384447
+"https://yadi.sk/d/FZY_BoOLgEYJM":
+  - path: "/sounds/main/mider/mider_dota.rar"
+    name: "mider_dota.rar"
+    size: 6618200
+"https://yadi.sk/d/F_0V3Bto3ju2W":
+  - path: "/sounds/main/225-gavno007/gavno_dota.rar"
+    name: "gavno_dota.rar"
+    size: 23868025
+"https://yadi.sk/d/FbXR-qzo37yrFc":
+  - path: "/sounds/main/drujko/дружко.rar"
+    name: "дружко.rar"
+    size: 6820310
+"https://yadi.sk/d/Fc4znrbO7Nfil":
+  - path: "/sounds/main/117-abdul/abdul_sveliy.rar"
+    name: "abdul_sveliy.rar"
+    size: 7304429
+"https://yadi.sk/d/Fe-49Ptr3k6Y8":
+  - path: "/sounds/main/211-zhiv-tsel-orjol/orel.rar"
+    name: "orel.rar"
+    size: 1727629
+"https://yadi.sk/d/FfJBjk5u3jvw6":
+  - path: "/sounds/main/171-gogen-solntsev/gogen_dota.rar"
+    name: "gogen_dota.rar"
+    size: 20859206
+"https://yadi.sk/d/FkyMyTNV75Xyc":
+  - path: "/sounds/main/291-vjlink/vjlink.rar"
+    name: "vjlink.rar"
+    size: 21604724
+"https://yadi.sk/d/FrNPoEXji8Fr6":
+  - path: "/sounds/main/kate_clapp/klep_dota.rar"
+    name: "klep_dota.rar"
+    size: 13754342
+"https://yadi.sk/d/FsAsl8iU3DzXy6":
+  - path: "/sounds/main/shurigina/shurigina_1.6.rar"
+    name: "shurigina_1.6.rar"
+    size: 2647955
+"https://yadi.sk/d/Fueg0ZP03FJino":
+  - path: "/sounds/main/gobzavr/gobzavr.rar"
+    name: "gobzavr.rar"
+    size: 49089085
+"https://yadi.sk/d/Fzvq8F2z3kFzT":
+  - path: "/sounds/main/217-petukh-fortochnik/petuh.rar"
+    name: "petuh.rar"
+    size: 2547330
+"https://yadi.sk/d/G46kJYdE8LFgA":
+  - path: "/sounds/main/299-epicheskoe-priznanie/priznanie_1.6.rar"
+    name: "priznanie_1.6.rar"
+    size: 2749870
+"https://yadi.sk/d/G793tl_H3jv0u":
+  - path: "/sounds/main/102-glad-navaro/shkolota_1.6.rar"
+    name: "shkolota_1.6.rar"
+    size: 710802
+"https://yadi.sk/d/GCN2dZjk3kGQx":
+  - path: "/sounds/main/201-prosrali-polimery/polimeri.rar"
+    name: "polimeri.rar"
+    size: 2596829
+"https://yadi.sk/d/GF3QnvLd3ju46":
+  - path: "/sounds/main/225-gavno007/Gavno_007.rar"
+    name: "Gavno_007.rar"
+    size: 12693758
+"https://yadi.sk/d/GGXQpFsAfreyf":
+  - path: "/sounds/main/obzor4ik/obzor4ik.rar"
+    name: "obzor4ik.rar"
+    size: 5805801
+"https://yadi.sk/d/GLuxDKRMEG4mm":
+  - path: "/sounds/main/352-ty-dumal-ob-etom/уркурок.rar"
+    name: "уркурок.rar"
+    size: 571878
+"https://yadi.sk/d/Gb8ovG7N3kF-b":
+  - path: "/sounds/main/130-opasnyj-potsik/pocik_dota.rar"
+    name: "pocik_dota.rar"
+    size: 522935
+"https://yadi.sk/d/Gdwof-VT3j45Y":
+  - path: "/sounds/main/117-abdul/biboran_2.rar"
+    name: "biboran_2.rar"
+    size: 21329126
+"https://yadi.sk/d/GeVB98AYV6p5e":
+  - path: "/sounds/main/378-dmitrij-golubochkin/golubo4kin_1.6.rar"
+    name: "golubo4kin_1.6.rar"
+    size: 3203981
+"https://yadi.sk/d/GgwjYL443izuQ":
+  - path: "/sounds/main/258-damirik87/dinamit_1.6.rar"
+    name: "dinamit_1.6.rar"
+    size: 1480290
+"https://yadi.sk/d/GycPUONz3kAq7":
+  - path: "/sounds/main/172-mudak-s-kastinga-na-dom2/Dom2_dota.rar"
+    name: "Dom2_dota.rar"
+    size: 4157585
+"https://yadi.sk/d/H1uD_nVm3kAzM":
+  - path: "/sounds/main/156-narkoman-pavlik/pavlik_dota.rar"
+    name: "pavlik_dota.rar"
+    size: 6152222
+"https://yadi.sk/d/H4G5xifQ3kGzt":
+  - path: "/sounds/main/220-pyanyj-deboshir/deboshir.rar"
+    name: "deboshir.rar"
+    size: 2563454
+"https://yadi.sk/d/H6nAOnCk3jt0i":
+  - path: "/sounds/main/213-vova-zlo/vova_skype.rar"
+    name: "vova_skype.rar"
+    size: 1110566
+"https://yadi.sk/d/HAxfo6Qj6Is94":
+  - path: "/sounds/main/117-abdul/ohota3_dota.rar"
+    name: "ohota3_dota.rar"
+    size: 75071336
+"https://yadi.sk/d/HHM2v1vSdcLQA":
+  - path: "/sounds/main/bukin/bukin.rar"
+    name: "bukin.rar"
+    size: 14319702
+"https://yadi.sk/d/HMirLsGs3k4XN":
+  - path: "/sounds/main/186-dyadya-valera-miller/miller.rar"
+    name: "miller.rar"
+    size: 5501724
+"https://yadi.sk/d/HqsCP3dsRvN72":
+  - path: "/sounds/main/119-lyubych/правосеки скайп.rar"
+    name: "правосеки скайп.rar"
+    size: 2361173
+"https://yadi.sk/d/Hr7exvFU3k6Vq":
+  - path: "/sounds/main/211-zhiv-tsel-orjol/orel_dota.rar"
+    name: "orel_dota.rar"
+    size: 3020940
+"https://yadi.sk/d/HsbgcMcF3kQ2B":
+  - path: "/sounds/main/154-folomkin/folomkin_1.6.rar"
+    name: "folomkin_1.6.rar"
+    size: 15177471
+"https://yadi.sk/d/HuEV1IfQNw7fm":
+  - path: "/sounds/main/372-opyty/opiti.rar"
+    name: "opiti.rar"
+    size: 9753548
+"https://yadi.sk/d/I0alxgYHgHoQ7":
+  - path: "/sounds/main/maslobaba/maslobaba_dota.rar"
+    name: "maslobaba_dota.rar"
+    size: 4964242
+"https://yadi.sk/d/I0zli2WA3K3hyK":
+  - path: "/sounds/main/navailniy/navalniy_1.6.rar"
+    name: "navalniy_1.6.rar"
+    size: 16386584
+"https://yadi.sk/d/I95jx90X3kA59":
+  - path: "/sounds/main/374-medisson/maddyson_1.6.rar"
+    name: "maddyson_1.6.rar"
+    size: 2581143
+"https://yadi.sk/d/IAGC5k5ocHsqx":
+  - path: "/sounds/main/bikov/интерны.rar"
+    name: "интерны.rar"
+    size: 3972712
+"https://yadi.sk/d/INeRjCNU3DzYEN":
+  - path: "/sounds/main/shurigina/shurigina_dota.rar"
+    name: "shurigina_dota.rar"
+    size: 6797855
+"https://yadi.sk/d/IQqxqoTs3josJ":
+  - path: "/sounds/main/144-anton-uralskij/uralskyu_dota.rar"
+    name: "uralskyu_dota.rar"
+    size: 5665965
+"https://yadi.sk/d/IRFJcEYQewh8k":
+  - path: "/sounds/main/170-pakhom/похавший.rar"
+    name: "похавший.rar"
+    size: 12776113
+"https://yadi.sk/d/IWs2IORr3kEDx":
+  - path: "/sounds/main/224-neposredstvenno-kakha/kaha_skype.rar"
+    name: "kaha_skype.rar"
+    size: 3562890
+"https://yadi.sk/d/IYI1Q_NA3jtPQ":
+  - path: "/sounds/main/219-volodya-medved/medved'_1.6.rar"
+    name: "medved'_1.6.rar"
+    size: 6168278
+"https://yadi.sk/d/IfzJy-Ks3kO-u":
+  - path: "/sounds/main/163-sashko-fokin/sashko_dota.rar"
+    name: "sashko_dota.rar"
+    size: 2988826
+"https://yadi.sk/d/IjNK5qdU4cpsW":
+  - path: "/sounds/main/275-evan-vsemogushchij/evan_dota.rar"
+    name: "evan_dota.rar"
+    size: 1428317
+"https://yadi.sk/d/IlGaQHDc3j6uC":
+  - path: "/sounds/main/179-andryusha-tyurin/andrusha_1.6.rar"
+    name: "andrusha_1.6.rar"
+    size: 989048
+"https://yadi.sk/d/IlqPkhKq3kNrA":
+  - path: "/sounds/main/155-roman-shchurij/kapitan_1.6.rar"
+    name: "kapitan_1.6.rar"
+    size: 1069825
+"https://yadi.sk/d/IoFsAwCy3kOoU":
+  - path: "/sounds/main/222-snejlkik/snailkick_dota.rar"
+    name: "snailkick_dota.rar"
+    size: 4740776
+"https://yadi.sk/d/It4FGTis3k4lr":
+  - path: "/sounds/main/205-evgenij-volnov/volnov.rar"
+    name: "volnov.rar"
+    size: 5416193
+"https://yadi.sk/d/J-_xwHO3gDqSw":
+  - path: "/sounds/main/drug_stasa/drug _stasa.rar"
+    name: "drug _stasa.rar"
+    size: 4015231
+"https://yadi.sk/d/J1RZVTv66NK2o":
+  - path: "/sounds/main/284-zubami-ne-skrebi/zubami_1.6.rar"
+    name: "zubami_1.6.rar"
+    size: 422434
+"https://yadi.sk/d/J9gxtbhVU6J4Y":
+  - path: "/sounds/main/376-bandity-iz-stalker/Stalker_1.6.rar"
+    name: "Stalker_1.6.rar"
+    size: 10363114
+"https://yadi.sk/d/JA5t3JRq3j44w":
+  - path: "/sounds/main/117-abdul/biboran.rar"
+    name: "biboran.rar"
+    size: 6956712
+"https://yadi.sk/d/JA7zKcr8LzQBR":
+  - path: "/sounds/main/370-yakubovich/якубович.rar"
+    name: "якубович.rar"
+    size: 10729747
+"https://yadi.sk/d/JKYxrfvRHA33D":
+  - path: "/sounds/main/150-doktor-popov/popov2_dota.rar"
+    name: "popov2_dota.rar"
+    size: 30150543
+"https://yadi.sk/d/JMQAjljzLzPqn":
+  - path: "/sounds/main/370-yakubovich/pole 4udes.rar"
+    name: "pole 4udes.rar"
+    size: 9825342
+"https://yadi.sk/d/JOBmWOoY3kR54":
+  - path: "/sounds/main/158-yulya-gulyaeva/Gulyaeva.rar"
+    name: "Gulyaeva.rar"
+    size: 4267752
+"https://yadi.sk/d/JU6-SzUXcm7D8":
+  - path: "/sounds/main/pasha_tehnik/pasha_tehnik_1.6.rar"
+    name: "pasha_tehnik_1.6.rar"
+    size: 5336106
+"https://yadi.sk/d/JUq8ml9Hfrf74":
+  - path: "/sounds/main/obzor4ik/obzor4ik_dota.rar"
+    name: "obzor4ik_dota.rar"
+    size: 10717049
+"https://yadi.sk/d/JXWJvaOu3kGsn":
+  - path: "/sounds/main/184-pyanaya-studentka/studentka.rar"
+    name: "studentka.rar"
+    size: 1547423
+"https://yadi.sk/d/Jilel4ZM7ctyE":
+  - path: "/sounds/main/295-admin-mdk/admin mdk.rar"
+    name: "admin mdk.rar"
+    size: 982051
+"https://yadi.sk/d/Jl7gSMse3jsNr":
+  - path: "/sounds/main/111-vlad-borshch/vlad_dota.rar"
+    name: "vlad_dota.rar"
+    size: 3501810
+"https://yadi.sk/d/JwuS3uytYSv2G":
+  - path: "/sounds/main/381-kingpin/kingpin_1.6.rar"
+    name: "kingpin_1.6.rar"
+    size: 3914682
+"https://yadi.sk/d/Jz9lxlqL3j5kI":
+  - path: "/sounds/main/113-albert-akchurin/albert_dota.rar"
+    name: "albert_dota.rar"
+    size: 4528080
+"https://yadi.sk/d/K-1N0dS0hFaoR":
+  - path: "/sounds/main/arina_kleopatra/arina_1.6.rar"
+    name: "arina_1.6.rar"
+    size: 4264022
+"https://yadi.sk/d/K95YPbKv3kPJd":
+  - path: "/sounds/main/204-syn-pod-narkozom/narkoz_dota.rar"
+    name: "narkoz_dota.rar"
+    size: 2435705
+"https://yadi.sk/d/KANLRLT53jrvB":
+  - path: "/sounds/main/187-valera-volnov-rak/rak_skype.rar"
+    name: "rak_skype.rar"
+    size: 1848318
+"https://yadi.sk/d/KBBHv0BGevKei":
+  - path: "/sounds/main/286-versuta/versuta2_1.6.rar"
+    name: "versuta2_1.6.rar"
+    size: 4816346
+"https://yadi.sk/d/KCYOuKT2AmAoP":
+  - path: "/sounds/main/162-yurij/uriy2_1.6.rar"
+    name: "uriy2_1.6.rar"
+    size: 2387675
+"https://yadi.sk/d/KHR2NtBM3juOg":
+  - path: "/sounds/main/142-gagatun/gagatun.rar"
+    name: "gagatun.rar"
+    size: 3891246
+"https://yadi.sk/d/KLIPclZndeeQY":
+  - path: "/sounds/main/bogatiy/рандом.rar"
+    name: "рандом.rar"
+    size: 4953719
+"https://yadi.sk/d/KNfPxTuj3j3E6":
+  - path: "/sounds/main/127-rokstadi5/rokstadi_dota.rar"
+    name: "rokstadi_dota.rar"
+    size: 8530601
+"https://yadi.sk/d/KTIIysft3j38i":
+  - path: "/sounds/main/199-relaxx1977/relaxx_dota.rar"
+    name: "relaxx_dota.rar"
+    size: 22238931
+"https://yadi.sk/d/KUFRQ57c3jtm4":
+  - path: "/sounds/main/200-vyebu/viebu_1.6.rar"
+    name: "viebu_1.6.rar"
+    size: 670633
+"https://yadi.sk/d/KVjp1eqA3kO4w":
+  - path: "/sounds/main/177-sveta-iz-ivanovo/sveta_ivanovo_1.6.rar"
+    name: "sveta_ivanovo_1.6.rar"
+    size: 3475280
+"https://yadi.sk/d/KbkkaQIu3EACt9":
+  - path: "/sounds/main/andruha/andrik.rar"
+    name: "andrik.rar"
+    size: 20671942
+"https://yadi.sk/d/Kfseowh_5jpxR":
+  - path: "/sounds/main/280-zhestokaya-draka/драка.rar"
+    name: "драка.rar"
+    size: 1218375
+"https://yadi.sk/d/Kg-tGLSBgHoha":
+  - path: "/sounds/main/margo/margo.rar"
+    name: "margo.rar"
+    size: 5364600
+"https://yadi.sk/d/KsQidcyG3jw6S":
+  - path: "/sounds/main/122-gomogej/gomogei_dota.rar"
+    name: "gomogei_dota.rar"
+    size: 2778341
+"https://yadi.sk/d/Kt2k8Ho83j3FW":
+  - path: "/sounds/main/127-rokstadi5/Rokstadi_1.6.rar"
+    name: "Rokstadi_1.6.rar"
+    size: 3757599
+"https://yadi.sk/d/KuNCJDwV3kGhx":
+  - path: "/sounds/main/106-psikh-iz-nfs/NFS.rar"
+    name: "NFS.rar"
+    size: 1544406
+"https://yadi.sk/d/KuiqCsWh3kOx5":
+  - path: "/sounds/main/185-soso-pavliashvili/soso.rar"
+    name: "soso.rar"
+    size: 4747082
+"https://yadi.sk/d/KxWWwGFi4LekM":
+  - path: "/sounds/main/273-megavova/megavova_dota.rar"
+    name: "megavova_dota.rar"
+    size: 30047402
+"https://yadi.sk/d/KyC6hsUx3jrYt":
+  - path: "/sounds/main/209-v-ebych-propisat/veronica.rar"
+    name: "veronica.rar"
+    size: 3447751
+"https://yadi.sk/d/L0cVWq0U3jqJ1":
+  - path: "/sounds/main/194-barya/barya.rar"
+    name: "barya.rar"
+    size: 1245015
+"https://yadi.sk/d/LI0_3akS3j35M":
+  - path: "/sounds/main/199-relaxx1977/relaxx.rar"
+    name: "relaxx.rar"
+    size: 12982624
+"https://yadi.sk/d/LJO7VlYZ3k3xi":
+  - path: "/sounds/main/221-drel/Drell_dota.rar"
+    name: "Drell_dota.rar"
+    size: 6167122
+"https://yadi.sk/d/LQlzpXorgHojN":
+  - path: "/sounds/main/margo/margo_1.6.rar"
+    name: "margo_1.6.rar"
+    size: 4028816
+"https://yadi.sk/d/LWqJ-xSaxRRWo":
+  - path: "/sounds/main/optimus/оптимус.rar"
+    name: "оптимус.rar"
+    size: 6031534
+"https://yadi.sk/d/LXk6IxIMEvtRd":
+  - path: "/sounds/main/354-tolyan-butchershead/tolik.rar"
+    name: "tolik.rar"
+    size: 1559504
+"https://yadi.sk/d/LbT-3j-63kDx7":
+  - path: "/sounds/main/146-nemetskij-gejmer/nemec_1.6.rar"
+    name: "nemec_1.6.rar"
+    size: 2702801
+"https://yadi.sk/d/LdN0X6vV3ju5a":
+  - path: "/sounds/main/225-gavno007/Gavno_007_1.6.rar"
+    name: "Gavno_007_1.6.rar"
+    size: 9565304
+"https://yadi.sk/d/LdWuPnLY3k6mO":
+  - path: "/sounds/main/169-zhirinovskij/jirik_1.6.rar"
+    name: "jirik_1.6.rar"
+    size: 4171727
+"https://yadi.sk/d/LmMAesXc9wRRK":
+  - path: "/sounds/main/319-link/link_1.6.rar"
+    name: "link_1.6.rar"
+    size: 1294247
+"https://yadi.sk/d/LuMihylb3k61w":
+  - path: "/sounds/main/195-elena-vorobej/vorobei_1.6.rar"
+    name: "vorobei_1.6.rar"
+    size: 834032
+"https://yadi.sk/d/M-66aRvk3kGGr":
+  - path: "/sounds/main/189-povar/povor_1.6.rar"
+    name: "povor_1.6.rar"
+    size: 482451
+"https://yadi.sk/d/M5ghiGxU5u8EW":
+  - path: "/sounds/main/281-pikuza/pikuza_1.6.rar"
+    name: "pikuza_1.6.rar"
+    size: 2316672
+"https://yadi.sk/d/M8BQ7Ho73kFw7":
+  - path: "/sounds/main/217-petukh-fortochnik/petuh_dota.rar"
+    name: "petuh_dota.rar"
+    size: 4472021
+"https://yadi.sk/d/M97Is-0g8kEy9":
+  - path: "/sounds/main/305-glavnyj-admin-mdk/admin mdk 2.rar"
+    name: "admin mdk 2.rar"
+    size: 578019
+"https://yadi.sk/d/MBuJZSVleySqu":
+  - path: "/sounds/main/dressirovka/dress.rar"
+    name: "dress.rar"
+    size: 1442554
+"https://yadi.sk/d/MD7zJKR-ewgvR":
+  - path: "/sounds/main/139-zelenyj-slonik/bratishka_1.6.rar"
+    name: "bratishka_1.6.rar"
+    size: 4614873
+"https://yadi.sk/d/MDrtrzTM4cpxI":
+  - path: "/sounds/main/275-evan-vsemogushchij/evan.rar"
+    name: "evan.rar"
+    size: 778868
+"https://yadi.sk/d/MEYS_Gg14nUX3":
+  - path: "/sounds/main/276-bich/bi4_1.6.rar"
+    name: "bi4_1.6.rar"
+    size: 3827375
+"https://yadi.sk/d/MEbO4wyl3jy5o":
+  - path: "/sounds/main/126-dzhigurda/G-gurda.rar"
+    name: "G-gurda.rar"
+    size: 7828274
+"https://yadi.sk/d/MI73YAZDK4pNo":
+  - path: "/sounds/main/362-opasnyj-traktorist/traktorist_dota.rar"
+    name: "traktorist_dota.rar"
+    size: 1255766
+"https://yadi.sk/d/MImKAN-H8kEu9":
+  - path: "/sounds/main/305-glavnyj-admin-mdk/admin mdk 2_dota.rar"
+    name: "admin mdk 2_dota.rar"
+    size: 1045386
+"https://yadi.sk/d/MLATOtQRDTzft":
+  - path: "/sounds/main/135-ozon671games/ozon671_5_dota.rar"
+    name: "ozon671_5_dota.rar"
+    size: 25917166
+"https://yadi.sk/d/MRTL-2xR3k9fH":
+  - path: "/sounds/main/138-maksim-doshi/Doshi_dota.rar"
+    name: "Doshi_dota.rar"
+    size: 15945847
+"https://yadi.sk/d/MVGIONDWhFapU":
+  - path: "/sounds/main/arina_kleopatra/arina_dota.rar"
+    name: "arina_dota.rar"
+    size: 11015102
+"https://yadi.sk/d/MW_bPrgjBKpZk":
+  - path: "/sounds/main/331-rak-s-gareny/rak s garenu_dota.rar"
+    name: "rak s garenu_dota.rar"
+    size: 23094913
+"https://yadi.sk/d/M_Cm8OTL6ZZVY":
+  - path: "/sounds/main/289-world-of-tanks/tanki.rar"
+    name: "tanki.rar"
+    size: 1279243
+"https://yadi.sk/d/MvHQtihw3kObc":
+  - path: "/sounds/main/136-sluchaj-v-kazino/kazino_1.6.rar"
+    name: "kazino_1.6.rar"
+    size: 1049614
+"https://yadi.sk/d/N3l7Xpl43k4i1":
+  - path: "/sounds/main/205-evgenij-volnov/volnov2_dota.rar"
+    name: "volnov2_dota.rar"
+    size: 7369776
+"https://yadi.sk/d/N3yhPgdI3k9qZ":
+  - path: "/sounds/main/131-maloletka-iz-la2/maloletka.rar"
+    name: "maloletka.rar"
+    size: 1856776
+"https://yadi.sk/d/N7dB_UHx3kQMe":
+  - path: "/sounds/main/192-khovanskij/hovan.rar"
+    name: "hovan.rar"
+    size: 2327257
+"https://yadi.sk/d/NCEJFC1e3j37C":
+  - path: "/sounds/main/199-relaxx1977/relaxx_1.6.rar"
+    name: "relaxx_1.6.rar"
+    size: 9703693
+"https://yadi.sk/d/NCayRzjRw2FuM":
+  - path: "/sounds/main/karina/karina_1.6.rar"
+    name: "karina_1.6.rar"
+    size: 36401304
+"https://yadi.sk/d/NGeDdM738CxeE":
+  - path: "/sounds/main/103-big-hassla/big hassla 3_dota.rar"
+    name: "big hassla 3_dota.rar"
+    size: 9054445
+"https://yadi.sk/d/NJXtewho3j3jQ":
+  - path: "/sounds/main/123-vanomas/vanomas.rar"
+    name: "vanomas.rar"
+    size: 7914230
+"https://yadi.sk/d/NOBAeUdJ3hm8M":
+  - path: "/sounds/main/261-natalya-morskaya-pekhota/наталья.rar"
+    name: "наталья.rar"
+    size: 1500535
+"https://yadi.sk/d/NP-h4-y-freuV":
+  - path: "/sounds/main/obzor4ik/obzor4ik.rar"
+    name: "obzor4ik.rar"
+    size: 6401601
+"https://yadi.sk/d/NREMVQRs3kOq4":
+  - path: "/sounds/main/222-snejlkik/snailkick.rar"
+    name: "snailkick.rar"
+    size: 2593001
+"https://yadi.sk/d/NYi-0A-a3B56Bv":
+  - path: "/sounds/main/pikup/pikap.rar"
+    name: "pikap.rar"
+    size: 3703534
+"https://yadi.sk/d/NZLE16Vk9c7CV":
+  - path: "/sounds/main/315-leo/лео.rar"
+    name: "лео.rar"
+    size: 9136718
+"https://yadi.sk/d/NavBhN3T3LCLUn":
+  - path: "/sounds/main/groot/грут.rar"
+    name: "грут.rar"
+    size: 1333799
+"https://yadi.sk/d/NbuXlnIj3jvsc":
+  - path: "/sounds/main/171-gogen-solntsev/gogen.rar"
+    name: "gogen.rar"
+    size: 12214063
+"https://yadi.sk/d/NdoJVU2k3K3i2y":
+  - path: "/sounds/main/navailniy/navalniy_dota.rar"
+    name: "navalniy_dota.rar"
+    size: 42614309
+"https://yadi.sk/d/NhOcOzDI3FJiy3":
+  - path: "/sounds/main/gobzavr/gobzavr_dota.rar"
+    name: "gobzavr_dota.rar"
+    size: 91254368
+"https://yadi.sk/d/NhbW_E2UevKGW":
+  - path: "/sounds/main/286-versuta/версута2.rar"
+    name: "версута2.rar"
+    size: 6704519
+"https://yadi.sk/d/NhrOh4j738MLUx":
+  - path: "/sounds/main/drujko/drujko_dota.rar"
+    name: "drujko_dota.rar"
+    size: 12715931
+"https://yadi.sk/d/O0eq01mo3j4M0":
+  - path: "/sounds/main/117-abdul/abdul_prank_dota.rar"
+    name: "abdul_prank_dota.rar"
+    size: 23188310
+"https://yadi.sk/d/O6cLsNGD3FJj4N":
+  - path: "/sounds/main/gobzavr/гобзавр.rar"
+    name: "гобзавр.rar"
+    size: 48344170
+"https://yadi.sk/d/OL00hGF0KTo6b":
+  - path: "/sounds/main/364-solo-322/solo_1.6.rar"
+    name: "solo_1.6.rar"
+    size: 1888781
+"https://yadi.sk/d/OMZy14d0gDoos":
+  - path: "/sounds/main/kriminal/kriminal.rar"
+    name: "kriminal.rar"
+    size: 4205150
+"https://yadi.sk/d/OZQiTyEIeX7UP":
+  - path: "/sounds/main/papin_brodyaga/мамин симпотяга.rar"
+    name: "мамин симпотяга.rar"
+    size: 3686468
+"https://yadi.sk/d/OesrTCgW9wRZF":
+  - path: "/sounds/main/319-link/линк.rar"
+    name: "линк.rar"
+    size: 1520526
+"https://yadi.sk/d/OgfAApIB3jtkW":
+  - path: "/sounds/main/200-vyebu/viebu.rar"
+    name: "viebu.rar"
+    size: 884590
+"https://yadi.sk/d/Ogp67MCG3jqLj":
+  - path: "/sounds/main/194-barya/баря.rar"
+    name: "баря.rar"
+    size: 1162796
+"https://yadi.sk/d/OkV8N6St3k72Y":
+  - path: "/sounds/main/129-zdarova-agaly/agal_1.6.rar"
+    name: "agal_1.6.rar"
+    size: 433289
+"https://yadi.sk/d/OkbgZlnB3DzYNc":
+  - path: "/sounds/main/shurigina/шурыгина.rar"
+    name: "шурыгина.rar"
+    size: 3419268
+"https://yadi.sk/d/OllPkhVE3jraL":
+  - path: "/sounds/main/209-v-ebych-propisat/veronica_dota.rar"
+    name: "veronica_dota.rar"
+    size: 5971652
+"https://yadi.sk/d/OmJwMhUxdcLLx":
+  - path: "/sounds/main/bukin/букин.rar"
+    name: "букин.rar"
+    size: 11782871
+"https://yadi.sk/d/Oo35n4_whoXVh":
+  - path: "/sounds/main/bruce_lee/bruce_lee_1.6.rar"
+    name: "bruce_lee_1.6.rar"
+    size: 1162808
+"https://yadi.sk/d/OzqbGdQk3j4U6":
+  - path: "/sounds/main/117-abdul/абдуль пранк.rar"
+    name: "абдуль пранк.rar"
+    size: 13418351
+"https://yadi.sk/d/P1SHEaSJ3j6U8":
+  - path: "/sounds/main/198-andrej-nifjodov/nifedov.rar"
+    name: "nifedov.rar"
+    size: 3993122
+"https://yadi.sk/d/PAP5NwZL3j4J8":
+  - path: "/sounds/main/117-abdul/biboran_2_1.6.rar"
+    name: "biboran_2_1.6.rar"
+    size: 16138999
+"https://yadi.sk/d/PBFQFwtZ3kDCV":
+  - path: "/sounds/main/261-natalya-morskaya-pekhota/nataha_1.6.rar"
+    name: "nataha_1.6.rar"
+    size: 1133693
+"https://yadi.sk/d/PBsmfSEV3juVa":
+  - path: "/sounds/main/142-gagatun/gaga_eng_dota.rar"
+    name: "gaga_eng_dota.rar"
+    size: 5688572
+"https://yadi.sk/d/PE6QFjTuRvNU9":
+  - path: "/sounds/main/119-lyubych/lubi4_pravoseki_dota.rar"
+    name: "lubi4_pravoseki_dota.rar"
+    size: 4442860
+"https://yadi.sk/d/PGos5ZSQJhy2z":
+  - path: "/sounds/main/361-glados/glados.rar"
+    name: "glados.rar"
+    size: 20867825
+"https://yadi.sk/d/PHuHqA-pgDouK":
+  - path: "/sounds/main/kriminal/kriminal_1.6.rar"
+    name: "kriminal_1.6.rar"
+    size: 3073897
+"https://yadi.sk/d/PI0UKUg89c7JF":
+  - path: "/sounds/main/315-leo/leo_dota.rar"
+    name: "leo_dota.rar"
+    size: 16169985
+"https://yadi.sk/d/PM8n-ZpEB4Jaa":
+  - path: "/sounds/main/329-jove/джов.rar"
+    name: "джов.rar"
+    size: 5368957
+"https://yadi.sk/d/PSo6izKLgHnxa":
+  - path: "/sounds/main/sasai_lalka/sasai_lalka_dota.rar"
+    name: "sasai_lalka_dota.rar"
+    size: 7954335
+"https://yadi.sk/d/PTHGJH3N3pqUy":
+  - path: "/sounds/main/266-pjotr-glants/sukanah_1.6.rar"
+    name: "sukanah_1.6.rar"
+    size: 598587
+"https://yadi.sk/d/PcJWqn7iboznJ":
+  - path: "/sounds/main/penoplast/penoplast.rar"
+    name: "penoplast.rar"
+    size: 10267228
+"https://yadi.sk/d/PceMtr7lguMFi":
+  - path: "/sounds/main/lolersha/лолерша.rar"
+    name: "лолерша.rar"
+    size: 1181299
+"https://yadi.sk/d/PhmusN223jpnE":
+  - path: "/sounds/main/112-babka-dps/Babka_dota.rar"
+    name: "Babka_dota.rar"
+    size: 2555354
+"https://yadi.sk/d/Pkn0UT5435oyQt":
+  - path: "/sounds/main/370-yakubovich/якубчик2.rar"
+    name: "якубчик2.rar"
+    size: 11170330
+"https://yadi.sk/d/Po_Ktn476NK0Y":
+  - path: "/sounds/main/284-zubami-ne-skrebi/zubami.rar"
+    name: "zubami.rar"
+    size: 550455
+"https://yadi.sk/d/PphDvpQQ3kOzH":
+  - path: "/sounds/main/185-soso-pavliashvili/soso_dota.rar"
+    name: "soso_dota.rar"
+    size: 7974560
+"https://yadi.sk/d/PzxpU9EBchT6M":
+  - path: "/sounds/main/117-abdul/машины.rar"
+    name: "машины.rar"
+    size: 10969288
+"https://yadi.sk/d/Q2RpfTMNyfMvv":
+  - path: "/sounds/main/ramis/рамис.rar"
+    name: "рамис.rar"
+    size: 7588009
+"https://yadi.sk/d/Q6L6DXzcBWfZ8":
+  - path: "/sounds/main/332-batman/betman_1.6.rar"
+    name: "betman_1.6.rar"
+    size: 792742
+"https://yadi.sk/d/QBX-0C1Tf9TQx":
+  - path: "/sounds/main/brat_2/brat.rar"
+    name: "brat.rar"
+    size: 1550466
+"https://yadi.sk/d/QIrccyt33kOGT":
+  - path: "/sounds/main/153-seronkheliya/seronheliya_1.6.rar"
+    name: "seronheliya_1.6.rar"
+    size: 6918836
+"https://yadi.sk/d/QJyj2o5vAbaxM":
+  - path: "/sounds/main/322-astakhov-sergij/астахов.rar"
+    name: "астахов.rar"
+    size: 10750213
+"https://yadi.sk/d/QNc9EXtlcm77E":
+  - path: "/sounds/main/pasha_tehnik/паша техник.rar"
+    name: "паша техник.rar"
+    size: 7027330
+"https://yadi.sk/d/QQ9KyTMe3kGr3":
+  - path: "/sounds/main/184-pyanaya-studentka/studentka_1.6.rar"
+    name: "studentka_1.6.rar"
+    size: 1157404
+"https://yadi.sk/d/QUQNob_X3jvN8":
+  - path: "/sounds/main/148-glum-bugor/bugor.rar"
+    name: "bugor.rar"
+    size: 289010
+"https://yadi.sk/d/Q_T6rwnM32fDoo":
+  - path: "/sounds/main/pikup_sborka/бабы.rar"
+    name: "бабы.rar"
+    size: 10980574
+"https://yadi.sk/d/Qa39GXRMJLS4S":
+  - path: "/sounds/main/360-zadornov/задорнов.rar"
+    name: "задорнов.rar"
+    size: 7607260
+"https://yadi.sk/d/QaCz6VTT3kNzm":
+  - path: "/sounds/main/163-sashko-fokin/sashka_1.6.rar"
+    name: "sashka_1.6.rar"
+    size: 1285525
+"https://yadi.sk/d/QjW9FkfP3kQkI":
+  - path: "/sounds/main/116-churka-iz-cheburechnoj/4eburek.rar"
+    name: "4eburek.rar"
+    size: 2264562
+"https://yadi.sk/d/QjWCGUo83j-RC":
+  - path: "/sounds/main/128-dirty-monk/Dirty monk_skype.rar"
+    name: "Dirty monk_skype.rar"
+    size: 11115552
+"https://yadi.sk/d/QjlqHKkl3kEBZ":
+  - path: "/sounds/main/224-neposredstvenno-kakha/kaha.rar"
+    name: "kaha.rar"
+    size: 3920526
+"https://yadi.sk/d/QjxmFeyX3kAh9":
+  - path: "/sounds/main/249-misha-mavashi/mavashi.rar"
+    name: "mavashi.rar"
+    size: 3950715
+"https://yadi.sk/d/QoIgyNIr4cpuM":
+  - path: "/sounds/main/275-evan-vsemogushchij/эван.rar"
+    name: "эван.rar"
+    size: 776252
+"https://yadi.sk/d/QrCv8KGChoXUg":
+  - path: "/sounds/main/bruce_lee/bruce_lee.rar"
+    name: "bruce_lee.rar"
+    size: 1536762
+"https://yadi.sk/d/QsSqA2HZWvpJz":
+  - path: "/sounds/main/379-shmatko/шматко1.rar"
+    name: "шматко1.rar"
+    size: 8061429
+"https://yadi.sk/d/Qy0t62ir3H6zum":
+  - path: "/sounds/main/rasul/расул.rar"
+    name: "расул.rar"
+    size: 15453842
+"https://yadi.sk/d/R51SYnlBgoqAw":
+  - path: "/sounds/main/332-batman/betman_dota.rar"
+    name: "betman_dota.rar"
+    size: 1858001
+"https://yadi.sk/d/R6mIE7Qn8tc2R":
+  - path: "/sounds/main/117-abdul/охота 4.rar"
+    name: "охота 4.rar"
+    size: 6967822
+"https://yadi.sk/d/RApC6wlx3kQrg":
+  - path: "/sounds/main/175-shura-karetnyj/shura_dota.rar"
+    name: "shura_dota.rar"
+    size: 4528192
+"https://yadi.sk/d/RLjehxHS3kDv3":
+  - path: "/sounds/main/146-nemetskij-gejmer/nemec.rar"
+    name: "nemec.rar"
+    size: 3573755
+"https://yadi.sk/d/RMf6a_ZT3j-iP":
+  - path: "/sounds/main/143-dj-arti-fix/arti-fix.rar"
+    name: "arti-fix.rar"
+    size: 2865482
+"https://yadi.sk/d/RUUSTgpn3kETD":
+  - path: "/sounds/main/218-nu-ochen-strannyj-kot/kot_1.6.rar"
+    name: "kot_1.6.rar"
+    size: 875837
+"https://yadi.sk/d/Re3iwUYi3jple":
+  - path: "/sounds/main/112-babka-dps/babka_1.6.rar"
+    name: "babka_1.6.rar"
+    size: 1103344
+"https://yadi.sk/d/Re7yuDiw3k8vC":
+  - path: "/sounds/main/212-lekha-prilip/leha.rar"
+    name: "leha.rar"
+    size: 734948
+"https://yadi.sk/d/RvlGnz8u3kPwJ":
+  - path: "/sounds/main/207-ubityj-paren/ubity.rar"
+    name: "ubity.rar"
+    size: 739069
+"https://yadi.sk/d/S9pROzYn3jy7o":
+  - path: "/sounds/main/126-dzhigurda/G-gurda_dota.rar"
+    name: "G-gurda_dota.rar"
+    size: 12928467
+"https://yadi.sk/d/SCexdtGx3k6uQ":
+  - path: "/sounds/main/141-zabubenskij/zabubenskiy_1.6.rar"
+    name: "zabubenskiy_1.6.rar"
+    size: 2342972
+"https://yadi.sk/d/SKdDBKcuNw8UK":
+  - path: "/sounds/main/372-opyty/opiti2_dota.rar"
+    name: "opiti2_dota.rar"
+    size: 1261174
+"https://yadi.sk/d/SNjw4xHJK4pHc":
+  - path: "/sounds/main/362-opasnyj-traktorist/таркторист.rar"
+    name: "таркторист.rar"
+    size: 719379
+"https://yadi.sk/d/SPZ2EIzC3kPRF":
+  - path: "/sounds/main/125-sem-nikel/sam nikel_1.6.rar"
+    name: "sam nikel_1.6.rar"
+    size: 4067297
+"https://yadi.sk/d/SQ3E7xijgyeWq":
+  - path: "/sounds/main/50hp/50 hp.rar"
+    name: "50 hp.rar"
+    size: 777203
+"https://yadi.sk/d/SjqLy9vGwYgCZ":
+  - path: "/sounds/main/mops1/мопс1.rar"
+    name: "мопс1.rar"
+    size: 18227199
+"https://yadi.sk/d/SlTi14nv3jtjM":
+  - path: "/sounds/main/200-vyebu/выебу.rar"
+    name: "выебу.rar"
+    size: 847782
+"https://yadi.sk/d/SpptOgJ33joxb":
+  - path: "/sounds/main/144-anton-uralskij/uralskiy_1.6.rar"
+    name: "uralskiy_1.6.rar"
+    size: 2582694
+"https://yadi.sk/d/SzMznPsbhFaq7":
+  - path: "/sounds/main/arina_kleopatra/Арина.rar"
+    name: "Арина.rar"
+    size: 5838300
+"https://yadi.sk/d/SzUB_1Y07YN9L":
+  - path: "/sounds/main/294-stiven-sigal/sigal_1.6.rar"
+    name: "sigal_1.6.rar"
+    size: 348659
+"https://yadi.sk/d/T4WYL0GF3k3MU":
+  - path: "/sounds/main/203-dzhonik-makedonskij/джоник.rar"
+    name: "джоник.rar"
+    size: 12060705
+"https://yadi.sk/d/T9hMdh_l6NK9k":
+  - path: "/sounds/main/284-zubami-ne-skrebi/зубами.rar"
+    name: "зубами.rar"
+    size: 546739
+"https://yadi.sk/d/TAy_nssVewi3K":
+  - path: "/sounds/main/maslaev/полковник.rar"
+    name: "полковник.rar"
+    size: 1787228
+"https://yadi.sk/d/TDE5KkEb3j4nY":
+  - path: "/sounds/main/202-admin-iz-cs-1-6/admin.rar"
+    name: "admin.rar"
+    size: 786882
+"https://yadi.sk/d/TI2OaGvHxRRdt":
+  - path: "/sounds/main/optimus/optimus gang.rar"
+    name: "optimus gang.rar"
+    size: 6235360
+"https://yadi.sk/d/TJmQe0fY3kR-u":
+  - path: "/sounds/main/167-yuzya/TheUselessMouth_dota.rar"
+    name: "TheUselessMouth_dota.rar"
+    size: 9091347
+"https://yadi.sk/d/TL-R4cXx35ox72":
+  - path: "/sounds/main/370-yakubovich/yakubevi4 2.rar"
+    name: "yakubevi4 2.rar"
+    size: 11307200
+"https://yadi.sk/d/TOmbwsKa3k5Xd":
+  - path: "/sounds/main/215-egorka-zashibu/egorka_1.6.rar"
+    name: "egorka_1.6.rar"
+    size: 7594442
+"https://yadi.sk/d/TQGqil_13j2jh":
+  - path: "/sounds/main/137-playplanet/PlayPlanet.rar"
+    name: "PlayPlanet.rar"
+    size: 2595221
+"https://yadi.sk/d/TQnbIy0y3k73k":
+  - path: "/sounds/main/129-zdarova-agaly/agali_dota.rar"
+    name: "agali_dota.rar"
+    size: 1029586
+"https://yadi.sk/d/TS4y7uhE32fDUS":
+  - path: "/sounds/main/pikup_sborka/babi.rar"
+    name: "babi.rar"
+    size: 10331225
+"https://yadi.sk/d/TdMRLo1D3rLPG":
+  - path: "/sounds/main/268-masljonok-ubijtsa/korobkov_dota.rar"
+    name: "korobkov_dota.rar"
+    size: 20514428
+"https://yadi.sk/d/TfE5gmEl3k9p9":
+  - path: "/sounds/main/131-maloletka-iz-la2/maloletka_la2_1.6.rar"
+    name: "maloletka_la2_1.6.rar"
+    size: 1420814
+"https://yadi.sk/d/TfwniGp43k9Q4":
+  - path: "/sounds/main/173-lyutsij/lucifer_dota.rar"
+    name: "lucifer_dota.rar"
+    size: 4158534
+"https://yadi.sk/d/ThuhE83P9c7Em":
+  - path: "/sounds/main/315-leo/leo.rar"
+    name: "leo.rar"
+    size: 8965653
+"https://yadi.sk/d/Tices8nPewhEY":
+  - path: "/sounds/main/170-pakhom/poehavshiy_1.6.rar"
+    name: "poehavshiy_1.6.rar"
+    size: 9320693
+"https://yadi.sk/d/TmYzxU0q3k8jh":
+  - path: "/sounds/main/105-kolya-dolbon/Dolbon_dota.rar"
+    name: "Dolbon_dota.rar"
+    size: 2697503
+"https://yadi.sk/d/Tt1LnVwABwxZE":
+  - path: "/sounds/main/333-bukhaya-shkolota/buhaya shkolota_1.6.rar"
+    name: "buhaya shkolota_1.6.rar"
+    size: 1372091
+"https://yadi.sk/d/TuoWCTywWvpQp":
+  - path: "/sounds/main/379-shmatko/shmatko.rar"
+    name: "shmatko.rar"
+    size: 8308361
+"https://yadi.sk/d/Tuv_YCfI3kQ60":
+  - path: "/sounds/main/255-fura-ubijtsa/fura.rar"
+    name: "fura.rar"
+    size: 946161
+"https://yadi.sk/d/Twqs2Y-rw2FbB":
+  - path: "/sounds/main/karina/karina.rar"
+    name: "karina.rar"
+    size: 41535684
+"https://yadi.sk/d/U05mYGsV3jx9J":
+  - path: "/sounds/main/164-denchik/Den4ik_dota.rar"
+    name: "Den4ik_dota.rar"
+    size: 1804377
+"https://yadi.sk/d/U7vuUOTQ93696":
+  - path: "/sounds/main/117-abdul/ohota4_1.6.rar"
+    name: "ohota4_1.6.rar"
+    size: 5047521
+"https://yadi.sk/d/UAA0cTlEgWw32":
+  - path: "/sounds/main/babka_haker/babka_haker_dota.rar"
+    name: "babka_haker_dota.rar"
+    size: 10448079
+"https://yadi.sk/d/UC-3CbYFf9TX5":
+  - path: "/sounds/main/brat_2/brat_dota.rar"
+    name: "brat_dota.rar"
+    size: 2827406
+"https://yadi.sk/d/UG36RPhb3NXy48":
+  - path: "/sounds/main/pikup/marina_dota.rar"
+    name: "marina_dota.rar"
+    size: 17167530
+"https://yadi.sk/d/UQMuasEwD8kZV":
+  - path: "/sounds/main/345-lololoshka/loloshka.rar"
+    name: "loloshka.rar"
+    size: 6053970
+"https://yadi.sk/d/URvW57NJ6UXuQ":
+  - path: "/sounds/main/286-versuta/versuta_1.6.rar"
+    name: "versuta_1.6.rar"
+    size: 9820700
+"https://yadi.sk/d/UTgw3FcvbKt93":
+  - path: "/sounds/main/porn/porn_dota.rar"
+    name: "porn_dota.rar"
+    size: 11118675
+"https://yadi.sk/d/UXgpUOl83juos":
+  - path: "/sounds/main/161-glad-valakas/valakas_dota.rar"
+    name: "valakas_dota.rar"
+    size: 9949250
+"https://yadi.sk/d/UYXkDICcCjgAL":
+  - path: "/sounds/main/336-cheburator/4eburila.rar"
+    name: "4eburila.rar"
+    size: 3552750
+"https://yadi.sk/d/UdG9qw454cpvw":
+  - path: "/sounds/main/275-evan-vsemogushchij/evan_1.6.rar"
+    name: "evan_1.6.rar"
+    size: 585985
+"https://yadi.sk/d/UjkxBM9Y3H75wc":
+  - path: "/sounds/main/rasul/rasul_1.6.rar"
+    name: "rasul_1.6.rar"
+    size: 11407738
+"https://yadi.sk/d/UpLpe_123kRLe":
+  - path: "/sounds/main/140-ya-tebya-shchas-slomayu/slomau tebya pridurok.rar"
+    name: "slomau tebya pridurok.rar"
+    size: 673794
+"https://yadi.sk/d/UwCGEfRcdcLSp":
+  - path: "/sounds/main/bukin/bukin_1.6.rar"
+    name: "bukin_1.6.rar"
+    size: 10689958
+"https://yadi.sk/d/UwhebV8ODsJRW":
+  - path: "/sounds/main/350-xseriouspeoplex/hitman.rar"
+    name: "hitman.rar"
+    size: 4419048
+"https://yadi.sk/d/V0eBZelLbW6BL":
+  - path: "/sounds/main/117-abdul/охота 5.rar"
+    name: "охота 5.rar"
+    size: 14862332
+"https://yadi.sk/d/V673GhFZ3kHPw":
+  - path: "/sounds/main/190-roma-zhjolud/jelud_1.6.rar"
+    name: "jelud_1.6.rar"
+    size: 2489834
+"https://yadi.sk/d/VJGUvQYszVbLQ":
+  - path: "/sounds/main/pasha_tehnik/pasha2.rar"
+    name: "pasha2.rar"
+    size: 38181578
+"https://yadi.sk/d/Va9T4atFHvV8Q":
+  - path: "/sounds/main/358-aleksandr-nevskij/nevskiy.rar"
+    name: "nevskiy.rar"
+    size: 149158
+"https://yadi.sk/d/VjA3xfGNKZsDp":
+  - path: "/sounds/main/365-bukhoj-batya/batya_1.6.rar"
+    name: "batya_1.6.rar"
+    size: 1230065
+"https://yadi.sk/d/VmLNVu4y3jtn6":
+  - path: "/sounds/main/200-vyebu/viebu_dota.rar"
+    name: "viebu_dota.rar"
+    size: 1502283
+"https://yadi.sk/d/VyjQnpARiBJyw":
+  - path: "/sounds/main/170-pakhom/кокки.rar"
+    name: "кокки.rar"
+    size: 9659368
+"https://yadi.sk/d/W68SBc2V3kOMz":
+  - path: "/sounds/main/206-sinego-s-progiba/sinego_1.6.rar"
+    name: "sinego_1.6.rar"
+    size: 491405
+"https://yadi.sk/d/W6C0qrAw3jqeE":
+  - path: "/sounds/main/114-belyj/beliy_dota.rar"
+    name: "beliy_dota.rar"
+    size: 4734476
+"https://yadi.sk/d/W7eKj-Dr3jpB9":
+  - path: "/sounds/main/214-baba-otvetila-za-bazar/baba.rar"
+    name: "baba.rar"
+    size: 241528
+"https://yadi.sk/d/W8HaGwl53j56Y":
+  - path: "/sounds/main/210-aljo-militsiya/ale miliciya.rar"
+    name: "ale miliciya.rar"
+    size: 3344167
+"https://yadi.sk/d/WAtRbe4t3kRJY":
+  - path: "/sounds/main/140-ya-tebya-shchas-slomayu/slomau_pridurok_dota.rar"
+    name: "slomau_pridurok_dota.rar"
+    size: 1153858
+"https://yadi.sk/d/WB7BQ2aNV6oHy":
+  - path: "/sounds/main/378-dmitrij-golubochkin/голубочкин.rar"
+    name: "голубочкин.rar"
+    size: 4306237
+"https://yadi.sk/d/WGKocwttCjgGn":
+  - path: "/sounds/main/336-cheburator/4eburila_dota.rar"
+    name: "4eburila_dota.rar"
+    size: 6491608
+"https://yadi.sk/d/WL1TyKGv3k5Vp":
+  - path: "/sounds/main/215-egorka-zashibu/egorka.rar"
+    name: "egorka.rar"
+    size: 10335494
+"https://yadi.sk/d/WNDvGRqEdeeW8":
+  - path: "/sounds/main/dagestanec/dagestan_1.6.rar"
+    name: "dagestan_1.6.rar"
+    size: 4682527
+"https://yadi.sk/d/WOhUijrGHvVSE":
+  - path: "/sounds/main/358-aleksandr-nevskij/невский.rar"
+    name: "невский.rar"
+    size: 155739
+"https://yadi.sk/d/WRtcUmwIQnSgi":
+  - path: "/sounds/main/373-konchita-vurst/con4ita.rar"
+    name: "con4ita.rar"
+    size: 5156452
+"https://yadi.sk/d/WTHm_MhJ5u8GE":
+  - path: "/sounds/main/281-pikuza/pikuza_dota.rar"
+    name: "pikuza_dota.rar"
+    size: 5577310
+"https://yadi.sk/d/W_KxYrzGycKAT":
+  - path: "/sounds/main/gitler/hitler_1.6.rar"
+    name: "hitler_1.6.rar"
+    size: 2452584
+"https://yadi.sk/d/WaxPqdHQ9364o":
+  - path: "/sounds/main/117-abdul/ohota4.rar"
+    name: "ohota4.rar"
+    size: 6679387
+"https://yadi.sk/d/WeSu9HHgcm79x":
+  - path: "/sounds/main/pasha_tehnik/pasha_tehnik.rar"
+    name: "pasha_tehnik.rar"
+    size: 7128958
+"https://yadi.sk/d/WgGpV39N3kQfY":
+  - path: "/sounds/main/250-chubakka/chewbacca_1.6.rar"
+    name: "chewbacca_1.6.rar"
+    size: 377384
+"https://yadi.sk/d/WhY5NBvX4LehY":
+  - path: "/sounds/main/273-megavova/megavova.rar"
+    name: "megavova.rar"
+    size: 15064024
+"https://yadi.sk/d/WjRg2QOw3kQ2r":
+  - path: "/sounds/main/154-folomkin/folomkin.rar"
+    name: "folomkin.rar"
+    size: 20367344
+"https://yadi.sk/d/WkiH1lmH3qMUk":
+  - path: "/sounds/main/267-kotejka/koteilka_skype.rar"
+    name: "koteilka_skype.rar"
+    size: 2822577
+"https://yadi.sk/d/Wy3DieiI3kHgx":
+  - path: "/sounds/main/257-roma-mekhanik/mehanik.rar"
+    name: "mehanik.rar"
+    size: 4465190
+"https://yadi.sk/d/X7Lz2GchD8kby":
+  - path: "/sounds/main/345-lololoshka/loloshka_1.6.rar"
+    name: "loloshka_1.6.rar"
+    size: 4510058
+"https://yadi.sk/d/XARb3Xb-3k95U":
+  - path: "/sounds/main/119-lyubych/lubi4_skype.rar"
+    name: "lubi4_skype.rar"
+    size: 26079796
+"https://yadi.sk/d/XB_Bbv2h3izRE":
+  - path: "/sounds/main/197-blacksilverufa/блэк.rar"
+    name: "блэк.rar"
+    size: 1872075
+"https://yadi.sk/d/XRhqaIo96Is7s":
+  - path: "/sounds/main/117-abdul/ohota3_1.6.rar"
+    name: "ohota3_1.6.rar"
+    size: 31527849
+"https://yadi.sk/d/XUErwX_tdeePo":
+  - path: "/sounds/main/dagestanec/дагистан.rar"
+    name: "дагистан.rar"
+    size: 4806809
+"https://yadi.sk/d/XWCTxEfchUUSG":
+  - path: "/sounds/main/makarova/makarova.rar"
+    name: "makarova.rar"
+    size: 15689152
+"https://yadi.sk/d/XZI6Jkp23kFLr":
+  - path: "/sounds/main/109-pank/pank_dota.rar"
+    name: "pank_dota.rar"
+    size: 1416095
+"https://yadi.sk/d/XbKeS1dI936Ve":
+  - path: "/sounds/main/117-abdul/ohota4_dota.rar"
+    name: "ohota4_dota.rar"
+    size: 11990640
+"https://yadi.sk/d/XbOq73EH3kPCx":
+  - path: "/sounds/main/147-sumashedshij-patsan-iz-gta/gta_sanandreas_dota.rar"
+    name: "gta_sanandreas_dota.rar"
+    size: 4316153
+"https://yadi.sk/d/XdaoU3_wgEYs7":
+  - path: "/sounds/main/obkradenniy/obkradenniy_1.6.rar"
+    name: "obkradenniy_1.6.rar"
+    size: 6008936
+"https://yadi.sk/d/XvpsA3iL5SO6x":
+  - path: "/sounds/main/278-avtopodstava/подстава.rar"
+    name: "подстава.rar"
+    size: 400141
+"https://yadi.sk/d/Xw5GwOcSgEYEf":
+  - path: "/sounds/main/mider/mider.rar"
+    name: "mider.rar"
+    size: 3730412
+"https://yadi.sk/d/Xwz3NMjUDsJYX":
+  - path: "/sounds/main/350-xseriouspeoplex/hitman_dota.rar"
+    name: "hitman_dota.rar"
+    size: 8012883
+"https://yadi.sk/d/Xzxm5Woy3jsEF":
+  - path: "/sounds/main/132-viktor-puzo/puzo.rar"
+    name: "puzo.rar"
+    size: 3468930
+"https://yadi.sk/d/Y2HUE54TgWvzx":
+  - path: "/sounds/main/babka_haker/babka_haker_1.6.rar"
+    name: "babka_haker_1.6.rar"
+    size: 4670362
+"https://yadi.sk/d/Y78jow9r3j027":
+  - path: "/sounds/main/149-guf/guf.rar"
+    name: "guf.rar"
+    size: 3887900
+"https://yadi.sk/d/Y7YET0rA3kAWP":
+  - path: "/sounds/main/182-mikhal-palych-terentev/как с деньгами.rar"
+    name: "как с деньгами.rar"
+    size: 600369
+"https://yadi.sk/d/Y8j6Ll1d3kO5Y":
+  - path: "/sounds/main/177-sveta-iz-ivanovo/sveta_ivanovo.rar"
+    name: "sveta_ivanovo.rar"
+    size: 4756459
+"https://yadi.sk/d/YFzkhRVBAL9AC":
+  - path: "/sounds/main/321-khakhol/hahol_dota.rar"
+    name: "hahol_dota.rar"
+    size: 3829935
+"https://yadi.sk/d/YX1zexFq3jpwi":
+  - path: "/sounds/main/118-bandin/bandit.rar"
+    name: "bandit.rar"
+    size: 4570421
+"https://yadi.sk/d/YXIo5Ndn3kQqc":
+  - path: "/sounds/main/175-shura-karetnyj/Shura.rar"
+    name: "Shura.rar"
+    size: 2585740
+"https://yadi.sk/d/YhdGJZ1jCjgLz":
+  - path: "/sounds/main/336-cheburator/чебурила.rar"
+    name: "чебурила.rar"
+    size: 3228802
+"https://yadi.sk/d/Yi20tmhl3kOBI":
+  - path: "/sounds/main/107-senka/senka_dota.rar"
+    name: "senka_dota.rar"
+    size: 669469
+"https://yadi.sk/d/YtLutOlheyStY":
+  - path: "/sounds/main/dressirovka/dress_1.6.rar"
+    name: "dress_1.6.rar"
+    size: 1068102
+"https://yadi.sk/d/YuCBwLpE3k8lF":
+  - path: "/sounds/main/105-kolya-dolbon/dolbon_1.6.rar"
+    name: "dolbon_1.6.rar"
+    size: 1234571
+"https://yadi.sk/d/YvJoNNta3jwyL":
+  - path: "/sounds/main/164-denchik/den4ik_1.6.rar"
+    name: "den4ik_1.6.rar"
+    size: 761473
+"https://yadi.sk/d/Z40RbP5MDTzsp":
+  - path: "/sounds/main/135-ozon671games/озон 5 скайп.rar"
+    name: "озон 5 скайп.rar"
+    size: 13357698
+"https://yadi.sk/d/ZE1BbNVj5jpyf":
+  - path: "/sounds/main/280-zhestokaya-draka/draka_dota.rar"
+    name: "draka_dota.rar"
+    size: 2612796
+"https://yadi.sk/d/ZGjVlDiCdeeXV":
+  - path: "/sounds/main/dagestanec/dagestan_dota.rar"
+    name: "dagestan_dota.rar"
+    size: 11860191
+"https://yadi.sk/d/ZZ0I0I6j3kHOG":
+  - path: "/sounds/main/190-roma-zhjolud/jelud_dota.rar"
+    name: "jelud_dota.rar"
+    size: 5800389
+"https://yadi.sk/d/Z_aF7mlb9wRL6":
+  - path: "/sounds/main/319-link/link.rar"
+    name: "link.rar"
+    size: 1728945
+"https://yadi.sk/d/ZbBaQ6U1U6Hq6":
+  - path: "/sounds/main/376-bandity-iz-stalker/Stalker.rar"
+    name: "Stalker.rar"
+    size: 14074529
+"https://yadi.sk/d/ZfTy7fZK3jw_h":
+  - path: "/sounds/main/174-dasha-perel/perdel_1.6.rar"
+    name: "perdel_1.6.rar"
+    size: 3542815
+"https://yadi.sk/d/ZmKx82nT3jqKP":
+  - path: "/sounds/main/194-barya/Barya_dota.rar"
+    name: "Barya_dota.rar"
+    size: 2204742
+"https://yadi.sk/d/ZsKe8GnvcHszR":
+  - path: "/sounds/main/bikov/bikov_dota.rar"
+    name: "bikov_dota.rar"
+    size: 8198837
+"https://yadi.sk/d/_6fHQYhWV6pSB":
+  - path: "/sounds/main/378-dmitrij-golubochkin/golubo4kin_dota.rar"
+    name: "golubo4kin_dota.rar"
+    size: 7908463
+"https://yadi.sk/d/_DgNlgnL3j1dm":
+  - path: "/sounds/main/135-ozon671games/ozon6715_1.6.rar"
+    name: "ozon6715_1.6.rar"
+    size: 26289468
+"https://yadi.sk/d/_IKyWsUn3kGj9":
+  - path: "/sounds/main/106-psikh-iz-nfs/NFS_1.6.rar"
+    name: "NFS_1.6.rar"
+    size: 1151882
+"https://yadi.sk/d/_PmahNDO3jxhT":
+  - path: "/sounds/main/108-derzkij-gopnik/s_mikrahi_1.6.rar"
+    name: "s_mikrahi_1.6.rar"
+    size: 477175
+"https://yadi.sk/d/_RrD6xtyehx4i":
+  - path: "/sounds/main/hahatun/хаха.rar"
+    name: "хаха.rar"
+    size: 3572083
+"https://yadi.sk/d/_U-SX2NqHA2o6":
+  - path: "/sounds/main/150-doktor-popov/попов2.rar"
+    name: "попов2.rar"
+    size: 17131278
+"https://yadi.sk/d/_f3WSubu3j5ly":
+  - path: "/sounds/main/113-albert-akchurin/albert_1.6.rar"
+    name: "albert_1.6.rar"
+    size: 1956568
+"https://yadi.sk/d/_nmC3P01DTzbn":
+  - path: "/sounds/main/135-ozon671games/ozon671_5_1.6.rar"
+    name: "ozon671_5_1.6.rar"
+    size: 10220931
+"https://yadi.sk/d/_ricXE283j4RY":
+  - path: "/sounds/main/117-abdul/ohota_dota.rar"
+    name: "ohota_dota.rar"
+    size: 25523895
+"https://yadi.sk/d/_rvQzBxPQnStL":
+  - path: "/sounds/main/373-konchita-vurst/con4ita_1.6.rar"
+    name: "con4ita_1.6.rar"
+    size: 3838085
+"https://yadi.sk/d/_sI06-M_3k6Ug":
+  - path: "/sounds/main/211-zhiv-tsel-orjol/orel_skype.rar"
+    name: "orel_skype.rar"
+    size: 1732055
+"https://yadi.sk/d/_tQZ-rTc5u8A2":
+  - path: "/sounds/main/281-pikuza/пикуза.rar"
+    name: "пикуза.rar"
+    size: 2856709
+"https://yadi.sk/d/_we0ck6v3k9YC":
+  - path: "/sounds/main/120-maks-100500/100500.rar"
+    name: "100500.rar"
+    size: 4409868
+"https://yadi.sk/d/a1hsCD_232fDie":
+  - path: "/sounds/main/pikup_sborka/babi_dota.rar"
+    name: "babi_dota.rar"
+    size: 18955743
+"https://yadi.sk/d/a6lmMD1Q3j3Gu":
+  - path: "/sounds/main/127-rokstadi5/rokstadi.rar"
+    name: "rokstadi.rar"
+    size: 5000291
+"https://yadi.sk/d/aEKXKO6m4B7Hx":
+  - path: "/sounds/main/272-kuku-epta/kuku.rar"
+    name: "kuku.rar"
+    size: 324345
+"https://yadi.sk/d/aLFCNxE3RauqV":
+  - path: "/sounds/main/182-mikhal-palych-terentev/dengi2.rar"
+    name: "dengi2.rar"
+    size: 1169246
+"https://yadi.sk/d/aLcbNMxM3jr4m":
+  - path: "/sounds/main/101-bujnyj-slavik/slavik_buiniy_1.6.rar"
+    name: "slavik_buiniy_1.6.rar"
+    size: 1155164
+"https://yadi.sk/d/aM7Czsh1HA2yt":
+  - path: "/sounds/main/150-doktor-popov/popov2_1.6.rar"
+    name: "popov2_1.6.rar"
+    size: 12256209
+"https://yadi.sk/d/aQqE4V6I3xKZe":
+  - path: "/sounds/main/270-utrennyaya-shmara/shmara.rar"
+    name: "shmara.rar"
+    size: 8809119
+"https://yadi.sk/d/aYZazNkrD8kWN":
+  - path: "/sounds/main/345-lololoshka/loloshka_dota.rar"
+    name: "loloshka_dota.rar"
+    size: 11062990
+"https://yadi.sk/d/aYpNfCnq3jqqQ":
+  - path: "/sounds/main/244-bratan-info/братан инфо.rar"
+    name: "братан инфо.rar"
+    size: 4883563
+"https://yadi.sk/d/alSFuEc2JLRwN":
+  - path: "/sounds/main/360-zadornov/zadornov.rar"
+    name: "zadornov.rar"
+    size: 8144228
+"https://yadi.sk/d/aqV3YaJJbwgqq":
+  - path: "/sounds/main/petrosyan/petrosyan_1.6.rar"
+    name: "petrosyan_1.6.rar"
+    size: 6817102
+"https://yadi.sk/d/aqYTaT1dUVpQR":
+  - path: "/sounds/main/377-neznajka/neznaika_1.6.rar"
+    name: "neznaika_1.6.rar"
+    size: 2574177
+"https://yadi.sk/d/b726Zh4lHt8qt":
+  - path: "/sounds/main/357-gennadij-malakhov/malahov_dota.rar"
+    name: "malahov_dota.rar"
+    size: 34594840
+"https://yadi.sk/d/bA0Yb5eX3k9oF":
+  - path: "/sounds/main/131-maloletka-iz-la2/maloletka_dota.rar"
+    name: "maloletka_dota.rar"
+    size: 3211035
+"https://yadi.sk/d/bDFzWIO1gHokV":
+  - path: "/sounds/main/margo/margo_dota.rar"
+    name: "margo_dota.rar"
+    size: 10009018
+"https://yadi.sk/d/bEA43UaGKZrpc":
+  - path: "/sounds/main/365-bukhoj-batya/бухой батя.rar"
+    name: "бухой батя.rar"
+    size: 1569213
+"https://yadi.sk/d/bHXqrb-mhuNX8":
+  - path: "/sounds/main/sahar/sahar_1.6.rar"
+    name: "sahar_1.6.rar"
+    size: 2124576
+"https://yadi.sk/d/bHr0of1a3qMRq":
+  - path: "/sounds/main/267-kotejka/koteika_1.6.rar"
+    name: "koteika_1.6.rar"
+    size: 2921388
+"https://yadi.sk/d/bPuSJcXz3kPV7":
+  - path: "/sounds/main/152-tambovskij-ded/futbolniy mya4ik.rar"
+    name: "futbolniy mya4ik.rar"
+    size: 1495110
+"https://yadi.sk/d/bXHnwISb3j4QK":
+  - path: "/sounds/main/117-abdul/Biboran2_dota.rar"
+    name: "Biboran2_dota.rar"
+    size: 36856951
+"https://yadi.sk/d/bemfNlHZ3kPyd":
+  - path: "/sounds/main/207-ubityj-paren/убитый.rar"
+    name: "убитый.rar"
+    size: 685993
+"https://yadi.sk/d/bfpOotJt3kPVn":
+  - path: "/sounds/main/152-tambovskij-ded/futfolnuy mya4ik_1.6.rar"
+    name: "futfolnuy mya4ik_1.6.rar"
+    size: 1114387
+"https://yadi.sk/d/bhxdybhM3kG5r":
+  - path: "/sounds/main/157-plokhoj-santa/Santa.rar"
+    name: "Santa.rar"
+    size: 3029037
+"https://yadi.sk/d/biTvOnGL3kOai":
+  - path: "/sounds/main/136-sluchaj-v-kazino/kazino_dota.rar"
+    name: "kazino_dota.rar"
+    size: 2434210
+"https://yadi.sk/d/biY1hIuDewhzH":
+  - path: "/sounds/main/maslaev/maslaev.rar"
+    name: "maslaev.rar"
+    size: 1737703
+"https://yadi.sk/d/bkw9xZw93EADKK":
+  - path: "/sounds/main/andruha/andrik_dota.rar"
+    name: "andrik_dota.rar"
+    size: 37761157
+"https://yadi.sk/d/bmiZkhQA3kR7m":
+  - path: "/sounds/main/162-yurij/uriy.rar"
+    name: "uriy.rar"
+    size: 450426
+"https://yadi.sk/d/brFKsW343kOOF":
+  - path: "/sounds/main/206-sinego-s-progiba/синего.rar"
+    name: "синего.rar"
+    size: 598331
+"https://yadi.sk/d/brdssJaFBwxSh":
+  - path: "/sounds/main/333-bukhaya-shkolota/бухая школота.rar"
+    name: "бухая школота.rar"
+    size: 1749125
+"https://yadi.sk/d/bwc0KUl3xRRjt":
+  - path: "/sounds/main/optimus/optimus gang_1.6.rar"
+    name: "optimus gang_1.6.rar"
+    size: 4679470
+"https://yadi.sk/d/bzlc1LFx3k3g0":
+  - path: "/sounds/main/196-dorenko/dorenko_1.6.rar"
+    name: "dorenko_1.6.rar"
+    size: 1644153
+"https://yadi.sk/d/c9QWf6OV3jrop":
+  - path: "/sounds/main/187-valera-volnov-rak/rak_1.6.rar"
+    name: "rak_1.6.rar"
+    size: 5517039
+"https://yadi.sk/d/cAkz5Lir9c7GR":
+  - path: "/sounds/main/315-leo/leo_1.6.rar"
+    name: "leo_1.6.rar"
+    size: 6630442
+"https://yadi.sk/d/cEEWWpGC3izZk":
+  - path: "/sounds/main/197-blacksilverufa/Artur_dota.rar"
+    name: "Artur_dota.rar"
+    size: 3141297
+"https://yadi.sk/d/cH6kR29DJhy5P":
+  - path: "/sounds/main/361-glados/glados_1.6.rar"
+    name: "glados_1.6.rar"
+    size: 15597796
+"https://yadi.sk/d/cJ3VkJxv75Xsy":
+  - path: "/sounds/main/291-vjlink/vjlink_1.6.rar"
+    name: "vjlink_1.6.rar"
+    size: 16203635
+"https://yadi.sk/d/cSSUJI7j6D3TQ":
+  - path: "/sounds/main/283-timati/тимати.rar"
+    name: "тимати.rar"
+    size: 568306
+"https://yadi.sk/d/cU_HFguhx6MNM":
+  - path: "/sounds/main/papi4/papi4.rar"
+    name: "papi4.rar"
+    size: 15150696
+"https://yadi.sk/d/ca4TnkuBeX7RE":
+  - path: "/sounds/main/papin_brodyaga/mamin_simpotyaga.rar"
+    name: "mamin_simpotyaga.rar"
+    size: 3577540
+"https://yadi.sk/d/cmkgvdQE3kP3z":
+  - path: "/sounds/main/121-stas-davydov/David_dota.rar"
+    name: "David_dota.rar"
+    size: 4617139
+"https://yadi.sk/d/cv26JCqSgERZR":
+  - path: "/sounds/main/obkradenniy/obkradenniy.rar"
+    name: "obkradenniy.rar"
+    size: 8073873
+"https://yadi.sk/d/dDjecrg27YN4z":
+  - path: "/sounds/main/294-stiven-sigal/сигал.rar"
+    name: "сигал.rar"
+    size: 437584
+"https://yadi.sk/d/dKFcOrGX3kNqC":
+  - path: "/sounds/main/155-roman-shchurij/kapitan.rar"
+    name: "kapitan.rar"
+    size: 1391723
+"https://yadi.sk/d/dMzJXIew3j4HG":
+  - path: "/sounds/main/117-abdul/abdul_prank_1.6.rar"
+    name: "abdul_prank_1.6.rar"
+    size: 9728942
+"https://yadi.sk/d/dNWnMzpSU6HZv":
+  - path: "/sounds/main/376-bandity-iz-stalker/бандиты.rar"
+    name: "бандиты.rar"
+    size: 13073491
+"https://yadi.sk/d/dPRQ3G_NycKLD":
+  - path: "/sounds/main/gitler/hitler_dota.rar"
+    name: "hitler_dota.rar"
+    size: 5885161
+"https://yadi.sk/d/dPfjgfzJbVnEN":
+  - path: "/sounds/main/111-vlad-borshch/борщ.rar"
+    name: "борщ.rar"
+    size: 2943155
+"https://yadi.sk/d/dhAFk4Zj3kPmz":
+  - path: "/sounds/main/223-tesak/Тесак.rar"
+    name: "Тесак.rar"
+    size: 5742213
+"https://yadi.sk/d/dlci0o-5WvpVo":
+  - path: "/sounds/main/379-shmatko/shmatko_1.6.rar"
+    name: "shmatko_1.6.rar"
+    size: 6257961
+"https://yadi.sk/d/do6NVBzP3k3da":
+  - path: "/sounds/main/196-dorenko/Dorenko_dota.rar"
+    name: "Dorenko_dota.rar"
+    size: 3647853
+"https://yadi.sk/d/dt6Xkhqr3kQz0":
+  - path: "/sounds/main/167-yuzya/TheUselessMouth.rar"
+    name: "TheUselessMouth.rar"
+    size: 5145999
+"https://yadi.sk/d/dv28detszVbXK":
+  - path: "/sounds/main/pasha_tehnik/паша2.rar"
+    name: "паша2.rar"
+    size: 37362003
+"https://yadi.sk/d/e4VLL4t43kPKp":
+  - path: "/sounds/main/204-syn-pod-narkozom/narkoz_1.6.rar"
+    name: "narkoz_1.6.rar"
+    size: 1046797
+"https://yadi.sk/d/e7LGRbHf3j3Sq":
+  - path: "/sounds/main/168-shiz0/shizo_dota.rar"
+    name: "shizo_dota.rar"
+    size: 10321260
+"https://yadi.sk/d/eOy5slaXgDp5E":
+  - path: "/sounds/main/kriminal/kriminal.rar"
+    name: "kriminal.rar"
+    size: 9115860
+"https://yadi.sk/d/eQA8SsXn3K3i58":
+  - path: "/sounds/main/navailniy/навал.rar"
+    name: "навал.rar"
+    size: 22686434
+"https://yadi.sk/d/e_UejUxF3kAoZ":
+  - path: "/sounds/main/172-mudak-s-kastinga-na-dom2/dom2_1.6.rar"
+    name: "dom2_1.6.rar"
+    size: 1725092
+"https://yadi.sk/d/ecv2mmW3deeWU":
+  - path: "/sounds/main/bogatiy/random_1.6.rar"
+    name: "random_1.6.rar"
+    size: 4221413
+"https://yadi.sk/d/ecz3WIg2bW6XS":
+  - path: "/sounds/main/117-abdul/ohota5.rar"
+    name: "ohota5.rar"
+    size: 14602073
+"https://yadi.sk/d/eeyaSOgh3kFIZ":
+  - path: "/sounds/main/109-pank/pank.rar"
+    name: "pank.rar"
+    size: 806438
+"https://yadi.sk/d/ejLachlAgyeV8":
+  - path: "/sounds/main/50hp/50 hp_dota.rar"
+    name: "50 hp_dota.rar"
+    size: 1461006
+"https://yadi.sk/d/eueeI_hn3kOSn":
+  - path: "/sounds/main/181-slavik-nezamenimyj/gagarin.rar"
+    name: "gagarin.rar"
+    size: 5285539
+"https://yadi.sk/d/ewd1DQ0f3kPMh":
+  - path: "/sounds/main/204-syn-pod-narkozom/наркоз.rar"
+    name: "наркоз.rar"
+    size: 1339183
+"https://yadi.sk/d/fCsaYk-m3GGiim":
+  - path: "/sounds/main/186-dyadya-valera-miller/miller2_1.6.rar"
+    name: "miller2_1.6.rar"
+    size: 9998561
+"https://yadi.sk/d/fEqZz-CI7C8D0":
+  - path: "/sounds/main/292-mario/mario_1.6.rar"
+    name: "mario_1.6.rar"
+    size: 9416027
+"https://yadi.sk/d/fHW4UCnG3jtCW":
+  - path: "/sounds/main/160-volodya-kachok/volodya_dota.rar"
+    name: "volodya_dota.rar"
+    size: 33228575
+"https://yadi.sk/d/fJNHr-NdHt8mU":
+  - path: "/sounds/main/357-gennadij-malakhov/малахов.rar"
+    name: "малахов.rar"
+    size: 19590879
+"https://yadi.sk/d/fToq47rS3kFBl":
+  - path: "/sounds/main/176-otdaj-avtomat/avtomat.rar"
+    name: "avtomat.rar"
+    size: 590024
+"https://yadi.sk/d/fZ1Zyxkz4Leiw":
+  - path: "/sounds/main/273-megavova/megavova_1.6.rar"
+    name: "megavova_1.6.rar"
+    size: 11465565
+"https://yadi.sk/d/fjuXfvnvNw8ry":
+  - path: "/sounds/main/372-opyty/опыты1.rar"
+    name: "опыты1.rar"
+    size: 12250449
+"https://yadi.sk/d/fkLYgPF5arWQf":
+  - path: "/sounds/main/proklinatel/proklinatel_dota.rar"
+    name: "proklinatel_dota.rar"
+    size: 4172780
+"https://yadi.sk/d/foW-UtCx3kARt":
+  - path: "/sounds/main/182-mikhal-palych-terentev/prank_dota.rar"
+    name: "prank_dota.rar"
+    size: 1785464
+"https://yadi.sk/d/frAo3HN-L2zhw":
+  - path: "/sounds/main/366-fonarik/fonarik_1.6.rar"
+    name: "fonarik_1.6.rar"
+    size: 342318
+"https://yadi.sk/d/g-OS2cbUAbaVq":
+  - path: "/sounds/main/322-astakhov-sergij/astahov_1.6.rar"
+    name: "astahov_1.6.rar"
+    size: 8175945
+"https://yadi.sk/d/g7JG3gA63k99Y":
+  - path: "/sounds/main/119-lyubych/lubi41_dota.rar"
+    name: "lubi41_dota.rar"
+    size: 82581095
+"https://yadi.sk/d/gCWc-vCR3j424":
+  - path: "/sounds/main/117-abdul/abdul_prank.rar"
+    name: "abdul_prank.rar"
+    size: 12904134
+"https://yadi.sk/d/gLRYUt8iYQbj8":
+  - path: "/sounds/main/380-mops/mops_dota.rar"
+    name: "mops_dota.rar"
+    size: 2223187
+"https://yadi.sk/d/gP3bqHRpBKpcR":
+  - path: "/sounds/main/331-rak-s-gareny/рак с гарены.rar"
+    name: "рак с гарены.rar"
+    size: 12928917
+"https://yadi.sk/d/gPutsjfT3jpPN":
+  - path: "/sounds/main/214-baba-otvetila-za-bazar/baba_skype.rar"
+    name: "baba_skype.rar"
+    size: 352000
+"https://yadi.sk/d/gTIsJqYAB4JSg":
+  - path: "/sounds/main/329-jove/jove.rar"
+    name: "jove.rar"
+    size: 5308163
+"https://yadi.sk/d/gU6tz6MKgDqWD":
+  - path: "/sounds/main/drug_stasa/drug _stasa_dota.rar"
+    name: "drug _stasa_dota.rar"
+    size: 7385039
+"https://yadi.sk/d/gV8kqOp9hUUhM":
+  - path: "/sounds/main/makarova/makarova_dota.rar"
+    name: "makarova_dota.rar"
+    size: 29109379
+"https://yadi.sk/d/gYv06C0F3jrnx":
+  - path: "/sounds/main/187-valera-volnov-rak/rak_dota.rar"
+    name: "rak_dota.rar"
+    size: 12243149
+"https://yadi.sk/d/gZCytmGT3k8LD":
+  - path: "/sounds/main/133-ilya-sapozhnik/sapog_dota.rar"
+    name: "sapog_dota.rar"
+    size: 7458856
+"https://yadi.sk/d/gpdINzbP3j2vz":
+  - path: "/sounds/main/248-r2d2/r2d2.rar"
+    name: "r2d2.rar"
+    size: 1874384
+"https://yadi.sk/d/gxOZqj0CgHp4i":
+  - path: "/sounds/main/perviy_raz/perviy_raz.rar"
+    name: "perviy_raz.rar"
+    size: 1650726
+"https://yadi.sk/d/h3zbKaQR3k610":
+  - path: "/sounds/main/195-elena-vorobej/vorobei_dota.rar"
+    name: "vorobei_dota.rar"
+    size: 1952640
+"https://yadi.sk/d/h4ksrQro4Lelw":
+  - path: "/sounds/main/273-megavova/мегавова.rar"
+    name: "мегавова.rar"
+    size: 15777224
+"https://yadi.sk/d/h4szfNbG38MKaZ":
+  - path: "/sounds/main/drujko/drujko.rar"
+    name: "drujko.rar"
+    size: 6918459
+"https://yadi.sk/d/h79pbl_K3kONh":
+  - path: "/sounds/main/206-sinego-s-progiba/sinego_dota.rar"
+    name: "sinego_dota.rar"
+    size: 1126464
+"https://yadi.sk/d/h8SzDqMf3k8Wp":
+  - path: "/sounds/main/145-klyuvozhor/straus.rar"
+    name: "straus.rar"
+    size: 1103345
+"https://yadi.sk/d/hKrc-Pwe3kOAY":
+  - path: "/sounds/main/107-senka/senka_1.6.rar"
+    name: "senka_1.6.rar"
+    size: 300557
+"https://yadi.sk/d/hU38t8lELBwNJ":
+  - path: "/sounds/main/159-tolik-s-rostova/strapon_1.6.rar"
+    name: "strapon_1.6.rar"
+    size: 3156784
+"https://yadi.sk/d/hcgvf6O63B56iD":
+  - path: "/sounds/main/pikup/pikap_1.6.rar"
+    name: "pikap_1.6.rar"
+    size: 2750442
+"https://yadi.sk/d/hkBGZSy_3jtBG":
+  - path: "/sounds/main/160-volodya-kachok/volodya_1.6.rar"
+    name: "volodya_1.6.rar"
+    size: 13967524
+"https://yadi.sk/d/hl78kq3L3kPRp":
+  - path: "/sounds/main/125-sem-nikel/sam_1.rar"
+    name: "sam_1.rar"
+    size: 5444017
+"https://yadi.sk/d/hwHu3VCP3kHc0":
+  - path: "/sounds/main/257-roma-mekhanik/механик.rar"
+    name: "механик.rar"
+    size: 4286645
+"https://yadi.sk/d/i3S-silK3jrHP":
+  - path: "/sounds/main/208-bydlo-turist/bidlo.rar"
+    name: "bidlo.rar"
+    size: 1143060
+"https://yadi.sk/d/iDQPmXop3kO9i":
+  - path: "/sounds/main/107-senka/senka.rar"
+    name: "senka.rar"
+    size: 386335
+"https://yadi.sk/d/iNgYlj_P3LCLda":
+  - path: "/sounds/main/groot/groot_1.6.rar"
+    name: "groot_1.6.rar"
+    size: 996288
+"https://yadi.sk/d/iPIKTKvC3kHEG":
+  - path: "/sounds/main/165-realnyj-patsan-v-mentovke/Artem.rar"
+    name: "Artem.rar"
+    size: 1834710
+"https://yadi.sk/d/iQdiFiaV3kOyF":
+  - path: "/sounds/main/185-soso-pavliashvili/soso_1.6.rar"
+    name: "soso_1.6.rar"
+    size: 3668391
+"https://yadi.sk/d/iew1n1dn3kNji":
+  - path: "/sounds/main/115-roman-petrovich-pp/pisdapidor_1.6.rar"
+    name: "pisdapidor_1.6.rar"
+    size: 2321364
+"https://yadi.sk/d/ipfJldQ-huNUV":
+  - path: "/sounds/main/sahar/sahar.rar"
+    name: "sahar.rar"
+    size: 2826855
+"https://yadi.sk/d/iqIG8piNehxKs":
+  - path: "/sounds/main/hahatun/haha_dota.rar"
+    name: "haha_dota.rar"
+    size: 6327958
+"https://yadi.sk/d/iqZtc2Yr3kD7n":
+  - path: "/sounds/main/261-natalya-morskaya-pekhota/nataha_dota.rar"
+    name: "nataha_dota.rar"
+    size: 2852177
+"https://yadi.sk/d/iuYfGy813izYO":
+  - path: "/sounds/main/197-blacksilverufa/artur.rar"
+    name: "artur.rar"
+    size: 1811437
+"https://yadi.sk/d/iz40MfC7BWfSF":
+  - path: "/sounds/main/332-batman/бетман.rar"
+    name: "бетман.rar"
+    size: 956267
+"https://yadi.sk/d/j3oyZUUh3k8Z9":
+  - path: "/sounds/main/145-klyuvozhor/straus_dota.rar"
+    name: "straus_dota.rar"
+    size: 1974268
+"https://yadi.sk/d/jHUlkhEL3jtAE":
+  - path: "/sounds/main/160-volodya-kachok/volodya.rar"
+    name: "volodya.rar"
+    size: 18839555
+"https://yadi.sk/d/jISV56Xl3k82l":
+  - path: "/sounds/main/260-ivan-gamas1/gamaz2_1.6.rar"
+    name: "gamaz2_1.6.rar"
+    size: 8451184
+"https://yadi.sk/d/jIcHC6x8Ht8xj":
+  - path: "/sounds/main/357-gennadij-malakhov/malahov.rar"
+    name: "malahov.rar"
+    size: 18660154
+"https://yadi.sk/d/jMTgiItx3k5OX":
+  - path: "/sounds/main/215-egorka-zashibu/egorka skype.rar"
+    name: "egorka skype.rar"
+    size: 9660052
+"https://yadi.sk/d/jPgkzPrG3j2lZ":
+  - path: "/sounds/main/137-playplanet/playplanet_dota.rar"
+    name: "playplanet_dota.rar"
+    size: 4599807
+"https://yadi.sk/d/jR1_z3iM3EADS6":
+  - path: "/sounds/main/andruha/андрюха.rar"
+    name: "андрюха.rar"
+    size: 20695381
+"https://yadi.sk/d/jUhVoBAR3j-Nc":
+  - path: "/sounds/main/128-dirty-monk/Dirty monk4_dota.rar"
+    name: "Dirty monk4_dota.rar"
+    size: 41301966
+"https://yadi.sk/d/jXQU9wuK3k9WY":
+  - path: "/sounds/main/120-maks-100500/100500k_dota.rar"
+    name: "100500k_dota.rar"
+    size: 7769355
+"https://yadi.sk/d/jYWmDP866Is4I":
+  - path: "/sounds/main/117-abdul/охота 3.rar"
+    name: "охота 3.rar"
+    size: 43781709
+"https://yadi.sk/d/jYqQnKqV7Nfa5":
+  - path: "/sounds/main/117-abdul/abdul_sveliy_1.6.rar"
+    name: "abdul_sveliy_1.6.rar"
+    size: 5510113
+"https://yadi.sk/d/jaigSCJTewiGh":
+  - path: "/sounds/main/kapitan_slonik/kapitan_slonik_dota.rar"
+    name: "kapitan_slonik_dota.rar"
+    size: 6216669
+"https://yadi.sk/d/jehBVMqBhoXWr":
+  - path: "/sounds/main/bruce_lee/bruce_lee_dota.rar"
+    name: "bruce_lee_dota.rar"
+    size: 2747882
+"https://yadi.sk/d/jf_3f_d2hFann":
+  - path: "/sounds/main/arina_kleopatra/arina.rar"
+    name: "arina.rar"
+    size: 5729315
+"https://yadi.sk/d/jisKgyC43jvKg":
+  - path: "/sounds/main/148-glum-bugor/Bugor_dota.rar"
+    name: "Bugor_dota.rar"
+    size: 515134
+"https://yadi.sk/d/jtMnmGLZ3jrEh":
+  - path: "/sounds/main/208-bydlo-turist/Bidlo_dota.rar"
+    name: "Bidlo_dota.rar"
+    size: 1957393
+"https://yadi.sk/d/jwXKnbkl3juUM":
+  - path: "/sounds/main/142-gagatun/gagatun_dota.rar"
+    name: "gagatun_dota.rar"
+    size: 6771113
+"https://yadi.sk/d/k-_N97233k9MS":
+  - path: "/sounds/main/173-lyutsij/lucifer.rar"
+    name: "lucifer.rar"
+    size: 2366950
+"https://yadi.sk/d/k2vkQYt3ewgt9":
+  - path: "/sounds/main/139-zelenyj-slonik/bratishka.rar"
+    name: "bratishka.rar"
+    size: 6149751
+"https://yadi.sk/d/k2zVIv1n6UXlc":
+  - path: "/sounds/main/286-versuta/versuta_dota.rar"
+    name: "versuta_dota.rar"
+    size: 25000340
+"https://yadi.sk/d/k4JmUf7UehxGe":
+  - path: "/sounds/main/hahatun/haha_1.6.rar"
+    name: "haha_1.6.rar"
+    size: 2499513
+"https://yadi.sk/d/kAKfoPi1huNaH":
+  - path: "/sounds/main/sahar/sahar_dota.rar"
+    name: "sahar_dota.rar"
+    size: 5186446
+"https://yadi.sk/d/kD8qGWQl3j4Vc":
+  - path: "/sounds/main/117-abdul/ohota_skype.rar"
+    name: "ohota_skype.rar"
+    size: 18537649
+"https://yadi.sk/d/kIVrSoRo5jq0F":
+  - path: "/sounds/main/280-zhestokaya-draka/draka.rar"
+    name: "draka.rar"
+    size: 1408924
+"https://yadi.sk/d/kLm2FPiR3j436":
+  - path: "/sounds/main/117-abdul/abdulo_rep.rar"
+    name: "abdulo_rep.rar"
+    size: 9520935
+"https://yadi.sk/d/kTPExOtN3j3OY":
+  - path: "/sounds/main/168-shiz0/Shiz0_1.6.rar"
+    name: "Shiz0_1.6.rar"
+    size: 4473489
+"https://yadi.sk/d/kZf8gAs43k8wM":
+  - path: "/sounds/main/212-lekha-prilip/leha_1.6.rar"
+    name: "leha_1.6.rar"
+    size: 552835
+"https://yadi.sk/d/k_iwqWkZg5aNA":
+  - path: "/sounds/main/rocotop/рокотоп.rar"
+    name: "рокотоп.rar"
+    size: 5155817
+"https://yadi.sk/d/khgTzqKc3j-f2":
+  - path: "/sounds/main/143-dj-arti-fix/arty-fix_1.6.rar"
+    name: "arty-fix_1.6.rar"
+    size: 2154413
+"https://yadi.sk/d/kiKZZ0pVycJfm":
+  - path: "/sounds/main/gitler/гитлер.rar"
+    name: "гитлер.rar"
+    size: 3103277
+"https://yadi.sk/d/kkamxsg8gyeRL":
+  - path: "/sounds/main/50hp/50 hp.rar"
+    name: "50 hp.rar"
+    size: 774735
+"https://yadi.sk/d/klOPl30x3kOp4":
+  - path: "/sounds/main/222-snejlkik/snailkick_1.6.rar"
+    name: "snailkick_1.6.rar"
+    size: 1979894
+"https://yadi.sk/d/ko2Sgd9XeX7Sf":
+  - path: "/sounds/main/papin_brodyaga/mamin_simpotyaga_dota.rar"
+    name: "mamin_simpotyaga_dota.rar"
+    size: 6638065
+"https://yadi.sk/d/kq6dVwQn3j6Cu":
+  - path: "/sounds/main/216-andrej-mne-po/andrei_po_dota.rar"
+    name: "andrei_po_dota.rar"
+    size: 2429294
+"https://yadi.sk/d/kr4tXcd0gHnwX":
+  - path: "/sounds/main/sasai_lalka/sasai_lalka_1.6.rar"
+    name: "sasai_lalka_1.6.rar"
+    size: 3297457
+"https://yadi.sk/d/l9U292Eh3kEUv":
+  - path: "/sounds/main/218-nu-ochen-strannyj-kot/kot.rar"
+    name: "kot.rar"
+    size: 1176286
+"https://yadi.sk/d/lBciY1EC3kQrG":
+  - path: "/sounds/main/175-shura-karetnyj/shura_1.6.rar"
+    name: "shura_1.6.rar"
+    size: 1972636
+"https://yadi.sk/d/lLQJg3b_goWri":
+  - path: "/sounds/main/devo4ki_motora/motora_dota.rar"
+    name: "motora_dota.rar"
+    size: 13811832
+"https://yadi.sk/d/lLjQz1Fw35oxui":
+  - path: "/sounds/main/370-yakubovich/yakubevi4 2_dota.rar"
+    name: "yakubevi4 2_dota.rar"
+    size: 21183047
+"https://yadi.sk/d/lMpAy_wbHt8uY":
+  - path: "/sounds/main/357-gennadij-malakhov/malahov_1.6.rar"
+    name: "malahov_1.6.rar"
+    size: 13990287
+"https://yadi.sk/d/lRBuIcj88LFao":
+  - path: "/sounds/main/299-epicheskoe-priznanie/priznanie_dota.rar"
+    name: "priznanie_dota.rar"
+    size: 7006632
+"https://yadi.sk/d/lV94N16NMMW5D":
+  - path: "/sounds/main/371-fizruk/fizruk_1.6.rar"
+    name: "fizruk_1.6.rar"
+    size: 2116176
+"https://yadi.sk/d/lVcXyCwC3kO4I":
+  - path: "/sounds/main/177-sveta-iz-ivanovo/sveta_ivanovo_dota.rar"
+    name: "sveta_ivanovo_dota.rar"
+    size: 8441868
+"https://yadi.sk/d/laha4yHs3kQjY":
+  - path: "/sounds/main/116-churka-iz-cheburechnoj/4eburek_1.6.rar"
+    name: "4eburek_1.6.rar"
+    size: 1738023
+"https://yadi.sk/d/ldf4Z1cpehxE8":
+  - path: "/sounds/main/hahatun/haha.rar"
+    name: "haha.rar"
+    size: 3332243
+"https://yadi.sk/d/lfJclgaGL2zoM":
+  - path: "/sounds/main/366-fonarik/fonarik_dota.rar"
+    name: "fonarik_dota.rar"
+    size: 891676
+"https://yadi.sk/d/lipBBCWuRvNyU":
+  - path: "/sounds/main/119-lyubych/lubi4_pravoseki.rar"
+    name: "lubi4_pravoseki.rar"
+    size: 2410503
+"https://yadi.sk/d/ljI4F2Aq3kQ_g":
+  - path: "/sounds/main/193-tsoj/цой.rar"
+    name: "цой.rar"
+    size: 1562346
+"https://yadi.sk/d/lk6LSLHp32fDcx":
+  - path: "/sounds/main/pikup_sborka/babi_1.6.rar"
+    name: "babi_1.6.rar"
+    size: 7674598
+"https://yadi.sk/d/ly_TZ092UVpXk":
+  - path: "/sounds/main/377-neznajka/neznaika.rar"
+    name: "neznaika.rar"
+    size: 3537141
+"https://yadi.sk/d/m2m1Zt9o3j54i":
+  - path: "/sounds/main/210-aljo-militsiya/ale_miliciya_1.6.rar"
+    name: "ale_miliciya_1.6.rar"
+    size: 2446079
+"https://yadi.sk/d/m3WWhSMe8kEvt":
+  - path: "/sounds/main/305-glavnyj-admin-mdk/admin mdk 2_1.6.rar"
+    name: "admin mdk 2_1.6.rar"
+    size: 431574
+"https://yadi.sk/d/m5ulzD5Di8FpE":
+  - path: "/sounds/main/kate_clapp/klep.rar"
+    name: "klep.rar"
+    size: 7261222
+"https://yadi.sk/d/m7fHzxqb6D3Xi":
+  - path: "/sounds/main/283-timati/timati_1.6.rar"
+    name: "timati_1.6.rar"
+    size: 1229113
+"https://yadi.sk/d/m8bp8PzygoWgc":
+  - path: "/sounds/main/devo4ki_motora/motora_1.6.rar"
+    name: "motora_1.6.rar"
+    size: 5509693
+"https://yadi.sk/d/m9FmnS0m3Fy9TB":
+  - path: "/sounds/main/shurigina/diana2_1.6.rar"
+    name: "diana2_1.6.rar"
+    size: 6862754
+"https://yadi.sk/d/mK0piMMqBWfVg":
+  - path: "/sounds/main/332-batman/betman.rar"
+    name: "betman.rar"
+    size: 1038876
+"https://yadi.sk/d/mTcuMLkGgyeSR":
+  - path: "/sounds/main/50hp/50 hp_1.6.rar"
+    name: "50 hp_1.6.rar"
+    size: 570301
+"https://yadi.sk/d/mW-jb2BVgHp7M":
+  - path: "/sounds/main/perviy_raz/perviy_raz_dota.rar"
+    name: "perviy_raz_dota.rar"
+    size: 2913020
+"https://yadi.sk/d/m_nLKANs3kB0Y":
+  - path: "/sounds/main/156-narkoman-pavlik/Palvik_3_1.6.rar"
+    name: "Palvik_3_1.6.rar"
+    size: 2734147
+"https://yadi.sk/d/mcHjPy7-3k8ON":
+  - path: "/sounds/main/133-ilya-sapozhnik/sapog.rar"
+    name: "sapog.rar"
+    size: 4320916
+"https://yadi.sk/d/mnot6Qbh3k4jx":
+  - path: "/sounds/main/205-evgenij-volnov/volnov2_1.6.rar"
+    name: "volnov2_1.6.rar"
+    size: 3134241
+"https://yadi.sk/d/mwD4Z1WaNw7iU":
+  - path: "/sounds/main/372-opyty/opiti2.rar"
+    name: "opiti2.rar"
+    size: 691293
+"https://yadi.sk/d/myVfEwZR3H75sR":
+  - path: "/sounds/main/rasul/rasul.rar"
+    name: "rasul.rar"
+    size: 14691098
+"https://yadi.sk/d/nB1IpR79KTnfM":
+  - path: "/sounds/main/364-solo-322/соло.rar"
+    name: "соло.rar"
+    size: 2490906
+"https://yadi.sk/d/nIs4YT4KHvVMF":
+  - path: "/sounds/main/358-aleksandr-nevskij/nevskiy_dota.rar"
+    name: "nevskiy_dota.rar"
+    size: 273538
+"https://yadi.sk/d/nKFi0OySw2GLh":
+  - path: "/sounds/main/karina/карина.rar"
+    name: "карина.rar"
+    size: 39932052
+"https://yadi.sk/d/nNxrIe95YQboN":
+  - path: "/sounds/main/380-mops/mops_1.6.rar"
+    name: "mops_1.6.rar"
+    size: 937160
+"https://yadi.sk/d/nUbXuUrSeX7Rp":
+  - path: "/sounds/main/papin_brodyaga/mamin_simpotyaga_1.6.rar"
+    name: "mamin_simpotyaga_1.6.rar"
+    size: 2642469
+"https://yadi.sk/d/nVbC8J933k4Eu":
+  - path: "/sounds/main/178-dukhast-vyacheslavych/Du_hast.rar"
+    name: "Du_hast.rar"
+    size: 662202
+"https://yadi.sk/d/nXIvyTdR3kR-C":
+  - path: "/sounds/main/167-yuzya/TheUselessMouth_1.6.rar"
+    name: "TheUselessMouth_1.6.rar"
+    size: 3834596
+"https://yadi.sk/d/nevjFuHU3j-Qa":
+  - path: "/sounds/main/128-dirty-monk/Dirty monk4.rar"
+    name: "Dirty monk4.rar"
+    size: 23893553
+"https://yadi.sk/d/nhzZ9YlL3NTihV":
+  - path: "/sounds/main/pikup/марина.rar"
+    name: "марина.rar"
+    size: 23717154
+"https://yadi.sk/d/nlW3W4tJ3jp97":
+  - path: "/sounds/main/214-baba-otvetila-za-bazar/Baba_dota.rar"
+    name: "Baba_dota.rar"
+    size: 409876
+"https://yadi.sk/d/nnJ9QKgZ3K3hFK":
+  - path: "/sounds/main/navailniy/navalniy.rar"
+    name: "navalniy.rar"
+    size: 22066254
+"https://yadi.sk/d/npD82cDjLBw6n":
+  - path: "/sounds/main/159-tolik-s-rostova/страпончик.rar"
+    name: "страпончик.rar"
+    size: 4126388
+"https://yadi.sk/d/nqOWi-tSarVtP":
+  - path: "/sounds/main/proklinatel/проклинатель.rar"
+    name: "проклинатель.rar"
+    size: 2353550
+"https://yadi.sk/d/nwym7q6ohUUpg":
+  - path: "/sounds/main/makarova/макарова.rar"
+    name: "макарова.rar"
+    size: 13883696
+"https://yadi.sk/d/nyCeFLlwf9TTX":
+  - path: "/sounds/main/brat_2/brat_1.6.rar"
+    name: "brat_1.6.rar"
+    size: 1160334
+"https://yadi.sk/d/o5a2kkUrAL97B":
+  - path: "/sounds/main/321-khakhol/hahol_1.6.rar"
+    name: "hahol_1.6.rar"
+    size: 1574557
+"https://yadi.sk/d/oEOxAoqN3k6ng":
+  - path: "/sounds/main/169-zhirinovskij/Jirik_dota.rar"
+    name: "Jirik_dota.rar"
+    size: 9607704
+"https://yadi.sk/d/oLXX_FyqbwgqG":
+  - path: "/sounds/main/petrosyan/petrosyan.rar"
+    name: "petrosyan.rar"
+    size: 9287657
+"https://yadi.sk/d/oM6yQ5rGNw87E":
+  - path: "/sounds/main/372-opyty/opiti2_1.6.rar"
+    name: "opiti2_1.6.rar"
+    size: 526611
+"https://yadi.sk/d/oMYRmzgs3jw9G":
+  - path: "/sounds/main/122-gomogej/gomogey.rar"
+    name: "gomogey.rar"
+    size: 1601018
+"https://yadi.sk/d/oZabbqpaiBJeL":
+  - path: "/sounds/main/170-pakhom/kokki.rar"
+    name: "kokki.rar"
+    size: 9657422
+"https://yadi.sk/d/obF0JdBv3jqoO":
+  - path: "/sounds/main/244-bratan-info/bratan_info_1.6.rar"
+    name: "bratan_info_1.6.rar"
+    size: 3905672
+"https://yadi.sk/d/ocGUpLjuNw8m2":
+  - path: "/sounds/main/372-opyty/vinda.rar"
+    name: "vinda.rar"
+    size: 768108
+"https://yadi.sk/d/odaNYjNpcHsxZ":
+  - path: "/sounds/main/bikov/bikov_1.6.rar"
+    name: "bikov_1.6.rar"
+    size: 3225890
+"https://yadi.sk/d/oy22Rr1U3kHRi":
+  - path: "/sounds/main/190-roma-zhjolud/jelud.rar"
+    name: "jelud.rar"
+    size: 3282702
+"https://yadi.sk/d/p4AMwfSD3izrc":
+  - path: "/sounds/main/258-damirik87/dinamit.rar"
+    name: "dinamit.rar"
+    size: 1932814
+"https://yadi.sk/d/p6FDAzlUJhyBb":
+  - path: "/sounds/main/361-glados/glados_dota.rar"
+    name: "glados_dota.rar"
+    size: 38401723
+"https://yadi.sk/d/p996_HBz3jwnj":
+  - path: "/sounds/main/134-ded-bom-bom/Bom_bom_dota.rar"
+    name: "Bom_bom_dota.rar"
+    size: 4619462
+"https://yadi.sk/d/pGDxRlY83j4IU":
+  - path: "/sounds/main/117-abdul/biboran_1.6.rar"
+    name: "biboran_1.6.rar"
+    size: 5265544
+"https://yadi.sk/d/pMx9HMjn3k62k":
+  - path: "/sounds/main/195-elena-vorobej/vorobei.rar"
+    name: "vorobei.rar"
+    size: 1136680
+"https://yadi.sk/d/pPFi6IOi7cnoW":
+  - path: "/sounds/main/295-admin-mdk/admin mdk_1.6.rar"
+    name: "admin mdk_1.6.rar"
+    size: 760572
+"https://yadi.sk/d/pVuM33NX3Fy9GB":
+  - path: "/sounds/main/shurigina/diana2.rar"
+    name: "diana2.rar"
+    size: 9354897
+"https://yadi.sk/d/pZZRxM-a3jvMG":
+  - path: "/sounds/main/148-glum-bugor/bugor_1.6.rar"
+    name: "bugor_1.6.rar"
+    size: 218169
+"https://yadi.sk/d/pZdYw52gcm7HW":
+  - path: "/sounds/main/pasha_tehnik/pasha_tehnik_dota.rar"
+    name: "pasha_tehnik_dota.rar"
+    size: 13228373
+"https://yadi.sk/d/pa8HBx9uNw856":
+  - path: "/sounds/main/372-opyty/opiti_1.6.rar"
+    name: "opiti_1.6.rar"
+    size: 7168023
+"https://yadi.sk/d/pgdb6M8qYSvRM":
+  - path: "/sounds/main/381-kingpin/кингпин.rar"
+    name: "кингпин.rar"
+    size: 9691998
+"https://yadi.sk/d/pkRaZ6vD3k9e9":
+  - path: "/sounds/main/138-maksim-doshi/doshi_1.6.rar"
+    name: "doshi_1.6.rar"
+    size: 6761324
+"https://yadi.sk/d/prqi_QNz3jsQX":
+  - path: "/sounds/main/111-vlad-borshch/vlad.rar"
+    name: "vlad.rar"
+    size: 2030542
+"https://yadi.sk/d/pvCpnJRf6ZZXk":
+  - path: "/sounds/main/289-world-of-tanks/tanki_1.6.rar"
+    name: "tanki_1.6.rar"
+    size: 985702
+"https://yadi.sk/d/q0NGZH8LAmAmR":
+  - path: "/sounds/main/162-yurij/uriy2_dota.rar"
+    name: "uriy2_dota.rar"
+    size: 5844659
+"https://yadi.sk/d/q4LJASIX3jqd2":
+  - path: "/sounds/main/114-belyj/beliy_1.6.rar"
+    name: "beliy_1.6.rar"
+    size: 2128796
+"https://yadi.sk/d/q9VMvESiEvqDr":
+  - path: "/sounds/main/355-amerika-tv/america_dota.rar"
+    name: "america_dota.rar"
+    size: 8584636
+"https://yadi.sk/d/qGMgmcPI3rLM2":
+  - path: "/sounds/main/268-masljonok-ubijtsa/korobkov_1.6.rar"
+    name: "korobkov_1.6.rar"
+    size: 8459508
+"https://yadi.sk/d/qKw1eTTlguM6R":
+  - path: "/sounds/main/lolersha/lolersha.rar"
+    name: "lolersha.rar"
+    size: 1223253
+"https://yadi.sk/d/qSpSbAdVEG4eJ":
+  - path: "/sounds/main/352-ty-dumal-ob-etom/ti dumal ob etom_dota.rar"
+    name: "ti dumal ob etom_dota.rar"
+    size: 1072264
+"https://yadi.sk/d/qTSST08VQnT7C":
+  - path: "/sounds/main/373-konchita-vurst/con4ita_dota.rar"
+    name: "con4ita_dota.rar"
+    size: 9473600
+"https://yadi.sk/d/qV-hZf2H3j6zO":
+  - path: "/sounds/main/179-andryusha-tyurin/andrusha_dota.rar"
+    name: "andrusha_dota.rar"
+    size: 2271113
+"https://yadi.sk/d/qVgfWkc941fI1":
+  - path: "/sounds/main/117-abdul/ohota2_dota.rar"
+    name: "ohota2_dota.rar"
+    size: 17431038
+"https://yadi.sk/d/qg2WsoEB3juSI":
+  - path: "/sounds/main/142-gagatun/gaga_eng_1.6.rar"
+    name: "gaga_eng_1.6.rar"
+    size: 2520937
+"https://yadi.sk/d/qgLL-S393GGiqW":
+  - path: "/sounds/main/186-dyadya-valera-miller/miller2_dota.rar"
+    name: "miller2_dota.rar"
+    size: 23227023
+"https://yadi.sk/d/qh9xgqcJ75YCG":
+  - path: "/sounds/main/291-vjlink/вжлинк.rar"
+    name: "вжлинк.rar"
+    size: 21827181
+"https://yadi.sk/d/qwA0ttbo3kEvZ":
+  - path: "/sounds/main/130-opasnyj-potsik/pocik.rar"
+    name: "pocik.rar"
+    size: 306280
+"https://yadi.sk/d/qwrEw1Lm3jxir":
+  - path: "/sounds/main/108-derzkij-gopnik/s mikrahi.rar"
+    name: "s mikrahi.rar"
+    size: 627577
+"https://yadi.sk/d/qxp-F9gj3k3v4":
+  - path: "/sounds/main/221-drel/Drell_css.rar"
+    name: "Drell_css.rar"
+    size: 3392761
+"https://yadi.sk/d/r1GlK0ZehoXXK":
+  - path: "/sounds/main/bruce_lee/брюс ли.rar"
+    name: "брюс ли.rar"
+    size: 1463168
+"https://yadi.sk/d/r5Dyrj7QJLRyt":
+  - path: "/sounds/main/360-zadornov/zadornov_1.6.rar"
+    name: "zadornov_1.6.rar"
+    size: 6096849
+"https://yadi.sk/d/r6su3GPb6D3Vm":
+  - path: "/sounds/main/283-timati/timati.rar"
+    name: "timati.rar"
+    size: 1596683
+"https://yadi.sk/d/r902-PxN9RZit":
+  - path: "/sounds/main/314-jesus-avgn/jesus_dota.rar"
+    name: "jesus_dota.rar"
+    size: 9420174
+"https://yadi.sk/d/r9ei6kns3kP5H":
+  - path: "/sounds/main/121-stas-davydov/davidov_1.6.rar"
+    name: "davidov_1.6.rar"
+    size: 1979091
+"https://yadi.sk/d/rBN5RlQz3j4lC":
+  - path: "/sounds/main/202-admin-iz-cs-1-6/admin_dota.rar"
+    name: "admin_dota.rar"
+    size: 1389495
+"https://yadi.sk/d/rGa7s0lN3jqHv":
+  - path: "/sounds/main/194-barya/barya_1.6.rar"
+    name: "barya_1.6.rar"
+    size: 941961
+"https://yadi.sk/d/rNBoY1Om3k4gX":
+  - path: "/sounds/main/205-evgenij-volnov/volnov_dota.rar"
+    name: "volnov_dota.rar"
+    size: 9193610
+"https://yadi.sk/d/rZ7xd1TZLBwE2":
+  - path: "/sounds/main/159-tolik-s-rostova/strapon.rar"
+    name: "strapon.rar"
+    size: 4284025
+"https://yadi.sk/d/ra0pe1Nd3j4mO":
+  - path: "/sounds/main/202-admin-iz-cs-1-6/admin_1.6.rar"
+    name: "admin_1.6.rar"
+    size: 591976
+"https://yadi.sk/d/rc5VGzR33kGFJ":
+  - path: "/sounds/main/189-povar/повар_skype.rar"
+    name: "повар_skype.rar"
+    size: 587128
+"https://yadi.sk/d/rdQUesIH3j6E6":
+  - path: "/sounds/main/216-andrej-mne-po/andr_skype.rar"
+    name: "andr_skype.rar"
+    size: 1280227
+"https://yadi.sk/d/rlCIv21D3kPap":
+  - path: "/sounds/main/223-tesak/tesak_dota.rar"
+    name: "tesak_dota.rar"
+    size: 10606478
+"https://yadi.sk/d/rqcmlbqt3jvu6":
+  - path: "/sounds/main/171-gogen-solntsev/gogen_1.6.rar"
+    name: "gogen_1.6.rar"
+    size: 9398687
+"https://yadi.sk/d/ry-45y1l3kOcw":
+  - path: "/sounds/main/136-sluchaj-v-kazino/kazino.rar"
+    name: "kazino.rar"
+    size: 1387386
+"https://yadi.sk/d/s8ofd2dM3jrJ3":
+  - path: "/sounds/main/208-bydlo-turist/bidlo_1.6.rar"
+    name: "bidlo_1.6.rar"
+    size: 857472
+"https://yadi.sk/d/sAT0BfBFzVbTe":
+  - path: "/sounds/main/pasha_tehnik/pasha2_dota.rar"
+    name: "pasha2_dota.rar"
+    size: 70072203
+"https://yadi.sk/d/sBQ21wnGAbaQc":
+  - path: "/sounds/main/322-astakhov-sergij/astahov.rar"
+    name: "astahov.rar"
+    size: 10999509
+"https://yadi.sk/d/sBXwORFy3k71U":
+  - path: "/sounds/main/129-zdarova-agaly/agali.rar"
+    name: "agali.rar"
+    size: 590925
+"https://yadi.sk/d/sBopG--TDTzWo":
+  - path: "/sounds/main/135-ozon671games/ozon671_5.rar"
+    name: "ozon671_5.rar"
+    size: 13795269
+"https://yadi.sk/d/sHCUJvDJgEYH8":
+  - path: "/sounds/main/mider/mider_1.6.rar"
+    name: "mider_1.6.rar"
+    size: 2671306
+"https://yadi.sk/d/sPPYW8hJ3jszX":
+  - path: "/sounds/main/213-vova-zlo/vova_dota.rar"
+    name: "vova_dota.rar"
+    size: 2004419
+"https://yadi.sk/d/sTLFiDMmewhGi":
+  - path: "/sounds/main/170-pakhom/poehavshiy_dota.rar"
+    name: "poehavshiy_dota.rar"
+    size: 24034841
+"https://yadi.sk/d/sUmNSTK_QnSUp":
+  - path: "/sounds/main/373-konchita-vurst/кончита.rar"
+    name: "кончита.rar"
+    size: 5225205
+"https://yadi.sk/d/sVvqPcQN3kFdx":
+  - path: "/sounds/main/191-patsan-v-shapke/shapka.rar"
+    name: "shapka.rar"
+    size: 347133
+"https://yadi.sk/d/sXYh7A93gHoPL":
+  - path: "/sounds/main/maslobaba/maslobaba_1.6.rar"
+    name: "maslobaba_1.6.rar"
+    size: 1994972
+"https://yadi.sk/d/sY3K7jJbevKVR":
+  - path: "/sounds/main/286-versuta/versuta2.rar"
+    name: "versuta2.rar"
+    size: 6423436
+"https://yadi.sk/d/s_ei230WU6JH7":
+  - path: "/sounds/main/376-bandity-iz-stalker/Stalker_dota.rar"
+    name: "Stalker_dota.rar"
+    size: 26585542
+"https://yadi.sk/d/sais4CuUgHoNM":
+  - path: "/sounds/main/maslobaba/maslobaba.rar"
+    name: "maslobaba.rar"
+    size: 2668931
+"https://yadi.sk/d/sd8G1g9VEvtJY":
+  - path: "/sounds/main/354-tolyan-butchershead/tolik_dota.rar"
+    name: "tolik_dota.rar"
+    size: 2699831
+"https://yadi.sk/d/si7HLPxJgERcv":
+  - path: "/sounds/main/obkradenniy/obkradenniy_dota.rar"
+    name: "obkradenniy_dota.rar"
+    size: 14730971
+"https://yadi.sk/d/situSrd33k3h6":
+  - path: "/sounds/main/196-dorenko/dorenko.rar"
+    name: "dorenko.rar"
+    size: 2113986
+"https://yadi.sk/d/skmq9Xjg3kR48":
+  - path: "/sounds/main/158-yulya-gulyaeva/Gulyaeva_1.6.rar"
+    name: "Gulyaeva_1.6.rar"
+    size: 3191796
+"https://yadi.sk/d/slB0f6iKgDp2q":
+  - path: "/sounds/main/kriminal/kriminal_dota.rar"
+    name: "kriminal_dota.rar"
+    size: 7894617
+"https://yadi.sk/d/syHT4l9c3j-jB":
+  - path: "/sounds/main/143-dj-arti-fix/Arti-fix_dota.rar"
+    name: "Arti-fix_dota.rar"
+    size: 5065067
+"https://yadi.sk/d/tBUsxisf3kOTJ":
+  - path: "/sounds/main/181-slavik-nezamenimyj/gagarin_1.6.rar"
+    name: "gagarin_1.6.rar"
+    size: 3947315
+"https://yadi.sk/d/tBUt4lhp3k3wi":
+  - path: "/sounds/main/221-drel/Drell_1.6.rar"
+    name: "Drell_1.6.rar"
+    size: 2484338
+"https://yadi.sk/d/tFp00dL_AL9Df":
+  - path: "/sounds/main/321-khakhol/хахол.rar"
+    name: "хахол.rar"
+    size: 2180491
+"https://yadi.sk/d/tHn0ouzJ3kP6Z":
+  - path: "/sounds/main/121-stas-davydov/david.rar"
+    name: "david.rar"
+    size: 2638865
+"https://yadi.sk/d/tLiMa1fJ3j5n6":
+  - path: "/sounds/main/113-albert-akchurin/albert.rar"
+    name: "albert.rar"
+    size: 2593113
+"https://yadi.sk/d/tP5H2G5HgHp6E":
+  - path: "/sounds/main/perviy_raz/perviy_raz_1.6.rar"
+    name: "perviy_raz_1.6.rar"
+    size: 1226052
+"https://yadi.sk/d/tP9E40JZ3kHfV":
+  - path: "/sounds/main/257-roma-mekhanik/mehanik_1.6.rar"
+    name: "mehanik_1.6.rar"
+    size: 3383723
+"https://yadi.sk/d/tPuLUJG3HvVEU":
+  - path: "/sounds/main/358-aleksandr-nevskij/nevskiy_1.6.rar"
+    name: "nevskiy_1.6.rar"
+    size: 112905
+"https://yadi.sk/d/tT1CPgO23k4ZL":
+  - path: "/sounds/main/186-dyadya-valera-miller/miller_dota.rar"
+    name: "miller_dota.rar"
+    size: 9541541
+"https://yadi.sk/d/tTjUEmSR3k6vK":
+  - path: "/sounds/main/141-zabubenskij/zabubenskiy.rar"
+    name: "zabubenskiy.rar"
+    size: 3142420
+"https://yadi.sk/d/tY4jyc4r3k63w":
+  - path: "/sounds/main/195-elena-vorobej/воробей.rar"
+    name: "воробей.rar"
+    size: 995036
+"https://yadi.sk/d/tYdzMidmi8Ftn":
+  - path: "/sounds/main/kate_clapp/клеп.rar"
+    name: "клеп.rar"
+    size: 7094967
+"https://yadi.sk/d/tZAEWauDewgwv":
+  - path: "/sounds/main/139-zelenyj-slonik/bratishka_dota.rar"
+    name: "bratishka_dota.rar"
+    size: 11763369
+"https://yadi.sk/d/tZUAb6ZXK4pTp":
+  - path: "/sounds/main/362-opasnyj-traktorist/traktorist_1.6.rar"
+    name: "traktorist_1.6.rar"
+    size: 543992
+"https://yadi.sk/d/tcl66rz_iBJqD":
+  - path: "/sounds/main/170-pakhom/kokki_1.6.rar"
+    name: "kokki_1.6.rar"
+    size: 7296730
+"https://yadi.sk/d/tepV5Fmf7cnja":
+  - path: "/sounds/main/295-admin-mdk/admin mdk_dota.rar"
+    name: "admin mdk_dota.rar"
+    size: 1735390
+"https://yadi.sk/d/to8VXCxM3j4KW":
+  - path: "/sounds/main/117-abdul/ohota_1.6.rar"
+    name: "ohota_1.6.rar"
+    size: 14040456
+"https://yadi.sk/d/tqZgLAZl3j2tR":
+  - path: "/sounds/main/248-r2d2/r2d2_1.6.rar"
+    name: "r2d2_1.6.rar"
+    size: 1413766
+"https://yadi.sk/d/tqjHa4cO3j3do":
+  - path: "/sounds/main/123-vanomas/vanomas_1.6.rar"
+    name: "vanomas_1.6.rar"
+    size: 5948583
+"https://yadi.sk/d/trfMjh4XiBJtn":
+  - path: "/sounds/main/170-pakhom/kokki_dota.rar"
+    name: "kokki_dota.rar"
+    size: 17319983
+"https://yadi.sk/d/twkIfiMx41fFF":
+  - path: "/sounds/main/117-abdul/ohota2.rar"
+    name: "ohota2.rar"
+    size: 9647803
+"https://yadi.sk/d/txc1zbMH3kEhR":
+  - path: "/sounds/main/188-oleg-parkhimchik/oleg.rar"
+    name: "oleg.rar"
+    size: 9651099
+"https://yadi.sk/d/u8lJUFrjBKpWZ":
+  - path: "/sounds/main/331-rak-s-gareny/rak s garenu_1.6.rar"
+    name: "rak s garenu_1.6.rar"
+    size: 9279139
+"https://yadi.sk/d/uAUyZsWy3jsPN":
+  - path: "/sounds/main/111-vlad-borshch/vlad_1.6.rar"
+    name: "vlad_1.6.rar"
+    size: 1511561
+"https://yadi.sk/d/uDSKZAaRB4JYA":
+  - path: "/sounds/main/329-jove/jove_dota.rar"
+    name: "jove_dota.rar"
+    size: 9906696
+"https://yadi.sk/d/uEADJ0zq9RZdT":
+  - path: "/sounds/main/314-jesus-avgn/джесус.rar"
+    name: "джесус.rar"
+    size: 4985254
+"https://yadi.sk/d/uNKClKuBLzQ6e":
+  - path: "/sounds/main/370-yakubovich/pole 4udes_dota.rar"
+    name: "pole 4udes_dota.rar"
+    size: 18685782
+"https://yadi.sk/d/uSa15x333j013":
+  - path: "/sounds/main/149-guf/guf_dota.rar"
+    name: "guf_dota.rar"
+    size: 6862131
+"https://yadi.sk/d/uT8G-V7K3xKXy":
+  - path: "/sounds/main/270-utrennyaya-shmara/shmara_1.6.rar"
+    name: "shmara_1.6.rar"
+    size: 6865933
+"https://yadi.sk/d/ubnQsuC4bozwS":
+  - path: "/sounds/main/penoplast/penoplast_dota.rar"
+    name: "penoplast_dota.rar"
+    size: 16909661
+"https://yadi.sk/d/ufvB1YHu3jtO0":
+  - path: "/sounds/main/219-volodya-medved/medved'.rar"
+    name: "medved'.rar"
+    size: 8282229
+"https://yadi.sk/d/uhBKsLQg3kAeT":
+  - path: "/sounds/main/249-misha-mavashi/mavashi_dota.rar"
+    name: "mavashi_dota.rar"
+    size: 6950543
+"https://yadi.sk/d/us-_dZOb3kFmN":
+  - path: "/sounds/main/191-patsan-v-shapke/рот топтал.rar"
+    name: "рот топтал.rar"
+    size: 324378
+"https://yadi.sk/d/uwI-JARX3k4YN":
+  - path: "/sounds/main/186-dyadya-valera-miller/miller_1.6.rar"
+    name: "miller_1.6.rar"
+    size: 4181637
+"https://yadi.sk/d/v-VM2RxX3kREA":
+  - path: "/sounds/main/162-yurij/uriy_dota.rar"
+    name: "uriy_dota.rar"
+    size: 785908
+"https://yadi.sk/d/vE1AqapFCAXXK":
+  - path: "/sounds/main/335-gufovskij/gufovskiy_dota.rar"
+    name: "gufovskiy_dota.rar"
+    size: 14697920
+"https://yadi.sk/d/vONf8KrY3kOi2":
+  - path: "/sounds/main/151-smotryaga-rusik/avtoritet_1.6.rar"
+    name: "avtoritet_1.6.rar"
+    size: 1610735
+"https://yadi.sk/d/vPyn_1g7gHnuF":
+  - path: "/sounds/main/sasai_lalka/сасай лалка.rar"
+    name: "сасай лалка.rar"
+    size: 4271732
+"https://yadi.sk/d/vUt7fzm_bKs2N":
+  - path: "/sounds/main/porn/порн.rar"
+    name: "порн.rar"
+    size: 5726208
+"https://yadi.sk/d/vfGF6L_mK4pWd":
+  - path: "/sounds/main/362-opasnyj-traktorist/traktorist.rar"
+    name: "traktorist.rar"
+    size: 713263
+"https://yadi.sk/d/vfpyDZ-vV6okW":
+  - path: "/sounds/main/378-dmitrij-golubochkin/golubo4kin.rar"
+    name: "golubo4kin.rar"
+    size: 4255054
+"https://yadi.sk/d/vshs-ax73j3Ze":
+  - path: "/sounds/main/123-vanomas/vanomas_dota.rar"
+    name: "vanomas_dota.rar"
+    size: 13952029
+"https://yadi.sk/d/w-kQLOJVHA2ty":
+  - path: "/sounds/main/150-doktor-popov/popov2.rar"
+    name: "popov2.rar"
+    size: 16441101
+"https://yadi.sk/d/w4kKlA4i3kOgc":
+  - path: "/sounds/main/151-smotryaga-rusik/avtoritet.rar"
+    name: "avtoritet.rar"
+    size: 2147097
+"https://yadi.sk/d/w5IawvObD8w8y":
+  - path: "/sounds/main/345-lololoshka/лолошка.rar"
+    name: "лолошка.rar"
+    size: 6008085
+"https://yadi.sk/d/w84wcOH13j52K":
+  - path: "/sounds/main/210-aljo-militsiya/ale_miliciya.rar"
+    name: "ale_miliciya.rar"
+    size: 3168043
+"https://yadi.sk/d/wATHHi_S3jtWy":
+  - path: "/sounds/main/219-volodya-medved/volodya_mak.rar"
+    name: "volodya_mak.rar"
+    size: 2373594
+"https://yadi.sk/d/wDWUkbx13xKWE":
+  - path: "/sounds/main/270-utrennyaya-shmara/шмара.rar"
+    name: "шмара.rar"
+    size: 8672415
+"https://yadi.sk/d/wFJ0133n3kEPV":
+  - path: "/sounds/main/218-nu-ochen-strannyj-kot/kot_skype.rar"
+    name: "kot_skype.rar"
+    size: 1102063
+"https://yadi.sk/d/wFR5JFuWKZsHY":
+  - path: "/sounds/main/365-bukhoj-batya/batya.rar"
+    name: "batya.rar"
+    size: 1657292
+"https://yadi.sk/d/wVLDkmrz3jpoe":
+  - path: "/sounds/main/112-babka-dps/babka.rar"
+    name: "babka.rar"
+    size: 1459603
+"https://yadi.sk/d/w_bZPTbT3GGhh6":
+  - path: "/sounds/main/ramis/ramis_1.6.rar"
+    name: "ramis_1.6.rar"
+    size: 8533318
+"https://yadi.sk/d/wj-J4c1F6NJyy":
+  - path: "/sounds/main/284-zubami-ne-skrebi/zubami_dota.rar"
+    name: "zubami_dota.rar"
+    size: 968046
+"https://yadi.sk/d/wnQuW7j76Is5g":
+  - path: "/sounds/main/117-abdul/ohota3.rar"
+    name: "ohota3.rar"
+    size: 41748272
+"https://yadi.sk/d/wuN649mm3kGIL":
+  - path: "/sounds/main/189-povar/povor.rar"
+    name: "povor.rar"
+    size: 623743
+"https://yadi.sk/d/x0QYoEE2KToDa":
+  - path: "/sounds/main/364-solo-322/solo.rar"
+    name: "solo.rar"
+    size: 2524697
+"https://yadi.sk/d/x6P_XweY3k3Hm":
+  - path: "/sounds/main/203-dzhonik-makedonskij/makedonskiy_dota.rar"
+    name: "makedonskiy_dota.rar"
+    size: 20059174
+"https://yadi.sk/d/xACrE1RJx6Mdc":
+  - path: "/sounds/main/papi4/papi4_1.6.rar"
+    name: "papi4_1.6.rar"
+    size: 11292131
+"https://yadi.sk/d/xF5Y0DCri5p8e":
+  - path: "/sounds/main/beatbox/beatbox_dota.rar"
+    name: "beatbox_dota.rar"
+    size: 7123100
+"https://yadi.sk/d/xFJGyRCB6D3ZI":
+  - path: "/sounds/main/283-timati/timati_dota.rar"
+    name: "timati_dota.rar"
+    size: 2774452
+"https://yadi.sk/d/xLo1eYG23EAD7K":
+  - path: "/sounds/main/andruha/andrik_1.6.rar"
+    name: "andrik_1.6.rar"
+    size: 15619177
+"https://yadi.sk/d/xRfmxADd9wRVB":
+  - path: "/sounds/main/319-link/link_dota.rar"
+    name: "link_dota.rar"
+    size: 3170164
+"https://yadi.sk/d/xTLgZKWf3jq_w":
+  - path: "/sounds/main/114-belyj/белый.rar"
+    name: "белый.rar"
+    size: 1368226
+"https://yadi.sk/d/xTPF2B7c3kQOQ":
+  - path: "/sounds/main/192-khovanskij/хованцкий.rar"
+    name: "хованцкий.rar"
+    size: 2270186
+"https://yadi.sk/d/xZBAmLo03kF8T":
+  - path: "/sounds/main/176-otdaj-avtomat/Avtomat_dota.rar"
+    name: "Avtomat_dota.rar"
+    size: 1020694
+"https://yadi.sk/d/xa2lLKru3j46Q":
+  - path: "/sounds/main/117-abdul/ohota.rar"
+    name: "ohota.rar"
+    size: 18638145
+"https://yadi.sk/d/xb_OXR9m3j5dI":
+  - path: "/sounds/main/124-aljona-piskun/piskun_pidor_dota.rar"
+    name: "piskun_pidor_dota.rar"
+    size: 6152428
+"https://yadi.sk/d/xbjKVCDm3k4jL":
+  - path: "/sounds/main/205-evgenij-volnov/volnov_1.6.rar"
+    name: "volnov_1.6.rar"
+    size: 4129213
+"https://yadi.sk/d/xcYKOKfd3rLNc":
+  - path: "/sounds/main/268-masljonok-ubijtsa/korobkov.rar"
+    name: "korobkov.rar"
+    size: 11101708
+"https://yadi.sk/d/xcg9GSO63H763m":
+  - path: "/sounds/main/rasul/rasul_dota.rar"
+    name: "rasul_dota.rar"
+    size: 25243339
+"https://yadi.sk/d/xgG-6W-GbKsXQ":
+  - path: "/sounds/main/porn/porn.rar"
+    name: "porn.rar"
+    size: 6009484
+"https://yadi.sk/d/xhjDfisG3kAdL":
+  - path: "/sounds/main/249-misha-mavashi/маваша.rar"
+    name: "маваша.rar"
+    size: 7818607
+"https://yadi.sk/d/xmlQEpK8SUj2H":
+  - path: "/sounds/main/375-elena-malysheva/malisheva_dota.rar"
+    name: "malisheva_dota.rar"
+    size: 15020965
+"https://yadi.sk/d/xrB6yEh33kFJv":
+  - path: "/sounds/main/109-pank/pank_1.6.rar"
+    name: "pank_1.6.rar"
+    size: 597606
+"https://yadi.sk/d/xxW6Z6ooewhCW":
+  - path: "/sounds/main/170-pakhom/poehavshiy.rar"
+    name: "poehavshiy.rar"
+    size: 12511877
+"https://yadi.sk/d/y-vZC28s3j1n0":
+  - path: "/sounds/main/135-ozon671games/озон.rar"
+    name: "озон.rar"
+    size: 6756256
+"https://yadi.sk/d/yFwD4QHFarW2e":
+  - path: "/sounds/main/proklinatel/proklinatel.rar"
+    name: "proklinatel.rar"
+    size: 2338731
+"https://yadi.sk/d/yILwijva3j2xT":
+  - path: "/sounds/main/248-r2d2/R2D2.rar"
+    name: "R2D2.rar"
+    size: 2462726
+"https://yadi.sk/d/yM98KjzqarWEE":
+  - path: "/sounds/main/proklinatel/proklinatel_1.6.rar"
+    name: "proklinatel_1.6.rar"
+    size: 1743206
+"https://yadi.sk/d/yMl7x1jq7YN6t":
+  - path: "/sounds/main/294-stiven-sigal/sigal.rar"
+    name: "sigal.rar"
+    size: 468415
+"https://yadi.sk/d/yNRQuVdG3k8YH":
+  - path: "/sounds/main/145-klyuvozhor/straus_1.6.rar"
+    name: "straus_1.6.rar"
+    size: 816258
+"https://yadi.sk/d/yRrUMMPG3GGiTq":
+  - path: "/sounds/main/186-dyadya-valera-miller/миллер.rar"
+    name: "миллер.rar"
+    size: 19167835
+"https://yadi.sk/d/y_YnH1Y63jr6j":
+  - path: "/sounds/main/101-bujnyj-slavik/slavik_buinuy_dota.rar"
+    name: "slavik_buinuy_dota.rar"
+    size: 2540182
+"https://yadi.sk/d/ye8pdss93kEjF":
+  - path: "/sounds/main/188-oleg-parkhimchik/oleg_1.6.rar"
+    name: "oleg_1.6.rar"
+    size: 7468860
+"https://yadi.sk/d/yeacASeuEvqAT":
+  - path: "/sounds/main/355-amerika-tv/america_1.6.rar"
+    name: "america_1.6.rar"
+    size: 3432855
+"https://yadi.sk/d/yhtGx2TW3k3Km":
+  - path: "/sounds/main/203-dzhonik-makedonskij/makedonskiy.rar"
+    name: "makedonskiy.rar"
+    size: 11744462
+"https://yadi.sk/d/yiJKpG193kQnW":
+  - path: "/sounds/main/116-churka-iz-cheburechnoj/чебуречная2.rar"
+    name: "чебуречная2.rar"
+    size: 507480
+"https://yadi.sk/d/yjAnEKFI3kEQv":
+  - path: "/sounds/main/218-nu-ochen-strannyj-kot/kot_dota.rar"
+    name: "kot_dota.rar"
+    size: 2107332
+"https://yadi.sk/d/ytJJfXlD3j32f":
+  - path: "/sounds/main/199-relaxx1977/релакс.rar"
+    name: "релакс.rar"
+    size: 13228157
+"https://yadi.sk/d/yuHUKQbB3k845":
+  - path: "/sounds/main/260-ivan-gamas1/gamaz2_dota.rar"
+    name: "gamaz2_dota.rar"
+    size: 20287225
+"https://yadi.sk/d/yzFARQmWxRrNs":
+  - path: "/sounds/main/mops1/mops2_dota.rar"
+    name: "mops2_dota.rar"
+    size: 32959876
+"https://yadi.sk/d/z0bkVA0Z3j2uV":
+  - path: "/sounds/main/248-r2d2/r2d2_dota.rar"
+    name: "r2d2_dota.rar"
+    size: 3370709
+"https://yadi.sk/d/z0vUZOMHCAXHT":
+  - path: "/sounds/main/335-gufovskij/гуфовский.rar"
+    name: "гуфовский.rar"
+    size: 7941417
+"https://yadi.sk/d/z6TVwiaC3jsHP":
+  - path: "/sounds/main/132-viktor-puzo/puzo_dota.rar"
+    name: "puzo_dota.rar"
+    size: 6005519
+"https://yadi.sk/d/zBQB4tcL3k6Ws":
+  - path: "/sounds/main/211-zhiv-tsel-orjol/orel_1.6.rar"
+    name: "orel_1.6.rar"
+    size: 1329077
+"https://yadi.sk/d/zEhG2tQvi5p6L":
+  - path: "/sounds/main/beatbox/beatbox.rar"
+    name: "beatbox.rar"
+    size: 3867957
+"https://yadi.sk/d/zKZQtBmn3j4Sq":
+  - path: "/sounds/main/117-abdul/abdul_rep.rar"
+    name: "abdul_rep.rar"
+    size: 9779383
+"https://yadi.sk/d/zNwIu36v7NfpR":
+  - path: "/sounds/main/117-abdul/abdul_sveliy_dota.rar"
+    name: "abdul_sveliy_dota.rar"
+    size: 13169298
+"https://yadi.sk/d/zUZrnPNH4B7KT":
+  - path: "/sounds/main/272-kuku-epta/куку епта.rar"
+    name: "куку епта.rar"
+    size: 327318
+"https://yadi.sk/d/zVqrDF5fKZs65":
+  - path: "/sounds/main/365-bukhoj-batya/batya_dota.rar"
+    name: "batya_dota.rar"
+    size: 3131656
+"https://yadi.sk/d/zYFjHWMY3jtRo":
+  - path: "/sounds/main/219-volodya-medved/volodya skype.rar"
+    name: "volodya skype.rar"
+    size: 8038089
+"https://yadi.sk/d/z_IK_S8w4B7Cp":
+  - path: "/sounds/main/272-kuku-epta/kuku_dota.rar"
+    name: "kuku_dota.rar"
+    size: 568082
+"https://yadi.sk/d/zcHnnLTS8CxPG":
+  - path: "/sounds/main/103-big-hassla/big hassla 3_1.6.rar"
+    name: "big hassla 3_1.6.rar"
+    size: 3521964
+"https://yadi.sk/d/zfCROUg93kQNw":
+  - path: "/sounds/main/192-khovanskij/hovan_dota.rar"
+    name: "hovan_dota.rar"
+    size: 3995657
+"https://yadi.sk/d/zmrakg9D3j-5u":
+  - path: "/sounds/main/166-danieldefo/Daniel_defo.rar"
+    name: "Daniel_defo.rar"
+    size: 3332355
+"https://yadi.sk/d/zrudu9oU3k6tS":
+  - path: "/sounds/main/141-zabubenskij/zabubenskiy_dota.rar"
+    name: "zabubenskiy_dota.rar"
+    size: 5536072
+"https://yadi.sk/d/zsOP1L1fWvpaa":
+  - path: "/sounds/main/379-shmatko/shmatko_dota.rar"
+    name: "shmatko_dota.rar"
+    size: 15503377
+"https://yadi.sk/d/zvM-qtST3kHpx":
+  - path: "/sounds/main/180-roma-shirokov/roman.rar"
+    name: "roman.rar"
+    size: 887543

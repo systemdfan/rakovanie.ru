@@ -1,0 +1,30 @@
+{{/*
+	Превью ролика без iframe и без JS: ссылка на YouTube, карточка нарисована CSS-ом.
+	Картинку с i.ytimg.com можно включить параметром youtubeThumbs = true в hugo.toml,
+	по умолчанию внешних запросов нет вообще.
+
+	Вызов: {{ partial "video.html" (dict "id" "QZuuxucIJxM" "title" "Оригинал" "start" 520) }}
+	или:   {{ partial "video.html" "QZuuxucIJxM" }}
+*/}}
+{{- $id := "" -}}
+{{- $title := "Видео на YouTube" -}}
+{{- $start := "" -}}
+{{- if reflect.IsMap . -}}
+	{{- $id = .id -}}
+	{{- $title = .title | default $title -}}
+	{{- $start = .start | default "" -}}
+{{- else -}}
+	{{- $id = . -}}
+{{- end -}}
+{{- with $id -}}
+{{- $url := printf "https://www.youtube.com/watch?v=%s" . -}}
+{{- with $start }}{{ $url = printf "%s&t=%s" $url . }}{{ end -}}
+{{- $thumb := site.Params.youtubeThumbs -}}
+<a class="video-thumb{{ if $thumb }} thumb{{ end }}" href="{{ $url }}" target="_blank" rel="noopener" title="{{ $title }}">
+	{{ if $thumb }}
+	<img src="https://i.ytimg.com/vi/{{ . }}/mqdefault.jpg" width="320" height="180" alt="{{ $title }}" loading="lazy" decoding="async">
+	{{ end }}
+	<span class="t">{{ $title }}</span>
+	<span class="play" aria-hidden="true">&#9654;</span>
+</a>
+{{- end -}}

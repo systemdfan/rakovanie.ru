@@ -1,0 +1,24 @@
+/* Сетка «Выбери паку». Раскрытие карточки сделано на :hover и :focus,
+   чтобы работало без javascript-биндингов и было доступно с клавиатуры. */
+.choose { width: 980px; margin: 0px auto 50px auto; text-align: center; }
+.choose .item { display: inline-block; width: 80px; height: 80px; color: #000; margin-bottom: 3px; position: relative; z-index: 888; }
+.choose .item b { display: none; overflow: hidden; font-size: 14px; background: #fff; border: 1px solid #000; border-radius: 10px; height: 30px; line-height: 30px; margin: 10px 0px; }
+.choose .item p { width: 80px; height: 80px; background-size: 80px; background-position: 50% 0px; border: 1px solid #000; }
+.choose .item i { font-weight: normal; font-family: Comic Sans MS; position: relative; line-height: 16px; left: 50px; color: #000; display: none; border-radius: 10px; font-size: 14px; height: 50px; padding: 5px; overflow: hidden; background: #fff; border: 1px solid #000; }
+.choose .item i span { width: 150px; height: 50px; display: table-cell; vertical-align: middle; }
+.choose .item .b { border-radius: 50%; display: none; position: relative; border: 1px solid #000; background: #fff; }
+.choose .item .b1 { width: 100px; height: 10px; top: -126px; left: 167px; }
+.choose .item .b2 { width: 15px; height: 15px; top: -125px; left: 176px; }
+.choose .item .b3 { width: 20px; height: 20px; top: -120px; left: 171px; }
+.choose .item:hover,
+.choose .item:focus { width: 162px; height: 276px; position: relative; top: 153px; left: -40px; margin-top: -232px; margin-right: -82px; z-index: 999; }
+.choose .item:hover p,
+.choose .item:focus p { width: 160px; height: 160px; background-size: 160px; }
+.choose .item:hover img,
+.choose .item:focus img { width: 160px; height: 160px; background-size: 160px; }
+.choose .item:hover b,
+.choose .item:hover i,
+.choose .item:hover .b,
+.choose .item:focus b,
+.choose .item:focus i,
+.choose .item:focus .b { display: block; }

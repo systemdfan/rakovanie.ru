@@ -1,0 +1,66 @@
+# Выпадающее меню шапки: порядок в файле = порядок на сайте.
+# Сгенерировано scripts/import_pages.py по меню исходного сайта.
+# stub — страница ещё не перенесена, пункт показывается без ссылки.
+
+
+- name: Другие проекты
+  section: drugie-proekty
+  items:
+    - name: "Цитатник Ракования"
+      url: /drugie-proekty/citatnik-rakovaniya/
+    - name: "Десятники МММ"
+      url: /drugie-proekty/desyatniki-mmm/
+    - name: "Крабование"
+      url: /drugie-proekty/krabovanie/
+    - name: "Ракование в Танках"
+      url: /drugie-proekty/krabovanie-tanks/
+    - name: "Ракование: Остальное"
+      url: /drugie-proekty/ostalnoe-rakovanie/
+    - name: "Пранкование"
+      url: /drugie-proekty/prankovanie/
+    - name: "Сходки раков"
+      url: /drugie-proekty/shodki-rakov/
+
+- name: Полезное
+  section: poleznoe
+  items:
+    - name: "Быстрая закупка"
+      url: /poleznoe/bistraya-zakupka/
+    - name: "Блок в CSS"
+      url: /poleznoe/block-v-css/
+    - name: "Скачать DoD: Source"
+      url: /poleznoe/day-of-defeat-source/
+    - name: "Гипотеза"
+      url: /poleznoe/gipoteza/
+    - name: "Как сыграть с arsenalgrinch"
+      url: /poleznoe/kak-sigrat-s-arsenalgrinch/
+    - name: "Скачать CS:GO"
+      url: /poleznoe/skachat-cs-go/
+    - name: "Скачать CSS"
+      url: /poleznoe/skachat-css/
+    - name: "Скачать CSS v34"
+      url: /poleznoe/skachat-css-v34/
+
+- name: Инструкции
+  section: help
+  items:
+    - name: "Создать звуки"
+      url: /help/create-your-sound/
+    - name: "CS: Source"
+      url: /help/css-steam/
+    - name: "CS: Source без Steam"
+      url: /help/css-no-steam/
+    - name: "CS 1.6 Steam"
+      url: /help/cs-16-steam/
+    - name: "CS 1.6 без Steam"
+      url: /help/cs-16-no-steam/
+    - name: "CS:GO"
+      url: /help/cs-go/
+    - name: "Dota 2"
+      url: /help/dota-2/
+    - name: "Left 4 Dead 2"
+      url: /help/left-4-dead-2/
+    - name: "Skype"
+      url: /help/skype/
+    - name: "Team Fortress 2"
+      url: /help/team-fortress-2/

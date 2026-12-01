@@ -1,0 +1,23 @@
+{{/* Сетка паков со звуками. Вызывается с коллекцией страниц:
+       {{ partial "choose.html" (where site.RegularPages "Section" "main") }}
+     Фото берётся из бандла страницы (content/main/<slug>/photo.jpg) и нарезается
+     в одну миниатюру 160x160 — больше не нужны ни lazyload-скрипт, ни 300 тянуть сразу. */}}
+{{ with . }}
+<div class="choose">
+	{{ range . }}
+	{{ $page := . }}
+	<a href="{{ .RelPermalink }}" class="item">
+		<p>
+			{{ with .Resources.GetMatch "photo*" }}
+			{{ with .Fill "160x160 q80 Top" }}
+			<img src="{{ .RelPermalink }}" width="80" height="80" alt="{{ $page.Title }}" loading="lazy" decoding="async">
+			{{ end }}
+			{{ end }}
+		</p>
+		<b>{{ .Title }}</b>
+		<i><span>{{ .Params.tagline }}</span></i>
+		<div class="b1 b"></div><div class="b2 b"></div><div class="b3 b"></div>
+	</a>
+	{{ end }}
+</div> <!-- .choose -->
+{{ end }}

@@ -1,0 +1,48 @@
+baseURL = "https://rakovanie.ru/"
+locale = "ru-RU"
+defaultContentLanguage = "ru"
+title = "Ракование"
+enableRobotsTXT = true
+
+# Разделы ссылок и теги в исходном сайте не использовались — отключаем лишние выводы.
+disableKinds = ["taxonomy", "term"]
+
+[params]
+  description = "Ракование — сборники звуков для CS 1.6, CS: Source, CS:GO, Dota 2 и Skype."
+  footer = "Ракование — это вам не хуй собачий между прочим"
+  year = 2021
+  # Lobster нужен для заголовков, как в оригинале. Поставьте false, чтобы работать без внешних запросов.
+  googleFonts = true
+  # true — брать превью роликов с i.ytimg.com. По умолчанию карточка ролика рисуется CSS-ом,
+  # чтобы страница не зависела от внешних картинок и не ловила заблокированные запросы.
+  youtubeThumbs = false
+
+# Вместо виджетов ВКонтакте — просто ссылки на паблики.
+# header = true — показывать иконкой в шапке (иконка в CSS одна на класс, поэтому не больше одной vk и youtube).
+[[params.social]]
+  name = "Паблик Ракования"
+  kind = "vk"
+  url = "https://vk.com/club26770400"
+  header = true
+
+[[params.social]]
+  name = "Ракование: Остальное"
+  kind = "vk"
+  url = "https://vk.com/rakovanie"
+
+[[params.social]]
+  name = "YouTube канал arsenalgrinch"
+  kind = "youtube"
+  url = "https://youtube.com/arsenalgrinch"
+  header = true
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true
+  # Подсветка кода встроена в Hugo: styles инлайном, отдельный css-файл и js не нужны.
+  [markup.highlight]
+    noClasses = true
+    style = "friendly"
+
+[outputs]
+  home = ["HTML", "RSS"]

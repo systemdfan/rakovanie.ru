@@ -1,0 +1,51 @@
+{{/*
+	Шапка: лого, иконки соцсетей и выпадающие меню из data/menu.yml.
+	Раскрытие меню сделано на CSS (:hover/:focus), javascript в шапке не нужен.
+	url внутренних пунктов проверяются на сборке — если страницы нет в content/, будет предупреждение.
+*/}}
+{{ $current := . }}
+{{ $known := dict }}
+{{ range where site.Pages "Kind" "in" (slice "page" "section" "home") }}
+	{{ $known = collections.Merge $known (dict .RelPermalink true) }}
+{{ end }}
+<div class="header-wrap">
+	<div class="header widef m0a">
+		<div class="top">
+			<a href="{{ site.Home.RelPermalink }}" class="logo db posrel" title="{{ site.Title }}"></a>
+			{{/* Порядок важен: иконки идут block-ами в потоке, а CSS смещает их через top/left,
+			    поэтому в разметке они стоят так же, как в оригинале — сначала youtube, потом vk. */}}
+			{{ range $kind := slice "youtube" "vk" }}
+				{{ $links := where (where site.Params.social "kind" $kind) "header" true }}
+				{{ if $links }}
+					{{ $link := index $links 0 }}
+			<a href="{{ $link.url }}" class="{{ $kind }} db posrel" target="_blank" rel="noopener" title="{{ $link.name }}"></a>
+				{{ end }}
+			{{ end }}
+		</div> {{/* .top */}}
+		<div class="menu">
+			<ul class="tac">
+				{{ range hugo.Data.menu }}
+				<li class="parent{{ if and .section (eq $current.Section .section) }} current{{ end }}">
+					<span>{{ .name }}</span>
+					<ul>
+						{{ range .items }}
+						{{ if .stub }}
+						<li class="stub" title="Ещё не перенесено: {{ .stub }}">{{ .name }}</li>
+						{{ else }}
+						{{ $url := .url | default "" }}
+						{{ if hasPrefix $url "/" }}
+							{{ if not (index $known $url) }}
+								{{ warnf "В меню пункту «%s» указан адрес %s, но такой страницы нет в content/" .name $url }}
+							{{ end }}
+							{{ $url = $url | relURL }}
+						{{ end }}
+						<li{{ if eq $url $current.RelPermalink }} class="active"{{ end }}><a href="{{ $url }}">{{ .name }}</a></li>
+						{{ end }}
+						{{ end }}
+					</ul>
+				</li>
+				{{ end }}
+			</ul>
+		</div> {{/* .menu */}}
+	</div> {{/* .header */}}
+</div> {{/* .header-wrap */}}

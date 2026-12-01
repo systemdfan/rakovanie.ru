@@ -1,0 +1,13 @@
+{{ define "main" }}
+<div class="content">
+	{{ if not .Params.hideTitle }}<h1>{{ .Title }}</h1>{{ end }}
+	{{ .Content }}
+	{{ with .RegularPages }}
+	<ul>
+		{{ range . }}
+		<li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.tagline }} <i>{{ . }}</i>{{ end }}</li>
+		{{ end }}
+	</ul>
+	{{ end }}
+</div> <!-- .content -->
+{{ end }}
